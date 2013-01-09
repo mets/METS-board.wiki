@@ -6,7 +6,7 @@ Attendees:
 * Tom Habing
 * Claus Gravenhorst (for Tobias Steinke)
 * Sébastien Peyrard
-* Frederick Zarndt (guest)
+* Frederick Zarndt (guest)<br>
 Via teleconference:
 * Leah Prescott
 * Betsy McKelvey
