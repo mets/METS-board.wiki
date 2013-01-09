@@ -7,13 +7,12 @@ Attendees:
 * Claus Gravenhorst (for Tobias Steinke)
 * Sébastien Peyrard
 * Frederick Zarndt (guest)
-
 Via teleconference:
-Leah Prescott
-Betsy McKelvey
-Terry Catapano
-Nancy Hoebelheinrich
-Others on the phone?
+* Leah Prescott
+* Betsy McKelvey
+* Terry Catapano
+* Nancy Hoebelheinrich
+* Others on the phone?
 Presentation on PREMIS 3.0 by Sebastien
 Intellectual Entities become another kind of PREMIS Object
 Environment becomes a new top-level PREMIS entity which can be associated with Object, Agent, or Event, and Environment can also be recursively associated with other Environment entities.  Put Sebastien’s presentation on GitHub and provide a link to it.
