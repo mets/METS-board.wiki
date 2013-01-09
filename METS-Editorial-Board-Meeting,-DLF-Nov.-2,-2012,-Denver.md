@@ -47,7 +47,8 @@ Consensus was that the Ramlet Core and Mappings to METS could inform the METS Ab
 <h3>Discussion on all the presented data models</h3>
 <p>Consensus was that the work should continue on Tom’s more detailed Abstract Model, informed by Ramlet and Sebastien’s high-level model.  It was felt that this model would help both current schema users and implementers and would also inform work on any future METS models.</p>
 
-<h3>Break for Lunch around 12:30</h3>
+<h3><i>Break for Lunch around 12:30</i></h3>
+
 <h3>Discussion About New Wiki for METS</h3>
 <p>Consensus was to start using GitHub for new working wiki and file sharing space for the METS Board.  Brian has moved all the historical versions of the METS schema to GitHub (https://github.com/mets
 ).  There is also a wiki space(https://github.com/mets/wiki/wiki) that will be used for all new METS Board business, including moving select material from the old SocialText wiki.</p>
