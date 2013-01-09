@@ -1,4 +1,4 @@
-<p>Meeting Called to Order around 9AM<br>
+Meeting Called to Order around 9AM<br>
 <h2>Attendees:</h2>
 * Robin Wendler
 * Jukka Kervinen
@@ -12,7 +12,7 @@ _Via teleconference:_
 * Betsy McKelvey
 * Terry Catapano
 * Nancy Hoebelheinrich
-* Others on the phone?</p>
+* Others on the phone?<p>
 <h3>Presentation on PREMIS 3.0 by Sebastien</h3>
 <p>Intellectual Entities become another kind of PREMIS Object<br><br>
 Environment becomes a new top-level PREMIS entity which can be associated with Object, Agent, or Event, and Environment can also be recursively associated with other Environment entities.  Put Sebastien’s presentation on GitHub and provide a link to it.<br><br>
