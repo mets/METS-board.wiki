@@ -1,13 +1,12 @@
-METS Editorial Board Meeting, DLF 2012, Denver
-Meetings Called to Order around 9AM
+Meeting Called to Order around 9AM<br>
 Attendees:
-Robin Wendler
-Jukka Kervinen
-Brian Tingle
-Tom Habing
-Claus Gravenhorst (for Tobias Steinke)
-Sébastien Peyrard
-Frederick Zarndt (guest)
+* Robin Wendler
+* Jukka Kervinen
+* Brian Tingle
+* Tom Habing
+* Claus Gravenhorst (for Tobias Steinke)
+* Sébastien Peyrard
+* Frederick Zarndt (guest)
 
 Via teleconference:
 Leah Prescott
