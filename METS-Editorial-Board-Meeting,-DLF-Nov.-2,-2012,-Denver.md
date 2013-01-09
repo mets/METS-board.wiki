@@ -2,18 +2,21 @@ Meeting Called to Order around 9AM<br>
 <h2>Attendees:</h2>
 <ul>
 <li>Robin Wendler</li>
-* Jukka Kervinen
-* Brian Tingle
-* Tom Habing
-* Claus Gravenhorst (for Tobias Steinke)
-* Sébastien Peyrard
-* Frederick Zarndt (guest)</ul>
-_Via teleconference:_
-* Leah Prescott
-* Betsy McKelvey
-* Terry Catapano
-* Nancy Hoebelheinrich
-* Others on the phone?</p>
+<li>Jukka Kervinen</li>
+<li>Brian Tingle</li>
+<li>Tom Habing</li>
+<li>Claus Gravenhorst (for Tobias Steinke)</li>
+<li>Sébastien Peyrard</li>
+<li>Frederick Zarndt (guest)</li>
+</ul>
+Via teleconference:
+<ul>
+<li>Leah Prescott</li>
+<li>Betsy McKelvey</li>
+<li>Terry Catapano</li>
+<li>Nancy Hoebelheinrich</li>
+<li>Others on the phone?</li>
+</ul>
 <h3>Presentation on PREMIS 3.0 by Sebastien</h3>
 <p>Intellectual Entities become another kind of PREMIS Object<br><br>
 Environment becomes a new top-level PREMIS entity which can be associated with Object, Agent, or Event, and Environment can also be recursively associated with other Environment entities.  Put Sebastien’s presentation on GitHub and provide a link to it.<br><br>
