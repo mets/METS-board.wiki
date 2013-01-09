@@ -7,7 +7,7 @@ Attendees:
 * Claus Gravenhorst (for Tobias Steinke)
 * Sébastien Peyrard
 * Frederick Zarndt (guest)<br>
-Via teleconference:
+_Via teleconference:_
 * Leah Prescott
 * Betsy McKelvey
 * Terry Catapano
