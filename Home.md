@@ -1,1 +1,1 @@
-Welcome to the wiki wiki!
+Welcome to the METS Editorial Board wiki!
