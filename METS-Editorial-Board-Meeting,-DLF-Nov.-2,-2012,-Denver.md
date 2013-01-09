@@ -1,5 +1,6 @@
 Meeting Called to Order around 9AM<br>
 <h2>Attendees:</h2>
+<p>
 * Robin Wendler
 * Jukka Kervinen
 * Brian Tingle
