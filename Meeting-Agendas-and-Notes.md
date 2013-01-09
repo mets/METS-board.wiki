@@ -1,5 +1,5 @@
-<p>Conference call information: 1-866-740-1260 Conference code: 9870443<br>
-International numbers http://www.readytalk.com/an.php?tfnum=8667401260</p>
+<p><b>Conference call information: 1-866-740-1260 Conference code: 9870443</b><br>
+<b>International numbers http://www.readytalk.com/an.php?tfnum=8667401260</b></p>
 
 <p>Calls are an hour and 15 minutes.<br>
 Times are:<br>
