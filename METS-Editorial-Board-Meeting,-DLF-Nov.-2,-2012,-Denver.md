@@ -1,4 +1,4 @@
-Meeting Called to Order around 9AM<br>
+<h3><i>Meeting Called to Order around 9AM</i></h3>
 <h2>Attendees:</h2>
 <ul>
 <li>Robin Wendler</li>
@@ -62,4 +62,4 @@ Consensus was that the Ramlet Core and Mappings to METS could inform the METS Ab
 <h3>Last Part of Meetings was devoted to open discussion of METS future developments</h3>
 <p>There was a brief discussion of last year’s affinity diagram which evolved into an informal SWOT analysis.  See the SWOT PowerPoint created during the discussion.</p>
 
-<h3>Meeting was adjourned about 5:30</h3>
+<h3><i>Meeting was adjourned about 5:30</i></h3>
