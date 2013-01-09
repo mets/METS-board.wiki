@@ -1,5 +1,11 @@
+<p>Conference call information: 1-866-740-1260 Conference code: 9870443<br>
+International numbers http://www.readytalk.com/an.php?tfnum=8667401260</p>
+<h3>2012 Meetings</h3>
 <ul>
-<li><a href="https://github.com/mets/wiki/wiki/METS-Editorial-Board-Meeting,-DLF-Nov.-2,-2012,-Denver">DLF Fall Forum, Nov. 2, 2012, Denver</a>
+<li><a href="https://github.com/mets/wiki/wiki/METS-Editorial-Board-Meeting,-DLF-Nov.-2,-2012,-Denver">DLF Fall Forum, Nov. 2, 2012, Denver</a></li>
+</ul>
+<h3>2013 Meetings</h3>
+<ul>
 <li>Jan 10, 2013</li>
 <li>Feb 21, 2013</li>
 <li>April 4, 2013</li>
@@ -7,4 +13,5 @@
 <li>June 27, 2013</li>
 <li>Aug 8, 2013</li>
 <li>Sept 19, 2013</li>
+</ul>
 
