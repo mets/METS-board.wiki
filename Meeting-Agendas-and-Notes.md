@@ -1,7 +1,8 @@
 <p>Conference call information: 1-866-740-1260 Conference code: 9870443<br>
 International numbers http://www.readytalk.com/an.php?tfnum=8667401260</p>
 
-<p>Calls are an hour and 15 minutes. Times are:<br>
+<p><strong>Calls are an hour and 15 minutes.<br>
+Times are:</stong><br>
 8 am US Pacific Daylight Savings time<br>
 9 am US Mountain Daylight Savings time<br>
 11 am US Eastern Daylight Savings time<br>
