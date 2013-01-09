@@ -9,7 +9,7 @@ Meeting Called to Order around 9AM<br>
 <li>Sébastien Peyrard</li>
 <li>Frederick Zarndt (guest)</li>
 </ul>
-Via teleconference:
+<i>Via teleconference:</i>
 <ul>
 <li>Leah Prescott</li>
 <li>Betsy McKelvey</li>
