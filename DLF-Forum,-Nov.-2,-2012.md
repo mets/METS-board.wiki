@@ -1,4 +1,4 @@
-# METS Editorial Board Meeting, DLF 2012, Denver
+METS Editorial Board Meeting, DLF 2012, Denver
 Meetings Called to Order around 9AM
 Attendees:
 Robin Wendler
