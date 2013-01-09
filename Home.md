@@ -1,1 +1,0 @@
-Welcome to the METS Editorial Board wiki!
