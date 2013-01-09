@@ -14,10 +14,10 @@ _Via teleconference:_
 * Nancy Hoebelheinrich
 * Others on the phone?<br>
 <h3>Presentation on PREMIS 3.0 by Sebastien</h3>
-Intellectual Entities become another kind of PREMIS Object<br>
-Environment becomes a new top-level PREMIS entity which can be associated with Object, Agent, or Event, and Environment can also be recursively associated with other Environment entities.  Put Sebastien’s presentation on GitHub and provide a link to it.<br>
+<p>Intellectual Entities become another kind of PREMIS Object<br><br>
+Environment becomes a new top-level PREMIS entity which can be associated with Object, Agent, or Event, and Environment can also be recursively associated with other Environment entities.  Put Sebastien’s presentation on GitHub and provide a link to it.<br><br>
 Some discussion of the TOTEM Technical Registry for Emulations</p>
-Presentation on EAD Revisions by Brian
+<h3>Presentation on EAD Revisions by Brian</h3>
 Programming as Pop Culture
 Support for XLink is being dropped; the semantics will continue to be used, but not the namespace..
 Relationship elements are being added in several areas.  Some question as to what kind of relationship
