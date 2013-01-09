@@ -1,5 +1,14 @@
 <p>Conference call information: 1-866-740-1260 Conference code: 9870443<br>
 International numbers http://www.readytalk.com/an.php?tfnum=8667401260</p>
+
+<p>Calls are an hour and 15 minutes. Times are:<br>
+8 am US Pacific Daylight Savings time<br>
+9 am US Mountain Daylight Savings time<br>
+11 am US Eastern Daylight Savings time<br>
+4 pm Europe/London Daylight Savings time<br>
+5 pm Europe/Berlin Daylight Savings time<br>
+6 pm Europe/Helsinki Daylight Savings time</p>
+
 <h3>2012 Meetings</h3>
 <ul>
 <li><a href="https://github.com/mets/wiki/wiki/METS-Editorial-Board-Meeting,-DLF-Nov.-2,-2012,-Denver">DLF Fall Forum, Nov. 2, 2012, Denver</a></li>
