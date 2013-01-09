@@ -1,13 +1,13 @@
 Meeting Called to Order around 9AM<br>
 <h2>Attendees:</h2>
-<p>
-* Robin Wendler
+<ul>
+<li>Robin Wendler</li>
 * Jukka Kervinen
 * Brian Tingle
 * Tom Habing
 * Claus Gravenhorst (for Tobias Steinke)
 * Sébastien Peyrard
-* Frederick Zarndt (guest)<br>
+* Frederick Zarndt (guest)</ul>
 _Via teleconference:_
 * Leah Prescott
 * Betsy McKelvey
