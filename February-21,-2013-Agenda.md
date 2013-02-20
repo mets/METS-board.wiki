@@ -1,4 +1,4 @@
-## February 21, 2013 Agenda
+
 
 * Approve minutes from last meeting
 * Creative Commons licensing proposal
