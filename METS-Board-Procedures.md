@@ -1,1 +1,1 @@
-* **METS Schema Revision Requests**
+* **[METS Schema Revision Requests](https://github.com/mets/wiki/wiki/METS-Schema-Revision-Requests)**
