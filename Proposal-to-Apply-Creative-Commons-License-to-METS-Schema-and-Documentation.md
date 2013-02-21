@@ -1,7 +1,4 @@
- 
-Proposal to Apply Creative Commons License to METS Schema and Documentation
-
-Goal
+## Goal
 The METS Editorial Board is proposing to apply a Creative Commons license to the current schema, documentation and METS Primer so that they may be used, reused, and disseminated in the broadest possible way.
 History
 The METS XML schema was created in 2001 under the sponsorship of the Digital Library Federation (DLF), is supported by the Library of Congress as its maintenance agency, and is governed by the METS Editorial Board. It was originally prepared for the DLF by Jerome McDonough at New York University.
