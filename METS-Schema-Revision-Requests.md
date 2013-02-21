@@ -1,15 +1,12 @@
 ## METS Schema Revisions
 <p>
 (Process approved 06 November 2006). <br>
-See [METS website](http://www.loc.gov/standards/mets/mets-boardprocedures.html) for details. (http://www.loc.gov/standards/mets/mets-boardprocedures.html)<br>
+See [METS website](http://www.loc.gov/standards/mets/mets-boardprocedures.html) for details.<br>
 ### Proposal requirements:
-
-    Statement of change
-    Description of solution, if any
-    Reasons/use case for the request
-    Name of requestor / organization and email contact
-
-
+    * Statement of change
+    * Description of solution, if any
+    * Reasons/use case for the request
+    * Name of requestor / organization and email contact
 
 METS 1.10 - Change Requests
 
