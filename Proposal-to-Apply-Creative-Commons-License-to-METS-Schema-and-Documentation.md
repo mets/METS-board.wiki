@@ -3,14 +3,14 @@ The METS Editorial Board is proposing to apply a Creative Commons license to the
 ## History
 The METS XML schema was created in 2001 under the sponsorship of the Digital Library Federation (DLF), is supported by the Library of Congress as its maintenance agency, and is governed by the METS Editorial Board. It was originally prepared for the DLF by Jerome McDonough at New York University.
 In 2009 the Digital Library Federation merged with the Council on Library and Information Resources (CLIR), and currently DLF is a program of CLIR.
-Current Status
+## Current Status
 Copyright to the schema and documentation is currently held by the Digital Library Federation. Copyright to the METS Primer is also currently held by the Digital Library Federation.
-Proposal
+## Proposal
 The METS Editorial Board is proposing to apply a CC0 1.0 Universal (CC0 1.0) Public Domain Dedication to the METS Schema, Documentation, and METS Primer. In simple terms this would mean that the DLF would dedicate the work to the public domain by waiving all rights to the work worldwide under copyright law, including all related and neighboring rights, to the extent allowed by law. Anyone could copy, modify, distribute and perform the work, even for commercial purposes, without asking permission.
 The full text of legal code is as follows:
-Creative Commons Legal Code - CC0 1.0 Universal
+### Creative Commons Legal Code - CC0 1.0 Universal
 CREATIVE COMMONS CORPORATION IS NOT A LAW FIRM AND DOES NOT PROVIDE LEGAL SERVICES. DISTRIBUTION OF THIS DOCUMENT DOES NOT CREATE AN ATTORNEY-CLIENT RELATIONSHIP. CREATIVE COMMONS PROVIDES THIS INFORMATION ON AN "AS-IS" BASIS. CREATIVE COMMONS MAKES NO WARRANTIES REGARDING THE USE OF THIS DOCUMENT OR THE INFORMATION OR WORKS PROVIDED HEREUNDER, AND DISCLAIMS LIABILITY FOR DAMAGES RESULTING FROM THE USE OF THIS DOCUMENT OR THE INFORMATION OR WORKS PROVIDED HEREUNDER. 
-Statement of Purpose
+### Statement of Purpose
 The laws of most jurisdictions throughout the world automatically confer exclusive Copyright and Related Rights (defined below) upon the creator and subsequent owner(s) (each and all, an "owner") of an original work of authorship and/or a database (each, a "Work").
 Certain owners wish to permanently relinquish those rights to a Work for the purpose of contributing to a commons of creative, cultural and scientific works ("Commons") that the public can reliably and without fear of later claims of infringement build upon, modify, incorporate in other works, reuse and redistribute as freely as possible in any form whatsoever and for any purposes, including without limitation commercial purposes. These owners may contribute to the Commons to promote the ideal of a free culture and the further production of creative, cultural and scientific works, or to gain reputation or greater distribution for their Work in part through the use and efforts of others.
 For these and/or other purposes and motivations, and without any expectation of additional consideration or compensation, the person associating CC0 with a Work (the "Affirmer"), to the extent that he or she is an owner of Copyright and Related Rights in the Work, voluntarily elects to apply CC0 to the Work and publicly distribute the Work under its terms, with knowledge of his or her Copyright and Related Rights in the Work and the meaning and intended legal effect of CC0 on those rights.
