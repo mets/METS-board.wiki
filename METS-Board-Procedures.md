@@ -1,1 +1,1 @@
-* ### METS Schema Revision Requests
+* **METS Schema Revision Requests**
