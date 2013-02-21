@@ -40,7 +40,8 @@ For these and/or other purposes and motivations, and without any expectation of 
 ## Precendent
  
 The Dublin Core Metadata Initiative (DCMI) states:
-“Unless indicated otherwise, DCMI documents are licensed under a Creative Commons Attribution 3.0 Unported License (CCAU).”<br>
+“Unless indicated otherwise, DCMI documents are licensed under a Creative Commons Attribution 3.0 Unported License (CCAU).”
+<p>
 CC BY 3.0 requires attribution – it states “You must attribute the work in the manner specified by the author or licensor (but not in any way that suggests that they endorse you or your use of the work).”
 <p>
 The METS Board is recommending the CC0 license because, as stated on the Creative Commons website:
