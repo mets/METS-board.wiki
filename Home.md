@@ -1,3 +1,4 @@
 Welcome to the METS Editorial Board wiki!<b>
 
 * [Meeting Agendas and Notes](https://github.com/mets/wiki/wiki/Meeting-Agendas-and-Notes)
+* Procedures
