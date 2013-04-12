@@ -13,8 +13,7 @@ interoperability of metadata: Element sets and structures, see http://filmstanda
 #### Add VERSION attribute to mets element
 
 **Discussion**
-
-
+While having a VERSION attribute might be useful, there are at least a couple alternatives that could be used to indicate to which version of METS a specific document conforms.  One is to use the optional but standardized xsi:schemaLocation attribute to reference a specific version of the METS schema
 
 #### Add PID and PIDTYPE attributes to various METS sections
 
