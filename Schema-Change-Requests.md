@@ -19,6 +19,8 @@ While having a VERSION attribute might be useful, there are at least a couple al
 
 Another method used to specify a specific version of METS is via a profile.  A METS profile may require a specific version of METS, by specifying a specific profile the METS document is in essence declaring that it conforms to a specific version of METS.
 
+One other factor to consider is that since all 1.x schema are backward-compatible with documents that conform with earlier 1.x schema, a sophisticated parser could query for certain elements or attributes in a document to determine which version of the METS schema it complies with.  NOTE:  This might make 
+
 #### Add PID and PIDTYPE attributes to various METS sections
 
 **Discussion**
