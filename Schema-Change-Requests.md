@@ -1,4 +1,4 @@
-## Possible change for next METS 1.x release (2013)
+## Possible change for METS 1.10 release (2013)
 ### From the National Digital Library of Finland
 [Original Request from NDL Finland](https://github.com/mets/wiki/blob/master/ChangeRequests/NDL-Finland-METS-changes.pdf)
 #### Add some new MDTYPE values: LIDO, EN15744, EN15907  
@@ -13,7 +13,9 @@ interoperability of metadata: Element sets and structures, see http://filmstanda
 #### Add VERSION attribute to mets element
 
 **Discussion**
-While having a VERSION attribute might be useful, there are at least a couple alternatives that could be used to indicate to which version of METS a specific document conforms.  One is to use the optional but standardized xsi:schemaLocation attribute to reference a specific version of the METS schema
+While having a VERSION attribute might be useful, there are at least a couple alternatives that could be used to indicate to which version of METS a specific document conforms.  One is to use the optional and standard xsi:schemaLocation attribute to reference a specific version of the METS schema.  Currently the latest METS schema is always avaialble at http://www.loc.gov/standards/mets/mets.xsd.  However, all previous versions of the schema are also available at specific URLs, such as http://www.loc.gov/standards/mets/version18/mets.xsd.  Thus, to indicate that a METS document conforms to a specific version you could add this attribute to the root mets element:
+
+'xsi:schemaLocation="http://www.loc.gov/METS/ http://www.loc.gov/standards/mets/version18/mets.xsd"'
 
 #### Add PID and PIDTYPE attributes to various METS sections
 
