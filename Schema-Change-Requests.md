@@ -15,7 +15,9 @@ interoperability of metadata: Element sets and structures, see http://filmstanda
 **Discussion**
 While having a VERSION attribute might be useful, there are at least a couple alternatives that could be used to indicate to which version of METS a specific document conforms.  One is to use the optional and standard xsi:schemaLocation attribute to reference a specific version of the METS schema.  Currently the latest METS schema is always avaialble at http://www.loc.gov/standards/mets/mets.xsd.  However, all previous versions of the schema are also available at specific URLs, such as http://www.loc.gov/standards/mets/version18/mets.xsd.  Thus, to indicate that a METS document conforms to a specific version you could add this attribute to the root mets element:
 
-'xsi:schemaLocation="http://www.loc.gov/METS/ http://www.loc.gov/standards/mets/version18/mets.xsd"'
+`xsi:schemaLocation="http://www.loc.gov/METS/ http://www.loc.gov/standards/mets/version18/mets.xsd"`
+
+Another method used to specify a specific version of METS is via a profile.  A METS profile may require a specific version of METS, by specifying a specific profile the METS document is in essence declaring that it conforms to a specific version of METS.
 
 #### Add PID and PIDTYPE attributes to various METS sections
 
