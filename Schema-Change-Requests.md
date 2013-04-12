@@ -1,4 +1,4 @@
-# Possible change for next METS 1.x release (2013)
+## Possible change for next METS 1.x release (2013)
 ## From the National Digital Library of Finland
 ### Add some new MDTYPE values
 * LIDO (Lightweight Information Describing Objects, see http://lido-schema.org/)
