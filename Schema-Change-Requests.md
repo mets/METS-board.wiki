@@ -19,7 +19,9 @@ While having a VERSION attribute might be useful, there are at least a couple al
 
 Another method used to specify a specific version of METS is via a profile.  A METS profile may require a specific version of METS, by specifying a specific profile the METS document is in essence declaring that it conforms to a specific version of METS.
 
-One other factor to consider is that since all 1.x schema are backward-compatible with documents that conform with earlier 1.x schema, a sophisticated parser could query for certain elements or attributes in a document to determine which version of the METS schema it complies with.  NOTE:  This might make 
+One other factor to consider is that since all 1.x schema are backward-compatible with documents that conform with earlier 1.x schema, a sophisticated parser could query for certain elements or attributes in a document to determine which version of the METS schema it complies with.  NOTE:  This might make for an interesting Schematron project: a Schematron which identifies the lowest METS Schema that can be used to validate a given METS document.
+
+TGH: My inclination is to reject this request.
 
 #### Add PID and PIDTYPE attributes to various METS sections
 
@@ -28,11 +30,16 @@ One other factor to consider is that since all 1.x schema are backward-compatibl
 #### Add LANGUAGE attribute to the mdWrap element
 
 **Discussion**
+We should investigate importing the 'xml:' namespace, http://www.w3.org/XML/1998/namespace, to the METS schema.  This would allow the addition of an xml:lang, as well as other predefined attributes to any of the METS elements.
+
+`<xs:import namespace="http://www.w3.org/XML/1998/namespace" schemaLocation="http://www.loc.gov/mods/xml.xsd"/>`
+
+The other thing to consider is the XML document that is being wrapped.  In an ideal world the XML document being wrapped would be able to declare is language independent of METS.
 
 #### Modify the CREATED attribute wherever it occurs to accept partial and inaccurate dates in the EDTF format
 
 **Discussion**
-This would be a non-backward-compatible change because the EDTF format is not compatible with the xsd:dateTime data type that is currently used for this attribute.  I suspect that all parsers which currently consume METS and care about the CREATED attribute expect it to be a valid dateTime value and would have real problems when encountering any other value.  For this reason I think we should reject this request as it stands.  However, there might be alternatives which are backward compatible.  For example, the addition of an EDTF-CREATED attribute which accepts EDTF formatted dates.  Another better possibility is a FREEFORM-CREATED attribute with the same semantics as CREATED but which accepts any string, and to go along with it FREEFORM-CREATED-TYPE which could have some enumerated values to indicate what type of date the FREEFORM-CREATED attribute contains, such as ISO-8601, EDTF, W3CDTF, xsd:dateTime, etc.  I'm not thrilled with any of these suggestions, and maybe this kind of change should be deferred to the METS 2 schema overhaul.
+This would be a non-backward-compatible change because the EDTF format is not compatible with the xsd:dateTime data type that is currently used for this attribute.  I suspect that all parsers which currently consume METS and care about the CREATED attribute expect it to be a valid dateTime value and would have real problems when encountering any other value.  For this reason we should probably reject this request as it stands.  However, there might be alternatives which are backward compatible.  For example, the addition of an EDTF-CREATED attribute which accepts EDTF formatted dates.  Another better possibility is a FREEFORM-CREATED attribute with the same semantics as CREATED but which accepts any string, and to go along with it FREEFORM-CREATED-TYPE which could have some enumerated values to indicate what type of date the FREEFORM-CREATED attribute contains, such as ISO-8601, EDTF, W3CDTF, xsd:dateTime, etc.  I'm not thrilled with any of these suggestions, and maybe this kind of change should be deferred to the METS 2 schema overhaul.
 
 **Questions**
 Is this really the first time this request has come up?
