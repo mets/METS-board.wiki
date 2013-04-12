@@ -1,6 +1,6 @@
 ## Possible change for next METS 1.x release (2013)
-## From the National Digital Library of Finland
-### Add some new MDTYPE values
+### From the National Digital Library of Finland
+#### Add some new MDTYPE values
 * LIDO (Lightweight Information Describing Objects, see http://lido-schema.org/)
 * EN15744 (CEN TC 372 Metadata standard EN 15744:2009 : Film identification - Minimum
 set of metadata for cinematographic works, see http://filmstandards.org/)
