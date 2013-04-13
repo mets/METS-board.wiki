@@ -30,11 +30,11 @@ TGH: My inclination is to reject this request.
 #### Add LANGUAGE attribute to the mdWrap element
 
 **Discussion**
-We should investigate importing the 'xml:' namespace, http://www.w3.org/XML/1998/namespace, to the METS schema.  This would allow the addition of an xml:lang, as well as other predefined attributes to any of the METS elements.
+We should investigate importing the 'xml:' namespace, http://www.w3.org/XML/1998/namespace, to the METS schema and allowing the addition of an xml:lang attribute to any of the METS elements.
 
 `<xs:import namespace="http://www.w3.org/XML/1998/namespace" schemaLocation="http://www.loc.gov/mods/xml.xsd"/>`
 
-The other thing to consider is the XML document that is being wrapped.  In an ideal world the XML document being wrapped would be able to declare is language independent of METS.
+The other thing to consider is the XML document that is being wrapped.  In an ideal world the XML document being wrapped would be able to declare its language independent of METS, meaning that METS would not need to declare the language.
 
 #### Modify the CREATED attribute wherever it occurs to accept partial and inaccurate dates in the EDTF format
 
