@@ -5,6 +5,7 @@
 Times are:<br>
 8 am US Pacific Daylight Savings time<br>
 9 am US Mountain Daylight Savings time<br>
+10 am US Central Daylight Savings time<br>
 11 am US Eastern Daylight Savings time<br>
 4 pm Europe/London Daylight Savings time<br>
 5 pm Europe/Berlin Daylight Savings time<br>
