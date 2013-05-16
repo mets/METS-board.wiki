@@ -34,7 +34,16 @@ We should investigate importing the 'xml:' namespace, http://www.w3.org/XML/1998
 
 `<xs:import namespace="http://www.w3.org/XML/1998/namespace" schemaLocation="http://www.loc.gov/mods/xml.xsd"/>`
 
-The other thing to consider is the XML document that is being wrapped.  In an ideal world the XML document being wrapped would be able to declare its language independent of METS, meaning that METS would not need to declare the language.
+The other thing to consider is the XML document that is being wrapped.  In an ideal world the XML document being wrapped would be able to declare its language independent of METS, meaning that METS would not need to declare the language.  Here is a quick review of how the METS endorsed schema handle language:
+
+* DC -- most XML schema for DC use the xml:lang attribute 
+* DDI -- uses the xml:lang attribute
+* EAC-CPF -- uses the xml:lang attribute
+* EAD -- uses a custom langcode attribute
+* FGDC -- 
+* ...
+
+If it looks as if most endorsed external schema already have support for expressing the language of encoding in some fashion, I would be inclined to recommend that the external schema's mechanism be used for this instead of adding an attribute to METS.  Although there may still be aspecyts of METS that could benefit from a language indicator for example any of the human-readable portions of the METS data itself such as div labels, for example.
 
 #### Modify the CREATED attribute wherever it occurs to accept partial and inaccurate dates in the EDTF format
 
