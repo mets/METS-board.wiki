@@ -1,4 +1,7 @@
 ## Possible change for METS 1.10 release (2013)
+### From Jerome McDonough
+#### Add new allowed value to the <transformFile> TRANSFORMTYPE attribute: diskmount
+Just hit a situation in a research project that suggests a slight deficiency in the allowable values for the METS transformFile TRANSFORMTYPE attribute.  Currently it allows for decryption or decompression.  What if the overarching file is an ISO disk image (or other disk image file)?  It doesn't need decompressing or decryption, it needs to be mounted as a disk subsystem to access the subsidiary files.  If we want to keep the initial letter 'd' theme running, how about decryption, decompression and diskmount?
 ### From the National Digital Library of Finland
 [Original Request from NDL Finland](https://github.com/mets/wiki/blob/master/ChangeRequests/NDL-Finland-METS-changes.pdf)
 #### Add some new MDTYPE values: LIDO, EN15744, EN15907  
