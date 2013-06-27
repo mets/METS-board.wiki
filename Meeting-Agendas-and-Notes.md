@@ -21,7 +21,7 @@ Times are:<br>
 <li>[[February 21, 2013 Agenda|February-21,-2013-Agenda]]</li>
 <li>April 4, 2013 (cancelled)</li>
 <li>[[May 16, 2013|May-16,-2013]]</li>
-<li>June 27, 2013</li>
+<li>[[June 27, 2013|June-27,-2013-Agenda</li>
 <li>Aug 8, 2013</li>
 <li>Sept 19, 2013</li>
 </ul>
