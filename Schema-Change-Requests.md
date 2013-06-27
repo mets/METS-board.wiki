@@ -12,6 +12,7 @@ set of metadata for cinematographic works, see http://filmstandards.org/)
 interoperability of metadata: Element sets and structures, see http://filmstandards.org/)
 
 **Discussion**
+We will add LIDO.
 
 #### Add VERSION attribute to mets element
 
@@ -26,9 +27,12 @@ One other factor to consider is that since all 1.x schema are backward-compatibl
 
 TGH: My inclination is to reject this request.
 
+Rejected.
+
 #### Add PID and PIDTYPE attributes to various METS sections
 
 **Discussion**
+Assigned a PID to specific description
 
 #### Add LANGUAGE attribute to the mdWrap element
 
