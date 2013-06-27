@@ -11,3 +11,7 @@ TPDL 2014 – query sent to organizers 5/20
      1. National Library of Finland
      2. Jerome McDonough
 * METS 2 New Version Powerpoint (Sébastien)
+
+
+
+TPDL = International Conference on Theory and Practice of Digital Libraries http://www.tpdl.eu
