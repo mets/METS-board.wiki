@@ -52,10 +52,16 @@ The other thing to consider is the XML document that is being wrapped.  In an id
 
 If it looks as if most endorsed external schema already have support for expressing the language of encoding in some fashion, I would be inclined to recommend that the external schema's mechanism be used for this instead of adding an attribute to METS.  Although there may still be aspects of METS that could benefit from a language indicator for example any of the human-readable portions of the METS data itself such as div labels, for example.
 
+There example may be invalid.
+
+More flexible to have language expressed at individual field or element level instead of at a global level for all wrapped content.
+
 #### Modify the CREATED attribute wherever it occurs to accept partial and inaccurate dates in the EDTF format
 
 **Discussion**
 This would be a non-backward-compatible change because the EDTF format is not compatible with the xsd:dateTime data type that is currently used for this attribute.  I suspect that all parsers which currently consume METS and care about the CREATED attribute expect it to be a valid dateTime value and would have real problems when encountering any other value.  For this reason we should probably reject this request as it stands.  However, there might be alternatives which are backward compatible.  For example, the addition of an EDTF-CREATED attribute which accepts EDTF formatted dates.  Another better possibility is a FREEFORM-CREATED attribute with the same semantics as CREATED but which accepts any string, and to go along with it FREEFORM-CREATED-TYPE which could have some enumerated values to indicate what type of date the FREEFORM-CREATED attribute contains, such as ISO-8601, EDTF, W3CDTF, xsd:dateTime, etc.  I'm not thrilled with any of these suggestions, and maybe this kind of change should be deferred to the METS 2 schema overhaul.
+
+The anyAttribute would fulfill this request.
 
 **Questions**
 Is this really the first time this request has come up?
