@@ -32,7 +32,7 @@ Rejected.
 #### Add PID and PIDTYPE attributes to various METS sections
 
 **Discussion**
-Assigned a PID to specific description
+Exploring the option of adding anyAttribute to address this and future request to add similar attributes.
 
 #### Add LANGUAGE attribute to the mdWrap element
 
@@ -50,7 +50,7 @@ The other thing to consider is the XML document that is being wrapped.  In an id
 * FGDC -- 
 * ...
 
-If it looks as if most endorsed external schema already have support for expressing the language of encoding in some fashion, I would be inclined to recommend that the external schema's mechanism be used for this instead of adding an attribute to METS.  Although there may still be aspecyts of METS that could benefit from a language indicator for example any of the human-readable portions of the METS data itself such as div labels, for example.
+If it looks as if most endorsed external schema already have support for expressing the language of encoding in some fashion, I would be inclined to recommend that the external schema's mechanism be used for this instead of adding an attribute to METS.  Although there may still be aspects of METS that could benefit from a language indicator for example any of the human-readable portions of the METS data itself such as div labels, for example.
 
 #### Modify the CREATED attribute wherever it occurs to accept partial and inaccurate dates in the EDTF format
 
