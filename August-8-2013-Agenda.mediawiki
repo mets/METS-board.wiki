@@ -13,7 +13,7 @@
 
 * Change Requests
 **Betsy/Tom update wiki
-** Betsy/Tom update action items on github
+** Betsy/Tom update 'issues' on github
 **Tom communicate with Finland/Jerry
 ** Based on responses, formulate message for public review on list
 
