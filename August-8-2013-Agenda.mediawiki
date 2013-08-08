@@ -12,6 +12,10 @@
 **[[Steering Committee Members|http://www.tpdl.eu/steering-committee;jsessionid=CFCE4F37F23147542E4FC9C94825CE7C]]
 
 * Change Requests
+**Betsy/Tom update wiki
+** Betsy/Tom update action items on github
+**Tom communicate with Finland/Jerry
+** Based on responses, formulate message for public review on list
 
 * Explore how future versions of METS and PREMIS might interrelate
 **Sebastien's Presentation
