@@ -17,6 +17,8 @@
 **Tom communicate with Finland/Jerry
 ** Based on responses, formulate message for public review on list
 
+* Ramlet (Nancy)
+
 * Explore how future versions of METS and PREMIS might interrelate
 **Sebastien's Presentation
 **Tom's concrete exploration of this topic is at https://github.com/mets/METS2 (We ran out of time at the last call.)
