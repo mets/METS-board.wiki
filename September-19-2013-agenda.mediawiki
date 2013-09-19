@@ -9,3 +9,4 @@
 **Licensing
 ***Nate will check at LC to verify that there is no problem with this.  Nate will communicate with Leah.
 *Planning for Fall 2013 DLF Meeting
+*Change request from National Library of Wales to add RDF to MDTYPE
