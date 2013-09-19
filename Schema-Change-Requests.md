@@ -17,10 +17,11 @@ Would it also be possible to include RDF as a recognised MDTYPE attribute value?
 ### From Jerome McDonough
 #### Add new allowed value to the transformFile TRANSFORMTYPE attribute: diskmount
 Just hit a situation in a research project that suggests a slight deficiency in the allowable values for the METS transformFile TRANSFORMTYPE attribute.  Currently it allows for decryption or decompression.  What if the overarching file is an ISO disk image (or other disk image file)?  It doesn't need decompressing or decryption, it needs to be mounted as a disk subsystem to access the subsidiary files.  If we want to keep the initial letter 'd' theme running, how about decryption, decompression and diskmount?
-### From the National Digital Library of Finland
-[Original Request from NDL Finland](https://github.com/mets/wiki/blob/master/ChangeRequests/NDL-Finland-METS-changes.pdf)
 
 This request was withdrawn.  MIME Type of disk image file can also be used affect same functionality.
+
+### From the National Digital Library of Finland
+[Original Request from NDL Finland](https://github.com/mets/wiki/blob/master/ChangeRequests/NDL-Finland-METS-changes.pdf)
 #### Add some new MDTYPE values: LIDO, EN15744, EN15907  
 * LIDO (Lightweight Information Describing Objects, see http://lido-schema.org/)
 * EN15744 (CEN TC 372 Metadata standard EN 15744:2009 : Film identification - Minimum
