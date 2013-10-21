@@ -9,10 +9,10 @@ Austin, Texas
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_Discuss, Brainstorm, Prioritize_  
 **10:00** Internal Procedures and Mechanisms (Room 107)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_Discuss, Assess, Plan_  
-&nbsp;&nbsp;&nbsp;&nbsp;* Membership/recruitment/chairmanship
-&nbsp;&nbsp;&nbsp;&nbsp;* Teleconferences frequency/schedule/infrastructure
-&nbsp;&nbsp;&nbsp;&nbsp;* Backup/mirror site for schema
-&nbsp;&nbsp;&nbsp;&nbsp;* Github as a tool for wiki/documentation  
+** Membership/recruitment/chairmanship
+**Teleconferences frequency/schedule/infrastructure
+** Backup/mirror site for schema
+** Github as a tool for wiki/documentation  
 
 **10:45** Break  
 **11:00** Formal adoption of 1.10 Schema changes  
