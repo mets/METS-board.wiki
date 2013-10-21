@@ -18,7 +18,7 @@ Discuss, Assess, Plan
 **11:15** Open Floor – Other presentations; updates on other initiatives; continued work on topic from earlier discussion  
 **12:00** Lunch (Provided in Tejas, the conference dining hall (2nd floor))  
 **1:00** METS 2.0 Presentation and Discussion (Tom, Classroom 107)  
-****2:30**** Communication Documentation Issues(Classroom 107)  
+**2:30** Communication Documentation Issues(Classroom 107)  
 New editions of documentation, incorporating latest version of schema
 METS Profile New XSLT, XSL-FO – Review of progress, next steps
 **3:00** Snack Break 3rd (Floor)  
