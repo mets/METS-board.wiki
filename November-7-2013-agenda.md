@@ -1,12 +1,12 @@
-**DLF Conference  **
+**DLF Conference**  
 Thursday, November 7, 2013  
 Austin, Texas 
-**Agenda  ** 
+**Agenda**   
 
 **8:00** Breakfast (Hot Items – 3rd Floor)  
 **9:00** Welcome, Introductions, Review/Revise Agenda, if needed (Room 107)  
 **9:15** Board's Mission for the Upcoming Year (Room 107)  
-*Discuss, Brainstorm, Prioritize  
+Discuss, Brainstorm, Prioritize  
 **10:00** Internal Procedures and Mechanisms (Room 107)  
 Discuss, Assess, Plan  
 * Membership/recruitment/chairmanship
