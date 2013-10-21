@@ -1,12 +1,12 @@
 **DLF Conference**  
 Thursday, November 7, 2013  
-Austin, Texas 
+Austin, Texas   
 **Agenda**   
 
 **8:00** Breakfast (Hot Items – 3rd Floor)  
 **9:00** Welcome, Introductions, Review/Revise Agenda, if needed (Room 107)  
 **9:15** Board's Mission for the Upcoming Year (Room 107)  
-Discuss, Brainstorm, Prioritize  
+_Discuss, Brainstorm, Prioritize_  
 **10:00** Internal Procedures and Mechanisms (Room 107)  
 Discuss, Assess, Plan  
 * Membership/recruitment/chairmanship
@@ -22,7 +22,7 @@ Discuss, Assess, Plan
 **2:30** Communication Documentation Issues(Classroom 107)  
 New editions of documentation, incorporating latest version of schema
 METS Profile New XSLT, XSL-FO – Review of progress, next steps
-**3:00** Snack Break 3rd (Floor)  
+**3:00** Snack Break (3rd Floor)  
 **3:30** Open and Wrap up (Classroom 107)  
 **4:30** Adjourn  
 
