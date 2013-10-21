@@ -12,7 +12,7 @@ Discuss, Assess, Plan
 * Membership/recruitment/chairmanship
 * Teleconferences frequency/schedule/infrastructure
 * Backup/mirror site for schema
-* Github as a tool for wiki/documentation
+* Github as a tool for wiki/documentation  
 **10:45** Break  
 **11:00** Formal adoption of 1.10 Schema changes  
 **11:15** Open Floor – Other presentations; updates on other initiatives; continued work on topic from earlier discussion  
