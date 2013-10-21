@@ -10,11 +10,11 @@
 **9:15** Board's Mission for the Upcoming Year (Room 107)  
 Discuss, Brainstorm, Prioritize  
 **10:00** Internal Procedures and Mechanisms (Room 107)  
-Discuss, Assess, Plan  
-•	Membership/recruitment/chairmanship
-•	Teleconferences frequency/schedule/infrastructure
-•	Backup/mirror site for schema
-•	Github as a tool for wiki/documentation
+          Discuss, Assess, Plan  
+* Membership/recruitment/chairmanship
+* Teleconferences frequency/schedule/infrastructure
+* Backup/mirror site for schema
+* Github as a tool for wiki/documentation
 **10:45** Break  
 **11:00** Formal adoption of 1.10 Schema changes  
 **11:15** Open Floor – Other presentations; updates on other initiatives; continued work on topic from earlier discussion  
@@ -29,6 +29,6 @@ METS Profile New XSLT, XSL-FO – Review of progress, next steps
 
   
 ### Administrivia
-Location: Classroom 107
-Guest Attendees: Frederick Zarndt, Consultant
-DLF Contact: Louisa Kwasigroch <lkwasigroch@CLIR.ORG>
+Location: Classroom 107  
+Guest Attendees: Frederick Zarndt, Consultant  
+DLF Contact: Louisa Kwasigroch <lkwasigroch@CLIR.ORG>  
