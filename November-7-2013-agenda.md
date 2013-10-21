@@ -6,13 +6,13 @@ Austin, Texas
 **8:00** Breakfast (Hot Items – 3rd Floor)  
 **9:00** Welcome, Introductions, Review/Revise Agenda, if needed (Room 107)  
 **9:15** Board's Mission for the Upcoming Year (Room 107)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_Discuss, Brainstorm, Prioritize_  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_Discuss, Brainstorm, Prioritize_  
 **10:00** Internal Procedures and Mechanisms (Room 107)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_Discuss, Assess, Plan_  
-* Membership/recruitment/chairmanship
-* Teleconferences frequency/schedule/infrastructure
-* Backup/mirror site for schema
-* Github as a tool for wiki/documentation  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_Discuss, Assess, Plan_  
+&nbsp;&nbsp;&nbsp;&nbsp;* Membership/recruitment/chairmanship
+&nbsp;&nbsp;&nbsp;&nbsp;* Teleconferences frequency/schedule/infrastructure
+&nbsp;&nbsp;&nbsp;&nbsp;* Backup/mirror site for schema
+&nbsp;&nbsp;&nbsp;&nbsp;* Github as a tool for wiki/documentation  
 
 **10:45** Break  
 **11:00** Formal adoption of 1.10 Schema changes  
