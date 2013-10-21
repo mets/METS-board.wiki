@@ -10,7 +10,7 @@ Austin, Texas
 **10:00** Internal Procedures and Mechanisms (Room 107)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_Discuss, Assess, Plan_  
 ** Membership/recruitment/chairmanship
-**Teleconferences frequency/schedule/infrastructure
+** Teleconferences frequency/schedule/infrastructure
 ** Backup/mirror site for schema
 ** Github as a tool for wiki/documentation  
 
