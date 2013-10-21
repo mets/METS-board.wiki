@@ -23,6 +23,7 @@ Austin, Texas
 * New editions of documentation, incorporating latest version of schema
 METS Profile 
 * New XSLT, XSL-FO – Review of progress, next steps
+
 **3:00** Snack Break (3rd Floor)  
 **3:30** Open and Wrap up (Classroom 107)  
 **4:30** Adjourn  
