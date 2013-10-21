@@ -6,9 +6,9 @@ Austin, Texas
 **8:00** Breakfast (Hot Items – 3rd Floor)  
 **9:00** Welcome, Introductions, Review/Revise Agenda, if needed (Room 107)  
 **9:15** Board's Mission for the Upcoming Year (Room 107)  
-_Discuss, Brainstorm, Prioritize_  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_Discuss, Brainstorm, Prioritize_  
 **10:00** Internal Procedures and Mechanisms (Room 107)  
-Discuss, Assess, Plan  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_Discuss, Assess, Plan_  
 * Membership/recruitment/chairmanship
 * Teleconferences frequency/schedule/infrastructure
 * Backup/mirror site for schema
