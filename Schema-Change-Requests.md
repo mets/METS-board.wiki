@@ -3,6 +3,7 @@
 #### Add RDF to the allowed values for MDTYPE
 Would it also be possible to include RDF as a recognised MDTYPE attribute value?  At present we are placing this as follows MDTYPE="OTHER" OTHERMDTYPE="RDF" but as we use RDF in all our METS documents it would be nice to have this as a recognized value so that we could place it as follows...
 
+```xml
     <METS:mdWrap MDTYPE="RDF">
       <METS:xmlData>
         <rdf:RDF>
@@ -12,7 +13,7 @@ Would it also be possible to include RDF as a recognised MDTYPE attribute value?
         </rdf:RDF>
       </METS:xmlData>
     </METS:mdWrap>
-        
+```        
 
 ### From Jerome McDonough
 #### Add new allowed value to the transformFile TRANSFORMTYPE attribute: diskmount
