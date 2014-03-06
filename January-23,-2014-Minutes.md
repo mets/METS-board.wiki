@@ -52,29 +52,18 @@ Attending: Betsy Post (recording), Thomas Habing, Markus Enders, Richard Gartner
 </ul>
 </ul>
 ### Review of Current Year's Goals
-Goal #1: METS 1.0 maintenance
-Stay the course. Tom is finding GitHub issue tracking system useful;
-will continue his effective management of the process.
-Goal #2: Focus on documentation for 1.10 including updating
-Primer
-oLeah has recruited Georgetown Law staff who are new to METS
-to do a close reading of the Primer. They are taking notes and
-giving feedback about what is confusing. She will analyze the
-feedback and incorporate it into a draft for an updated edition.
-Nancy will contact Leah about Primer errors discovered during
-RAMLET work and reported on the SocialText wiki. Expect that
-the revisions will be minor.
-oLeah can access the public SocialText and has moved much stuff
-over to GitHub. Brian will try to get Leah onto the private part of
-SocialText using her new contact info. If this fails, Betsy will
-download the content and share it with Leah.
-oThe new edition will need to incorporate the latest version of
-schema METS Profile
-Goal# 3: Continue METS 2.0 data modeling exploration and
-development
-We will defer the creation of the small subgroup that will work on this
-until we identify the new Board members. We will consider the needs
-for this goal as we review applications.
+**Goal #1: METS 1.0 maintenance**
+Stay the course. Tom is finding GitHub issue tracking system useful; will continue his effective management of the process.
+**Goal #2: Focus on documentation for 1.10 including updating**
+Primer<br>
+<ul>
+<li>Leah has recruited Georgetown Law staff who are new to METS to do a close reading of the Primer. They are taking notes and giving feedback about what is confusing. She will analyze the feedback and incorporate it into a draft for an updated edition.</li>
+<li>Nancy will contact Leah about Primer errors discovered during RAMLET work and reported on the SocialText wiki. Expect that the revisions will be minor.</li>
+<li>Leah can access the public SocialText and has moved much stuff over to GitHub. Brian will try to get Leah onto the private part of SocialText using her new contact info. If this fails, Betsy will
+download the content and share it with Leah.</li>
+<li>The new edition will need to incorporate the latest version of schema METS Profile</li>
+**Goal# 3: Continue METS 2.0 data modeling exploration and development**
+We will defer the creation of the small subgroup that will work on this until we identify the new Board members. We will consider the needs for this goal as we review applications.
 ### Catalogs – Statement Recommendations
 Leah identified to take on the following task:
 Add something to our documentation indicating it is a best practice to
