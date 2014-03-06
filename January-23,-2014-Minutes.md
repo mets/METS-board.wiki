@@ -7,10 +7,10 @@ Jean-Philippe Moreux, Frederick Zarndt<br>
 ### Membership Discussion<br>
 * Membership policies are documented on LC site<br>
 * Membership Committee:<br>
-* Tom<br>
-* Betsy<br>
-* Robin<br>
-* Richard<br>
+** Tom<br>
+** Betsy<br>
+** Robin<br>
+** Richard<br>
 •Membership Committee charge:
 oReview applications (January/February)
 oMake recommendations (Late February)
