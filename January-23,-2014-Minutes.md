@@ -33,7 +33,7 @@ Attending: Betsy Post (recording), Thomas Habing, Markus Enders, Richard Gartner
 <ul>
 <li>Problem affects METS list and METS-Board</li>
 <li>Some of Tom's e-mails are not being posted – with no warning to Tom</li>
-<li>Problem could be complex messages with html tags; simplemessages seem to go through</li>
+<li>Problem could be complex messages with html tags; simple messages seem to go through</li>
 <li>Tom will send Nate "failed" for troubleshooting</li>
 </ul>
 <li>METS 1.10 Schema (Tom)</li>
@@ -65,11 +65,12 @@ download the content and share it with Leah.</li>
 **Goal# 3: Continue METS 2.0 data modeling exploration and development**<br>
 We will defer the creation of the small subgroup that will work on this until we identify the new Board members. We will consider the needs for this goal as we review applications.
 ### Catalogs – Statement Recommendations<br>
-Leah identified to take on the following task:
+Leah identified to take on the following task:<br>
+_Add something to our documentation indicating it is a best practice to make catalogs and a reference that shows how to make/implement a catalog._
 <ul>
-<li>Add something to our documentation indicating it is a best practice to make catalogs and a reference that shows how to make/implement a catalog.</li>
-<li>We may want to refer to best practices in our Primer, but also on a METS page on the wiki or LC site.</li>
-<li>Betsy will forward to Leah e-mails sent during the recent government shutdown. Jukka Kervinen may also be a resource as we believe he implemented a catalog during the shutdown.</li>
+<li>We may want to refer to best practices in our Primer, but also on a METS page on the wiki or LC site.</li> 
+<li>Betsy will forward to Leah e-mails sent during the recent government shutdown.</li>
+<li>Jukka Kervinen may also be a resource as we believe he implemented a catalog during the shutdown.</li>
 </ul>
 ### Face-to-Face Meeting Fall 2014
 Fall 2014 meeting will take place in conjunction with the Sept 8-12 joint JCDL/TPDL meeting to be held in London at the British Library. A small group will work on a proposal for a workshop or paper in time for the March submission
