@@ -53,7 +53,7 @@ Attending: Betsy Post (recording), Thomas Habing, Markus Enders, Richard Gartner
 </ul>
 ### Review of Current Year's Goals
 **Goal #1: METS 1.0 maintenance**
-Stay the course. Tom is finding GitHub issue tracking system useful; will continue his effective management of the process.
+Stay the course. Tom is finding GitHub issue tracking system useful; will continue his effective management of the process.<br>
 **Goal #2: Focus on documentation for 1.10 including updating**
 Primer<br>
 <ul>
@@ -62,25 +62,21 @@ Primer<br>
 <li>Leah can access the public SocialText and has moved much stuff over to GitHub. Brian will try to get Leah onto the private part of SocialText using her new contact info. If this fails, Betsy will
 download the content and share it with Leah.</li>
 <li>The new edition will need to incorporate the latest version of schema METS Profile</li>
-**Goal# 3: Continue METS 2.0 data modeling exploration and development**
+</ul>
+**Goal# 3: Continue METS 2.0 data modeling exploration and development**<br>
 We will defer the creation of the small subgroup that will work on this until we identify the new Board members. We will consider the needs for this goal as we review applications.
-### Catalogs – Statement Recommendations
+### Catalogs – Statement Recommendations<br>
 Leah identified to take on the following task:
-Add something to our documentation indicating it is a best practice to
-make catalogs and a reference that shows how to make/implement a
-catalog.
-We may want to refer to best practices in our Primer, but also on a
-METS page on the wiki or LC site.
-Betsy will forward to Leah e-mails sent during the recent government
-shutdown. Jukka Kervinen may also be a resource as we believe he
-implemented a catalog during the shutdown.
+<ul>
+<li>Add something to our documentation indicating it is a best practice to make catalogs and a reference that shows how to make/implement a catalog.</li>
+<li>We may want to refer to best practices in our Primer, but also on a METS page on the wiki or LC site.</li>
+<li>Betsy will forward to Leah e-mails sent during the recent government shutdown. Jukka Kervinen may also be a resource as we believe he implemented a catalog during the shutdown.</li>
+</ul>
 ### Face-to-Face Meeting Fall 2014
-Fall 2014 meeting will take place in conjunction with the Sept 8-12 joint
-JCDL/TPDL meeting to be held in London at the British Library. A small
-group will work on a proposal for a workshop or paper in time for the
-March submission
+Fall 2014 meeting will take place in conjunction with the Sept 8-12 joint JCDL/TPDL meeting to be held in London at the British Library. A small group will work on a proposal for a workshop or paper in time for the March submission
 deadlines:
-oNancy
-oRichard
-oMarkus
-oTom
+<ul>
+<li>Nancy</li>
+<li>Richard</li>
+<li>Markus</li>
+<li>Tom</li>
