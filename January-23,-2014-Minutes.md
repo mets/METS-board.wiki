@@ -1,4 +1,4 @@
-METS Board Teleconference Summary
+METS Board Teleconference Summary<br>
 Thursday, January 23, 2014
 Attending: Betsy Post (recording), Thomas Habing, Markus Enders,
 Richard Gartner, Nancy Hoebelheinrich, Leah Prescott, Tobias Steinke,
