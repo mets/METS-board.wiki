@@ -1,4 +1,8 @@
+METS Board Space
 ***
+Announcements<br>
+This is a private wiki for the METS Board.<br>
+
 [METS Primer (Revised)](https://github.com/mets/wiki/blob/master/METSPrimerRevised.doc)
 
 * [METS website](http://www.loc.gov/standards/mets/mets-board.html)
