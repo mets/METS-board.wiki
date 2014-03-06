@@ -29,6 +29,6 @@ Times are:<br>
 
 <h3>2014 Meetings</h3>
 <ul>
-<li>[January 23, 2014](https://github.com/mets/wiki/wiki/January-23,-2014-Minutes)</li>
+<li>[[January-23,-2014-Minutes|January 23, 2014]]</li>
 <li>March 6, 2014</li>
 </ul>
