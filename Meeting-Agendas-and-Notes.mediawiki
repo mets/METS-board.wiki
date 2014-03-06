@@ -11,6 +11,9 @@ Times are:<br>
 5 pm Europe/Berlin Daylight Savings time<br>
 6 pm Europe/Helsinki Daylight Savings time</p>
 
+<h3>2011 Meetings</h3>
+DLF Fall Forum, Baltimore<br>
+
 <h3>2012 Meetings</h3>
 <ul>
 <li><a href="https://github.com/mets/wiki/wiki/METS-Editorial-Board-Meeting,-DLF-Nov.-2,-2012,-Denver">DLF Fall Forum, Nov. 2, 2012, Denver</a></li>
