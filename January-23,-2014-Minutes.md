@@ -4,7 +4,7 @@ Attending: Betsy Post (recording), Thomas Habing, Markus Enders,
 Richard Gartner, Nancy Hoebelheinrich, Leah Prescott, Tobias Steinke,
 Brian Tingle, Nate Trail, Robin Wendler,
 Jean-Philippe Moreux, Frederick Zarndt<br>
-Membership Discussion<br>
+### Membership Discussion<br>
 Membership policies are documented on LC site<br>
 Membership Committee:<br>
 Tom<br>
