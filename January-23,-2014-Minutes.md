@@ -52,10 +52,9 @@ Attending: Betsy Post (recording), Thomas Habing, Markus Enders, Richard Gartner
 </ul>
 </ul>
 ### Review of Current Year's Goals
-**Goal #1: METS 1.0 maintenance**
+**Goal #1: METS 1.0 maintenance**<br>
 Stay the course. Tom is finding GitHub issue tracking system useful; will continue his effective management of the process.<br>
-**Goal #2: Focus on documentation for 1.10 including updating**
-Primer<br>
+**Goal #2: Focus on documentation for 1.10 including updating Primer**<br>
 <ul>
 <li>Leah has recruited Georgetown Law staff who are new to METS to do a close reading of the Primer. They are taking notes and giving feedback about what is confusing. She will analyze the feedback and incorporate it into a draft for an updated edition.</li>
 <li>Nancy will contact Leah about Primer errors discovered during RAMLET work and reported on the SocialText wiki. Expect that the revisions will be minor.</li>
