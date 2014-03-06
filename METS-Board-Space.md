@@ -1,4 +1,4 @@
-***
+welcome
 [METS Primer (Revised)](https://github.com/mets/wiki/blob/master/METSPrimerRevised.doc)
 
 * [METS website](http://www.loc.gov/standards/mets/mets-board.html)
