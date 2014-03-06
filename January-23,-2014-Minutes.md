@@ -1,93 +1,64 @@
 METS Board Teleconference Summary<br>
-Thursday, January 23, 2014
+Thursday, January 23, 2014<br>
 Attending: Betsy Post (recording), Thomas Habing, Markus Enders,
 Richard Gartner, Nancy Hoebelheinrich, Leah Prescott, Tobias Steinke,
 Brian Tingle, Nate Trail, Robin Wendler,
-Jean-Philippe Moreux, Frederick Zarndt
-Membership Discussion
-•
-Membership policies are documented on LC site
-•
-Membership Committee:
-o
-Tom
-o
-Betsy
-o
-Robin
-o
-Richard
-•
-Membership Committee charge:
-o
-Review applications (January/February)
-o
-Make recommendations (Late February)
-o
-Poll non-active members about current level of
+Jean-Philippe Moreux, Frederick Zarndt<br>
+Membership Discussion<br>
+•Membership policies are documented on LC site
+•Membership Committee:
+oTom
+oBetsy
+oRobin
+oRichard
+•Membership Committee charge:
+oReview applications (January/February)
+oMake recommendations (Late February)
+oPoll non-active members about current level of
 interest/commitment
-o
-Consider:
-
-Categories of membership
-
-Weed down resumes based on categories
-
-Conduct interview
-
-Present resumes and interview responses
-
-Consider technical skills and modelling skills for
+oConsider:
+Categories of membership
+Weed down resumes based on categories
+Conduct interview
+Present resumes and interview responses
+Consider technical skills and modelling skills for
 METS 2.0 development needs
-•
-Betsy will forward applications to all Board members
+•Betsy will forward applications to all Board members
 Updates
 METS listserv problems (Tom)
-o
-Problem affects METS list and METS-Board
-o
-Some of Tom's e-mails are not being posted – with no warning to
+oProblem affects METS list and METS-Board
+oSome of Tom's e-mails are not being posted – with no warning to
 Tom
-o
-Problem could be complex messages with html tags; simple
+oProblem could be complex messages with html tags; simple
 messages seem to go through
-o
-Tom will send Nate "failed" for troubleshooting
+oTom will send Nate "failed" for troubleshooting
 METS 1.10 Schema (Tom)
-o
-Will be posted on LC site shortly
+oWill be posted on LC site shortly
 ALTO (Frederick)
-o
-Announcement re 2.1 draft will go out today
-o
-ALTO Board is beginning to use GitHub to support its work
+oAnnouncement re 2.1 draft will go out today
+oALTO Board is beginning to use GitHub to support its work
 RAMLET (Nancy)
-o
-IEEE conformance statement of METS to RAMLET has been
+oIEEE conformance statement of METS to RAMLET has been
 approved and published by IEEE
-o
-Nancy will send a message to the broader METS list
+oNancy will send a message to the broader METS list
 Review of Current Year's Goals
 Goal #1: METS 1.0 maintenance
 Stay the course. Tom is finding GitHub issue tracking system useful;
 will continue his effective management of the process.
 Goal #2: Focus on documentation for 1.10 including updating
 Primer
-o
-Leah has recruited Georgetown Law staff who are new to METS
+oLeah has recruited Georgetown Law staff who are new to METS
 to do a close reading of the Primer. They are taking notes and
 giving feedback about what is confusing. She will analyze the
 feedback and incorporate it into a draft for an updated edition.
 Nancy will contact Leah about Primer errors discovered during
 RAMLET work and reported on the SocialText wiki. Expect that
 the revisions will be minor.
-o
-Leah can access the public SocialText and has moved much stuff
+oLeah can access the public SocialText and has moved much stuff
 over to GitHub. Brian will try to get Leah onto the private part of
 SocialText using her new contact info. If this fails, Betsy will
 download the content and share it with Leah.
-o
-The new edition will need to incorporate the latest version of
+oThe new edition will need to incorporate the latest version of
 schema METS Profile
 Goal# 3: Continue METS 2.0 data modeling exploration and
 development
