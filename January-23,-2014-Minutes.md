@@ -5,25 +5,31 @@ Richard Gartner, Nancy Hoebelheinrich, Leah Prescott, Tobias Steinke,
 Brian Tingle, Nate Trail, Robin Wendler,
 Jean-Philippe Moreux, Frederick Zarndt<br>
 ### Membership Discussion<br>
-* Membership policies are documented on LC site<br>
-* Membership Committee:<br>
-** Tom<br>
-** Betsy<br>
-** Robin<br>
-** Richard<br>
-•Membership Committee charge:
-oReview applications (January/February)
-oMake recommendations (Late February)
-oPoll non-active members about current level of
-interest/commitment
-oConsider:
-Categories of membership
-Weed down resumes based on categories
-Conduct interview
-Present resumes and interview responses
-Consider technical skills and modelling skills for
-METS 2.0 development needs
-•Betsy will forward applications to all Board members
+<ul>
+<li>Membership policies are documented on LC site</li>
+<li>Membership Committee:</li>
+<ul>
+<li>Tom</li>
+<li>Betsy</li>
+<li>Robin</li>
+<li>Richard</li>
+</ul>
+<li>Membership Committee charge:</li>
+<ul>
+<li>Review applications (January/February)</li>
+<li>Make recommendations (Late February)</li>
+<li>Poll non-active members about current level of interest/commitment</li>
+<li>Consider:</li>
+<ul>
+<li>Categories of membership</li>
+<li>Weed down resumes based on categories</li>
+<li>Conduct interview</li>
+<li>Present resumes and interview responses</li>
+<li>Consider technical skills and modelling skills for METS 2.0 development needs</li>
+</ul>
+<li>Betsy will forward applications to all Board members</li>
+</ul>
+</ul>
 Updates
 METS listserv problems (Tom)
 oProblem affects METS list and METS-Board
