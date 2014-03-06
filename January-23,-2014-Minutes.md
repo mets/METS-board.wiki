@@ -5,8 +5,8 @@ Richard Gartner, Nancy Hoebelheinrich, Leah Prescott, Tobias Steinke,
 Brian Tingle, Nate Trail, Robin Wendler,
 Jean-Philippe Moreux, Frederick Zarndt<br>
 Membership Discussion<br>
-•Membership policies are documented on LC site
-•Membership Committee:
+*Membership policies are documented on LC site
+*Membership Committee:
 oTom
 oBetsy
 oRobin
