@@ -1,4 +1,5 @@
-Welcome to the METS Editorial Board wiki!<b>
+***
+[METS Primer (Revised)](https://github.com/mets/wiki/blob/master/METSPrimerRevised.doc)
 
 * [METS website](http://www.loc.gov/standards/mets/mets-board.html)
 * [Meeting Agendas and Notes](https://github.com/mets/wiki/wiki/Meeting-Agendas-and-Notes)
