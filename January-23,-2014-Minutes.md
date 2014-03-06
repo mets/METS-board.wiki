@@ -27,8 +27,8 @@ Jean-Philippe Moreux, Frederick Zarndt<br>
 <li>Present resumes and interview responses</li>
 <li>Consider technical skills and modelling skills for METS 2.0 development needs</li>
 </ul>
-<li>Betsy will forward applications to all Board members</li>
 </ul>
+<li>Betsy will forward applications to all Board members</li>
 </ul>
 Updates
 METS listserv problems (Tom)
