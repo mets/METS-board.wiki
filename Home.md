@@ -1,6 +1,6 @@
-# METS Board Space
+## METS Board Space
 ***
-## Announcements<br>
+### Announcements<br>
 This is a private wiki for the METS Board.<br>
 
 [METS Primer (Revised)](https://github.com/mets/wiki/blob/master/METSPrimerRevised.doc)
