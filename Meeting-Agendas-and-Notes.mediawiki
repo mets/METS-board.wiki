@@ -29,4 +29,4 @@ Times are:<br>
 
 <h3>2014 Meetings</h3>
 <ul>
-<li>Jan   , 2014</li>
+<li>Jan 23, 2014</li>
