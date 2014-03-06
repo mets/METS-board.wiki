@@ -1,9 +1,6 @@
 METS Board Teleconference Summary<br>
 Thursday, January 23, 2014<br>
-Attending: Betsy Post (recording), Thomas Habing, Markus Enders,
-Richard Gartner, Nancy Hoebelheinrich, Leah Prescott, Tobias Steinke,
-Brian Tingle, Nate Trail, Robin Wendler,
-Jean-Philippe Moreux, Frederick Zarndt<br>
+Attending: Betsy Post (recording), Thomas Habing, Markus Enders, Richard Gartner, Nancy Hoebelheinrich, Leah Prescott, Tobias Steinke, Brian Tingle, Nate Trail, Robin Wendler, Jean-Philippe Moreux, Frederick Zarndt<br>
 ### Membership Discussion<br>
 <ul>
 <li>Membership policies are documented on LC site</li>
@@ -30,7 +27,8 @@ Jean-Philippe Moreux, Frederick Zarndt<br>
 </ul>
 <li>Betsy will forward applications to all Board members</li>
 </ul>
-Updates
+### Updates
+<ul>
 METS listserv problems (Tom)
 oProblem affects METS list and METS-Board
 oSome of Tom's e-mails are not being posted – with no warning to
@@ -47,7 +45,7 @@ RAMLET (Nancy)
 oIEEE conformance statement of METS to RAMLET has been
 approved and published by IEEE
 oNancy will send a message to the broader METS list
-Review of Current Year's Goals
+### Review of Current Year's Goals
 Goal #1: METS 1.0 maintenance
 Stay the course. Tom is finding GitHub issue tracking system useful;
 will continue his effective management of the process.
@@ -71,7 +69,7 @@ development
 We will defer the creation of the small subgroup that will work on this
 until we identify the new Board members. We will consider the needs
 for this goal as we review applications.
-Catalogs – Statement Recommendations
+### Catalogs – Statement Recommendations
 Leah identified to take on the following task:
 Add something to our documentation indicating it is a best practice to
 make catalogs and a reference that shows how to make/implement a
@@ -81,3 +79,13 @@ METS page on the wiki or LC site.
 Betsy will forward to Leah e-mails sent during the recent government
 shutdown. Jukka Kervinen may also be a resource as we believe he
 implemented a catalog during the shutdown.
+### Face-to-Face Meeting Fall 2014
+Fall 2014 meeting will take place in conjunction with the Sept 8-12 joint
+JCDL/TPDL meeting to be held in London at the British Library. A small
+group will work on a proposal for a workshop or paper in time for the
+March submission
+deadlines:
+oNancy
+oRichard
+oMarkus
+oTom
