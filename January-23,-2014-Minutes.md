@@ -29,22 +29,28 @@ Attending: Betsy Post (recording), Thomas Habing, Markus Enders, Richard Gartner
 </ul>
 ### Updates
 <ul>
-METS listserv problems (Tom)
-oProblem affects METS list and METS-Board
-oSome of Tom's e-mails are not being posted – with no warning to
-Tom
-oProblem could be complex messages with html tags; simple
-messages seem to go through
-oTom will send Nate "failed" for troubleshooting
-METS 1.10 Schema (Tom)
-oWill be posted on LC site shortly
-ALTO (Frederick)
-oAnnouncement re 2.1 draft will go out today
-oALTO Board is beginning to use GitHub to support its work
-RAMLET (Nancy)
-oIEEE conformance statement of METS to RAMLET has been
-approved and published by IEEE
-oNancy will send a message to the broader METS list
+<li>METS listserv problems (Tom)</li>
+<ul>
+<li>Problem affects METS list and METS-Board</li>
+<li>Some of Tom's e-mails are not being posted – with no warning to Tom</li>
+<li>Problem could be complex messages with html tags; simplemessages seem to go through</li>
+<li>Tom will send Nate "failed" for troubleshooting</li>
+</ul>
+<li>METS 1.10 Schema (Tom)</li>
+<ul>
+<li>Will be posted on LC site shortly</li>
+</ul>
+<li>ALTO (Frederick)</li>
+<ul>
+<li>Announcement re 2.1 draft will go out today</li>
+<li>ALTO Board is beginning to use GitHub to support its work</li>
+</ul>
+<li>RAMLET (Nancy)</li>
+<ul>
+<li>IEEE conformance statement of METS to RAMLET has been approved and published by IEEE</li>
+<li>Nancy will send a message to the broader METS list</li>
+</ul>
+</ul>
 ### Review of Current Year's Goals
 Goal #1: METS 1.0 maintenance
 Stay the course. Tom is finding GitHub issue tracking system useful;
