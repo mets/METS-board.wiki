@@ -3,3 +3,14 @@
 |3|METS Profile schema revisioning|November 2007|Jenn, Brian|
 |18|Web Design calendar of METS events|2006 Nov|Susan|
 |19|[[https://github.com/mets/wiki/wiki/PREMIS-METS-relationship][PREMIS/METS relationship]] (liason/joint committee)|2006 Nov|Bob|
+|20|Documentation maintenance checklist|2006 Nov|Robin|
+|21| METS Examples|2006 Nov|Morgan|
+|23|Training and promotion strategy|2007 May|Rick, Nancy, Richard|
+|24|Articulate the differences between MPEG/DIDL and METS in some kind of formal document|2007 May|Tobias, Nancy|
+|25|tools development strategy|2007 May||
+|26|METS and Fedora|2007 May|Patrick?|
+|27|Creative Commons Licensing for METS and METS Profile Schemas|2008 Jan|Nancy, Rob, Tobias, Adam|
+|28|Serialization of OAI-ORE as METS document; opening of discussions with ORE developers|2008 Mar|Rob, Rick, Nancy, Richard, (Adam or Marcus)|
+|29|SKOS|2008 May|Rob, Jen, Nancy, Pat, Morgan, Robin|
+|30|TEI & METS|2008 May|Jenn, Patrick, Merrilee|
+|31|METS & its use for Web Archiving, especially in IIPC proceedings|2008 May|Tobias|
