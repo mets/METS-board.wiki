@@ -1,3 +1,5 @@
 |||Date|Contact|
 |2|Web design: Need section on web site for controlled vocabs (div type, file use)|2006 April|Brian|
 |3|METS Profile schema revisioning|November 2007|Jenn, Brian|
+|18|Web Design calendar of METS events|2006 Nov|Susan|
+|19|PREMIS/METS relationship (liason/joint committee)|2006 Nov|Bob|
