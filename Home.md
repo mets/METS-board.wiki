@@ -3,7 +3,7 @@
 _This is a private wiki for the METS Board._<p>
 Issue Tracking
 <ul>
-<li>Open Issues</li>
+<li>[Open Issues](https://github.com/mets/wiki/wiki/Open-Issues)</li>
 <li>Closed Issues</li>
 <li>Creative Commons Licensing</li>
 </ul>
