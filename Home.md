@@ -2,13 +2,12 @@
 ### Announcements<br>
 _This is a private wiki for the METS Board._<p>
 Issue Tracking
-<ul>
-<li>[Open Issues](https://github.com/mets/wiki/wiki/Open-Issues)</li>
-<li>Closed Issues</li>
-<li>Creative Commons Licensing</li>
+* [Open Issues](https://github.com/mets/wiki/wiki/Open-Issues)
+* Closed Issues
+* Creative Commons Licensing
+* Running Task List
+* Active Tasks
 </ul>
-Running Task List
-<ul><li>Active Tasks</li></ul>
 ### Board Business
 <ul>
 <li>Draft Meeting Notes (final meeting notes on METS LoC website)</li>
