@@ -11,7 +11,7 @@
 * Primer
 * Catalog
 * Low Barrier Document
-* Wiki Migration
+* Wiki Migration (latest version of re-imagining METS?)
 
 ###METS 1.0 Maintenance
 * Request to register a profile for Pleade software
