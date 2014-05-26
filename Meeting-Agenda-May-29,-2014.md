@@ -8,10 +8,10 @@
 **METS 2.0 discussion resulted in a decision to summarize work to date in one place and have a webinar; we indicated this will help with workshop planning as well
 
 ### Documentation
-*Primer
-*Catalog
-*Low Barrier Document
-*Wiki Migration
+* Primer
+* Catalog
+* Low Barrier Document
+* Wiki Migration
 
 ###METS 1.0 Maintenance
-*Request to register a profile for Pleade software
+* Request to register a profile for Pleade software
