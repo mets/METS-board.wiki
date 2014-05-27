@@ -21,9 +21,40 @@ Issue Tracking
 <li>2010 Schedule of Board Member Conference Attendance</li>
 <li>METS Profile Revision Group</li>
 <li>Agenda May</li>
+</ul>
 
-[METS Primer (Revised)](https://github.com/mets/wiki/blob/master/METSPrimerRevised.doc)
+### METS Documentation
+<ul>
+<li>METS Documentation Errors List</li>
+<li>Draft Schema 1.8 with documentation aligned with Primer</li>
+<li>[METS Primer (Revised)](https://github.com/mets/wiki/blob/master/METSPrimerRevised.doc)</li>
+<li>Stylesheet to generate documentation from a Schema:</li>
+<ul>
+<li>March 2010 edited version xsd2doc.xsl</li>
+<li>Original version: http://www.oac.cdlib.org/mets/schema_documentation/xsd2doc.xsl</li>
+</ul>
+</ul>
 
+METS Documentation Work Group
+*  Created to write the METS Primer & Reference Manual, available in PDF at METS Primer & Reference Manual
+*  Thanks to members: Cecilia, Taylor, Merrilee, Susan, Rick, Nancy
+
+**Other METS Documentation Needed**
+Suggestions from past Editorial Board meetings include:
+<ol>
+<li>METS Position Statement for Dissemination to DLF, METS Editorial Board member institutional leadership, General PUblic (see draft, above)</li>
+<li>METS Implementation descriptions for possible D-Lib or other journal article</li>
+<li>Re-write of Overview & Tutorial?</li>
+<li>Overview of where METS fits into Digital Repository management</li>
+<li>Marketing Plan</li>
+<li>Education & Training Plan</li>
+</ol>
+
+### METS 2.0 Sandbox
+
+### People
+
+### Other
 * [METS website](http://www.loc.gov/standards/mets/mets-board.html)
 * [Meeting Agendas and Notes](https://github.com/mets/wiki/wiki/Meeting-Agendas-and-Notes)
 * [Procedures](https://github.com/mets/wiki/wiki/METS-Board-Procedures)
