@@ -6,7 +6,7 @@ Issue Tracking
 * [Closed Issues](https://github.com/mets/wiki/wiki/Closed-Issues)
 
 Running Task List
-* Active Tasks
+* [Active Tasks](https://github.com/mets/wiki/wiki/Active-Tasks)
 </ul>
 
 ### Board Business
