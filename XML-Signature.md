@@ -10,7 +10,7 @@ To: <a href="mailto:brian.tingle%40ucop.edu">brian.tingle@ucop.edu</a><br />
 Subject: Re: METS and digital signatures<br />
 Date: Thu, 20 Jul 2006 07:08:21 -0400<br />
 <br />
-<img alt="file: 1905013101_1.xml" class="st-widget st-inline-widget" data-wafl="{file: 1905013101_1.xml}" src="/data/wafl/file%3A%201905013101_1.xml" /><br />
+[1905013101_1.xml](https://github.com/mets/wiki/blob/master/wiki%20documents/closed_issues/1905013101_1.xml)<br />
 Brian-<br />
 <br />
 Attached please find a sample METS record that makes use of an AMDID attribute on the metsHdr element. In the case of NDNP, the AMDID is used to reference two dmdSecs. The first is a digital signature for the METS record. (We chose to use XML digital signatures in their standard representation, rather than transform to PREMIS.) The second is a PREMIS record for the METS record. (The PREMIS record is used to indicate some significant properties of the METS records, viz., ways in which the record has been allowed to deviate from the profile.)<br />
