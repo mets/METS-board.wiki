@@ -15,7 +15,7 @@ Running Task List
 *  [Final Meeting Notes on METS LoC website](http://www.loc.gov/standards/mets/mets-boardnotes.html)
 *  Agendas -- from August 2007, See METS public wiki, under METS Board/Agendas
 *  [Mission](https://github.com/mets/wiki/wiki/Mission) and [[Board expectations - superceded](https://github.com/mets/wiki/wiki/Board-expectations-%28superceded%29)]
-*  Board Membership Criteria
+*  [Board Membership Criteria](https://github.com/mets/wiki/wiki/Board-Membership-Criteria-&-Procedures)
 *  Filling Board vacancies -- procedures
 *  METS Wiki link to METS Schema Revision Process
 *  Proposed Changes to METS Schema Revision Process
