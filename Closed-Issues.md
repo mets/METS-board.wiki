@@ -44,7 +44,7 @@
 			<td>
 				9</td>
 			<td>
-				CLOSED: METS Schema and METS Profile schema / draft <a href="revision%20process">revision process</a></td>
+				CLOSED: METS Schema and METS Profile schema / draft revision process</a></td>
 			<td>
 				2006 April</td>
 			<td>
