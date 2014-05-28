@@ -17,7 +17,7 @@ Running Task List
 *  [Mission](https://github.com/mets/wiki/wiki/Mission) and [[Board expectations - superceded](https://github.com/mets/wiki/wiki/Board-expectations-%28superceded%29)]
 *  [Board Membership Criteria](https://github.com/mets/wiki/wiki/Board-Membership-Criteria-&-Procedures)
 *  [Filling Board vacancies](https://github.com/mets/wiki/wiki/Filling-Board-Vacancies)
-*  METS Wiki link to METS Schema Revision Process
+*  METS Schema Revision Process
 *  Proposed Changes to METS Schema Revision Process
 *  2010 Schedule of Board Member Conference Attendance
 *  METS Profile Revision Group
