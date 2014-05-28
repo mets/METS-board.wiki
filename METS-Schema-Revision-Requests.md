@@ -8,7 +8,7 @@ See [METS website](http://www.loc.gov/standards/mets/mets-boardprocedures.html) 
 * Reasons/use case for the request
 * Name of requestor / organization and email contact
 
-
+[METS 1.10 - Change Requests] (https://github.com/mets/wiki/wiki/Schema-Change-Requests-1.10)
 [METS 1.10 - Change Requests](https://www.socialtext.net/mim-2006/mets_1_10_change_requests) CLOSED (Ended up being 1.9.1)
 
 METS 1.9 - Change Requests CLOSED
