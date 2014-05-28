@@ -14,7 +14,7 @@ See [METS website](http://www.loc.gov/standards/mets/mets-boardprocedures.html) 
 
 [METS 1.9 - Change Requests](https://github.com/mets/wiki/wiki/METS-1.9---Change-Requests) CLOSED
 
-METS 1.8 (continued) - Change Requests CLOSED
+[METS 1.8 (continued) - Change Requests](https://github.com/mets/wiki/wiki/METS-1.8-%28continued%29---Change-Requests) CLOSED
 
 METS 1.8 - Change Requests CLOSED
 
