@@ -52,6 +52,7 @@ Suggestions from past Editorial Board meetings include:
 
 ### METS 2.0 Sandbox
 *  [Reimagining METS: An Exploration for Discussion (April 2011)](https://github.com/mets/wiki/wiki/Reimagining-METS:--An-Exploration-for-Discussion)
+*  View Word doc
 
 ### People
 
