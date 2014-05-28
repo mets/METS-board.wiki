@@ -4,8 +4,8 @@ _This is a private wiki for the METS Board._<p>
 Issue Tracking
 * [Open Issues](https://github.com/mets/wiki/wiki/Open-Issues)
 * [Closed Issues](https://github.com/mets/wiki/wiki/Closed-Issues)
-* Creative Commons Licensing
-* Running Task List
+
+Running Task List
 * Active Tasks
 </ul>
 
