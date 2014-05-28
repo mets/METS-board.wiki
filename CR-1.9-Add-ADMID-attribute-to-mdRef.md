@@ -1,0 +1,1 @@
+Currently the mdWrap element supports an ADMID attribute, but not mdRef. Add an ADMID attribute to mdRef. Consider whether ADMID should be incorporated into FILECORE attribute group. Also should consider whether ADMID should be added to mdWrap as well.
