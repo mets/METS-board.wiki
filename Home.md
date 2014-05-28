@@ -11,7 +11,7 @@ Running Task List
 
 ### Board Business
 <ul>
-<li>Draft Meeting Notes (final meeting notes on METS LoC website)</li>
+<li>[Draft Meeting Notes](https://github.com/mets/wiki/wiki/Meeting-Agendas-and-Notes) (final meeting notes on METS LoC website)</li>
 <li>Agendas -- from August 2007, See METS public wiki, under METS Board/Agendas</li>
 <li>Mission and [Board expectations - superceded]</li>
 <li>Board Membership Criteria</li>
