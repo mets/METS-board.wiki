@@ -10,18 +10,19 @@ Running Task List
 </ul>
 
 ### Board Business
-<ul>
-<li>[Draft Meeting Notes](https://github.com/mets/wiki/wiki/Meeting-Agendas-and-Notes) (final meeting notes on METS LoC website)</li>
-<li>Agendas -- from August 2007, See METS public wiki, under METS Board/Agendas</li>
-<li>Mission and [Board expectations - superceded]</li>
-<li>Board Membership Criteria</li>
-<li>Filling Board vacancies -- procedures</li>
-<li>METS Wiki link to METS Schema Revision Process</li>
-<li>Proposed Changes to METS Schema Revision Process</li>
-<li>2010 Schedule of Board Member Conference Attendance</li>
-<li>METS Profile Revision Group</li>
-<li>Agenda May</li>
-</ul>
+
+*  [Draft Meeting Notes](https://github.com/mets/wiki/wiki/Meeting-Agendas-and-Notes)
+*  [Final Meeting Notes on METS LoC website](http://www.loc.gov/standards/mets/mets-boardnotes.html)
+*  Agendas -- from August 2007, See METS public wiki, under METS Board/Agendas
+*  Mission and [Board expectations - superceded]
+*  Board Membership Criteria
+*  Filling Board vacancies -- procedures
+*  METS Wiki link to METS Schema Revision Process
+*  Proposed Changes to METS Schema Revision Process
+*  2010 Schedule of Board Member Conference Attendance
+*  METS Profile Revision Group
+*  Agenda May
+
 
 ### METS Documentation
 <ul>
