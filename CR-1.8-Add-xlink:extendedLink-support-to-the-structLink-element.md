@@ -3,5 +3,6 @@ Currently the METS structLink element only supports one to one links between nod
 *  [mets1-8.xsd](https://github.com/mets/wiki/blob/master/wiki%20documents/past_schema_versions/mets1-8.xsd) 
 *  [smLinkGrpInternalExample.xml](https://github.com/mets/wiki/blob/master/wiki%20documents/schema_revision_docs/cr_18_add_xlink_extendedLink/smLinkGrpInternalExample.xml)
 *  [smLinkGrpExternalExampleMETS1.xml](https://github.com/mets/wiki/blob/master/wiki%20documents/schema_revision_docs/cr_18_add_xlink_extendedLink/smLinkGrpExternalExampleMETS1.xml)
-*  [smLinkGrpExternalExampleMETS2.xml](https://github.com/mets/wiki/blob/master/wiki%20documents/schema_revision_docs/cr_18_add_xlink_extendedLink/smLinkGrpExternalExampleMETS2.xml)
+*  [smLinkGrpExternalExampleMETS2.xml](https://github.com/mets/wiki/blob/master/wiki%20documents/schema_revision_docs/cr_18_add_xlink_extendedLink/smLinkGrpExternalExampleMETS2.xml)<br/>
+
 (Added by Rick Beaubien)
