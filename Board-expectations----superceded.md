@@ -10,7 +10,7 @@ This is a statement of the scope of responsibility and expectations for the memb
 <br />
 <ol>
 	<li>
-		Makes a serious commitment to meet the of the . <a href="insert%20link%20to%20statement">insert link to statement</a></li>
+		Makes a serious commitment to meet the of the [insert link to statement]</li>
 </ol>
 <ol>
 	<li>
