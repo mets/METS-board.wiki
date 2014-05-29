@@ -11,7 +11,7 @@ Running Task List
 
 ### Board Business
 
-*  [Draft Agendas and Meeting Notes](https://github.com/mets/wiki/wiki/Meeting-Agendas-and-Notes)
+*  [Draft Agendas and Meeting Notes](https://github.com/mets/wiki/wiki/Draft-Meeting-Agendas-and-Notes)
 *  [Final Meeting Notes on METS LoC website](http://www.loc.gov/standards/mets/mets-boardnotes.html)
 *  [Mission](https://github.com/mets/wiki/wiki/Mission) and [[Board expectations - superceded](https://github.com/mets/wiki/wiki/Board-expectations-%28superceded%29)]
 *  [Board Membership Criteria](https://github.com/mets/wiki/wiki/Board-Membership-Criteria-&-Procedures)
