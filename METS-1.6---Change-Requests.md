@@ -1,4 +1,5 @@
-<img alt="file: mets.v1-6.html" class="st-widget st-inline-widget" data-wafl="{file: mets.v1-6.html}" src="/data/wafl/file%3A%20mets.v1-6.html" /><img alt="file: mets.v1-6.xsd" class="st-widget st-inline-widget" data-wafl="{file: mets.v1-6.xsd}" src="/data/wafl/file%3A%20mets.v1-6.xsd" /><br />
+[mets.v1-6.html](https://github.com/mets/wiki/blob/master/wiki%20documents/schema_revision_docs/cr_16/mets.v1-6.xsd)
+[mets.v1-6.html]mets.v1-6.html" /><img alt="file: mets.v1-6.xsd" class="st-widget st-inline-widget" data-wafl="{file: mets.v1-6.xsd}" src="/data/wafl/file%3A%20mets.v1-6.xsd" /><br />
 Please start the title of Change Requests for version 1.6 (Boston) of the METS Schema with &#34;CR 1.6&#34; and then a terse description of the request.<br />
 <br />
 <a href="CR%201.6%20add%20%40ID%20on%20stream%20transformFile">CR 1.6 add @ID on stream transformFile</a><br />
