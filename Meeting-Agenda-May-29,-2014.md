@@ -3,10 +3,11 @@
 ### Planning for JCDL/TPDL
 * Do we want a meeting in addition to the workshop (time constraints?)
 * How do we move forward with workshop
-* * Review proposal
-* * Review feedback to proposal
-* * METS 2.0 discussion resulted in
- a decision to summarize work to date in one place and have a webinar; we indicated this will help with workshop planning as well
+<ul>
+<li>Review proposal</li>
+<li>Review feedback to proposal</li>
+<li>METS 2.0 discussion resulted in a decision to summarize work to date in one place and have a webinar; we indicated this will help with workshop planning as well</li>
+</ul>
 
 ### Documentation
 * Primer
