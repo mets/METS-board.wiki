@@ -3,19 +3,14 @@
 <h4>
 	Session Description</h4>
 how METS has been used in systems (such as DSPace), Profile development (focus on how the METS are marked up)<br />
-<br />
 <h4>
 	Moderator</h4>
 Rob Wolfe<br />
-<br />
 <h4>
 	Lightning Talks</h4>
 Get an account in this workspace and sign up here if you want to give a lightning talk on this topic<a href="http://content-stage.cdlib.org/test/qa.html">.</a><br />
-<br />
 <a href="http://content-stage.cdlib.org/test/qa.html">CDL Test Page</a> and production profiles at CDL, BT / <a href="http://content-stage.cdlib.org/mets-support/">METS Driver</a><br />
-<br />
 DSpace @ MIT METS Submission Information Package (<a href="http://cwspace.mit.edu/docs/xsd/METS/SIP/profilev0p9p1/metssipv0p9p1.pdf">SIP</a>) Application Profile, Robert Wolfe<br />
-<br />
 Hub and Spoke Architecture for Repository Interoperabillity, Thomas Habing, University of Illinois<br />
 <br />
 A Matrix of profiles, modeled after the TEI &#34;pizza chef&#34;. One top level profile would reference all the other profiles that apply (core, lexical analysis, page turner, etc.).<br />
