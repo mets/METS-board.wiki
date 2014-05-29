@@ -2,7 +2,7 @@ Please start the title of Change Requests for version 1.6 (Boston) of the METS S
 [mets.v1-6.xsd](https://github.com/mets/wiki/blob/master/wiki%20documents/schema_revision_docs/cr_16/mets.v1-6.xsd)<br/>
 [mets.v1-6.html](https://github.com/mets/wiki/wiki/mets.v1-6.html)<br />
 <br />
-<a href="CR%201.6%20add%20%40ID%20on%20stream%20transformFile">CR 1.6 add @ID on stream transformFile</a><br />
+CR 1.6 add @ID on stream transformFile<br />
 <a href="CR%201.6%20add%20%40ADMID%20on%20metsHdr">CR 1.6 add @ADMID on metsHdr</a><br />
 <a href="CR%201.6%20require%20smLink%2F%40xlink%3Ato%20and%20xlink%3Afrom">CR 1.6 require smLink/@xlink:to and xlink:from</a><br />
 <br />
