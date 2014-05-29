@@ -8,11 +8,11 @@ We have consistently captured CRC32 for our 250,000+ digital objects and because
 
 The CDL has instructed us to embed CRC32 values in mets:file in the following manner:
 
-<mets:file ID="ark-20775-bb3345557m-1-1" MIMETYPE="image/tiff" CHECKSUMTYPE="CRC32" CHECKSUM="0fb6e126" SIZE="30283702" CREATED="1999-07-22T06:42:30" ADMID="ADM1 ADM2" GROUPID="GID1">
+"<mets:file ID="ark-20775-bb3345557m-1-1" MIMETYPE="image/tiff" CHECKSUMTYPE="CRC32" CHECKSUM="0fb6e126" SIZE="30283702" CREATED="1999-07-22T06:42:30" ADMID="ADM1 ADM2" GROUPID="GID1">
 
 <FLocat xlink:href="http://libraries.ucsd.edu/ark:/20775/bb3345557m/1-1.tif" LOCTYPE="URL"/>
 
-</mets:file>
+</mets:file>"
 
 Please note that our checksum are indeed captured in PREMIS in our METS files. I suspect that not all UC institutions make the use of PREMIS in their METS files and that is the reason they’ve implemented the use of checksum and checksumtype in the mets:file. Thus, for DPR checksum validation purposes, we repeat what is in PREMIS in mets:file
 
