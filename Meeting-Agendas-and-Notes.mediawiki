@@ -38,7 +38,8 @@ Times are:<br>
 
 <h3>2012 Meetings</h3>
 <ul>
-<li><a href="https://github.com/mets/wiki/blob/master/meetings/2012/METS%2520Editorial%2520Board%2520Meeting.pptx">November 2, 2012, DLF Fall Forum Denver - Agenda</a></li>
+<li>[[METS%2520Editorial%2520Board%2520Meeting.pptx"|November 2, 2012, DLF Fall Forum Denver - Agenda]]</li>
+<li>[[20120906.doc|September 6, 2012 - Agenda]]</li>
 </ul>
 
 <h3>2011 Meetings</h3>
