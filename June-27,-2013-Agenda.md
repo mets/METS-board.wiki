@@ -7,7 +7,7 @@ iPres 2014 –Melbourne
 TPDL 2013 – Malta  
 TPDL 2014 – query sent to organizers 5/20  
 
-* Follow up on current [[Schema-Change-Requests-1.10|Schema-Change-Requests]]
+* Follow up on current [Schema-Change-Requests](https://github.com/mets/wiki/wiki/Schema-Change-Requests-1.10)
      1. National Library of Finland
      2. Jerome McDonough
 * METS 2 New Version Powerpoint (Sébastien)
