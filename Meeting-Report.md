@@ -1,5 +1,4 @@
 Report on METS Implementation Meeting of 15 June 2006<br />
-<br />
 <h4>
 	Workshop Goals:</h4>
 Sponsored by the METS Editorial Board, the first METS Implementation Meeting was held on June 15, 2006 in as a post-meeting workshop in conjunction with the Joint Conference on Digital Libraries. Goals for the MIM were twofold:<br />
