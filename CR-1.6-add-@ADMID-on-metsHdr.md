@@ -5,7 +5,5 @@ add an &#39;ADMID&#39; attribute on the metsHdr element.<br />
 Administrative metadata regarding the METS Document XML instance is referenced from the metsHdr. Useful to link digital signatures or PREMIS that relates to the whole METS Document.<br />
 <h3>Use Case:</h3>
 to do: attach sample METS<br />
-<br />
 <h3>Other Information:</h3>
 Suggested by Justin Littman.<br />
-<br />
