@@ -38,8 +38,25 @@ Times are:<br>
 
 <h3>2012 Meetings</h3>
 <ul>
+	<li>
+		<a href="October%202012%20Agenda" wiki_page="October 2012 Agenda">Draft Agenda, 18 October 2012</a></li>
+	<li>
+		<a href="September%202012%20agenda" wiki_page="September 2012 agenda">Draft Agenda, 6 September 2012</a></li>
+	<li>
+		<a data-tmp-="" href="draft_agenda_26_july_2012" wiki_page="draft_agenda_26_july_2012">Draft Agenda, 26 July 2012</a></li>
+	<li>
+		<a href="Draft%20Agenda%2C%2014%20June%202012">Draft Agenda, 14 June 2012</a></li>
+	<li>
+		<a href="Draft%20Agenda%2C%203%20May%202012">Draft Agenda, 3 May 2012</a></li>
+	<li>
+		<a href="Draft%20Agenda%2C%2029%20March%202012">Draft Agenda, 29 March 2012</a></li>
+	<li>
+		<a href="Draft%20Agenda%2C%209%20February%202012">Draft Agenda, 9 February 2012</a></li>
+	<li>
+		<a href="Draft%20Agenda%2C%205%20January%202012">Draft Agenda, 5 January 2012</a></li>
+<ul>
 <li><a href="https://github.com/mets/wiki/blob/master/meetings/2012/METS%2520Editorial%2520Board%2520Meeting.pptx">November 2, 2012, DLF Fall Forum Denver - Agenda</a></li>
-<li><a href="https://github.com/mets/wiki/blob/master/meetings/2012/20120906.doc">September 6, 2012 - Agenda</a></li>
+<li><a href="">September 6, 2012 - Agenda</a></li>
 </ul>
 
 <h3>2011 Meetings</h3>
