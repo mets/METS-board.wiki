@@ -7,7 +7,7 @@ However the METS and MIX value lists differ: the METS list is shorter and clearl
 
 Even though the PREMIS data dictionary states that the MessageDigestAlgorithm "Should be taken from a controlled vocabulary", the schema does not appear to attempt to constrain the value (beyond xsd:string). My sense is that the decision not to constrain the value via the PREMIS schema is due to the recognized difficulty of maintaining a comprehensive list over time (as evidenced by the omissions from the METS controlled vocabulary for CHECKSUMTYPE). As desirable as controlled vocabularies are in many contexts, I am wondering if simply as a practical matter METS and MIX 2.0 shouldn't align themselves with the PREMIS practice with respect to MessageDigestAlgorithm.
 
-Requestor: Rick Beaubien
+**Requestor: Rick Beaubien**
 
 Rick Beaubien
 Software Engineer, Research and Development U.C. Berkeley Library
