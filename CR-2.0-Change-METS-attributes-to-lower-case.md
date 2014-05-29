@@ -1,0 +1,3 @@
+While inside of very simple text editors it can be easier to distinguish attributes if they are upper-cased (most IDEs and text editors use syntax coloring nowadays though), I believe especially for widespread/mainstream use (such as for representing sitemaps, Gopher-like hierarchical file navigation, linkbases, or distributable packages--functional support changes I have recommended for METS), it would be easier for those hand-coding a file (or a portion of a file) to be able to use lower-case attributes, as in XHTML.
+
+Submitted by Brett Zamir 5/18/2009
