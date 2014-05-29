@@ -1,4 +1,4 @@
-[mets.v1-6.xsd](https://github.com/mets/wiki/blob/master/wiki%20documents/schema_revision_docs/cr_16/mets.v1-6.xsd)
+[mets.v1-6.xsd](https://github.com/mets/wiki/blob/master/wiki%20documents/schema_revision_docs/cr_16/mets.v1-6.xsd)<br/>
 [mets.v1-6.html](https://github.com/mets/wiki/wiki/mets.v1-6.html)<br />
 Please start the title of Change Requests for version 1.6 (Boston) of the METS Schema with &#34;CR 1.6&#34; and then a terse description of the request.<br />
 <br />
