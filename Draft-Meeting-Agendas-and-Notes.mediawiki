@@ -75,10 +75,12 @@ DLF Fall Forum, November 2-3, Baltimore<br>
 
 <h3>2007 Meetings</h3>
 <ul>
-<li><a href="https://github.com/mets/wiki/raw/master/meetings/2007/20071107_dlf.doc">November 7, 2007 (DLF) - Notes</a></li>
-<li>August 16, 2007</li>
+<li><a href="http://www.loc.gov/standards/mets/Boardmtg_Nov07.doc">November 7, 2007 (DLF) - Notes</a></li>
+<li><a href="http://www.loc.gov/standards/mets/METS%20%20Board%20Meeting%20notes04_October07.doc">October 4, 2007 - Notes</a></li>
+<li><a href="http://www.loc.gov/standards/mets/METS%20Board%20Meeting%20Notes_16August07.doc">August 16, 2007 - Notes</a></li>
 <li><a href="https://github.com/mets/wiki/wiki/2007-July-12">July 12, 2007 - Agenda</a></li>
-<li>May 4, 2007 - Goettingen, Germany</li>
+<li><a href="http://www.loc.gov/standards/mets/METS%20Board%20Meeting%20Notes_12July07.doc">July 12, 2007 - Notes</a></li>
+<li><a href="http://www.loc.gov/standards/mets/METS%20Board%20Meeting%20notes_May2007.doc">May 4, 2007 (Goettingen, Germany) - Notes</li>
 <li><a href="https://github.com/mets/wiki/wiki/2007-Feb-16">February 16, 2007 - Agenda</a></li>
 <li><a href="https://github.com/mets/wiki/raw/master/meetings/2007/20070217.doc">February 16, 2007 - Notes</a></li>
 </ul>
