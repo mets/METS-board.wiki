@@ -20,7 +20,7 @@ See [METS website](http://www.loc.gov/standards/mets/mets-boardprocedures.html) 
 
 [METS 1.7 - Change Requests](https://github.com/mets/wiki/wiki/METS-1.7---Change-Requests) CLOSED
 
-METS 1.6 - Change Requests CLOSED
+[METS 1.6 - Change Requests](https://github.com/mets/wiki/wiki/METS-1.6---Change-Requests) CLOSED
 
 ### METS 2.0
 If you wish to suggest schema changes that would not be backwards compatible, add them to the METS 2.0 change request page below. Note that currently there are no definite plans to implement a version 2.0 of METS, nor has any discussion of these changes been scheduled.
