@@ -49,5 +49,5 @@ DLF Fall Forum, November 2-3, Baltimore<br>
 <h3>2009 Meetings</h3>
 <ul>
 <li><a href="https://github.com/mets/wiki/tree/master/meetings/2009">September 17, 2009</a></li>
-<li><a href="https://github.com/mets/wiki/tree/master/meetings/2009">November 13, 2009</a></li>
+<li><a href="https://https://github.com/mets/wiki/blob/master/meetings/2009/Notes%20from%20METS%20Board%20Meeting%20of%2013%20Nov%202009.doc">November 13, 2009</a></li>
 </ul>
