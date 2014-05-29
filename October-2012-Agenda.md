@@ -12,14 +12,11 @@ International numbers <a href="http://www.readytalk.com/an.php?tfnum=8667401260"
 <br />
 <span style="font-size: 18px;"><strong>Agenda</strong></span>
 <ul>
-	<li>
-		Approve minutes from last meeting (<a href="https://docs.google.com/open?id=0B7QEhCug4SRfSXkzQ3pTLTBJUkE">https://docs.google.com/open?id=0B7QEhCug4SRfSXkzQ3pTLTBJUkE</a>)</li>
-	<li>
-		Membership changes</li>
+<li>
+Approve minutes from last meeting (<a href="https://docs.google.com/open?id=0B7QEhCug4SRfSXkzQ3pTLTBJUkE">https://docs.google.com/open?id=0B7QEhCug4SRfSXkzQ3pTLTBJUkE</a></li>
+<li>Membership changes</li>
 </ul>
 <ul>
-	<li>
-		Planning for the Fall Forum (see last time&#39;s minutes) (<a href="https://docs.google.com/open?id=0B7QEhCug4SRfSXkzQ3pTLTBJUkE">https://docs.google.com/open?id=0B7QEhCug4SRfSXkzQ3pTLTBJUkE</a>)</li>
-	<li>
-		Two METS Models: Detailed and Concise -- revisit briefly  <span style="font-size:16px;"><a href="/p-mets-board/data%20model">https://www.socialtext.net/p-mets-board/data_model</a></span></li>
+<li>Planning for the Fall Forum (see last time&#39;s minutes) (<a href="https://docs.google.com/open?id=0B7QEhCug4SRfSXkzQ3pTLTBJUkE">https://docs.google.com/open?id=0B7QEhCug4SRfSXkzQ3pTLTBJUkE</a></li>
+<li>Two METS Models: Detailed and Concise -- revisit briefly</li>
 </ul>
