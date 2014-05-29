@@ -1,4 +1,4 @@
-<a href="METS%201.6%20-%20Change%20Requests">METS 1.6 - Change Requests</a><br />
+<a href="METS%201.6%20-%20Change%20Requests">METS 1.6 - Change Requests</a>
 <h3>Change</h3>
 require xlink:to and xlink:from on smLink element.<br />
 <h4>discussion</h4>
