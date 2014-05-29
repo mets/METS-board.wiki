@@ -26,14 +26,14 @@ Times are:<br>
 
 <h3>2013 Meetings</h3>
 <ul>
-<li>Jan 10, 2013</li>
-<li>[[February-21,-2013-Agenda|February 21, 2013]]</li>
-<li>April 4, 2013 (cancelled)</li>
-<li>[[May-16,-2013|May 16, 2013]]</li>
-<li>[[June-27,-2013-Agenda|June 27, 2013]]</li>
-<li>[[August-8-2013-Agenda|Aug 8, 2013]]</li>
-<li>[[September-19-2013-Agenda|Sept 19, 2013]]</li>
 <li>[[November-7-2013-Agenda|November 7, 2013 - <b>@ DLF Fall Forum!</b>]]</li>
+<li>[[September-19-2013-Agenda|Sept 19, 2013]]</li>
+<li>[[August-8-2013-Agenda|Aug 8, 2013]]</li>
+<li>[[June-27,-2013-Agenda|June 27, 2013]]</li>
+<li>[[May-16,-2013|May 16, 2013]]</li>
+<li>April 4, 2013 (cancelled)</li>
+<li>[[February-21,-2013-Agenda|February 21, 2013]]</li>
+<li>Jan 10, 2013</li>
 </ul>
 
 <h3>2012 Meetings</h3>
@@ -48,34 +48,34 @@ DLF Fall Forum, November 2-3, Baltimore<br>
 
 <h3>2009 Meetings</h3>
 <ul>
-<li><a href="https://github.com/mets/wiki/blob/master/meetings/2009/20090129.doc">January 29, 2009</a></li>
-<li><a href="https://github.com/mets/wiki/blob/master/meetings/2009/20090625.doc">June 25, 2009</a></li>
-<li><a href="https://github.com/mets/wiki/blob/master/meetings/2009/20090806.doc">August 6, 2009</a></li>
-<li><a href="https://github.com/mets/wiki/blob/master/meetings/2009/20090917.doc">September 17, 2009</a></li>
 <li><a href="https://github.com/mets/wiki/blob/master/meetings/2009/20091113.doc">November 13, 2009</a></li>
+<li><a href="https://github.com/mets/wiki/blob/master/meetings/2009/20090917.doc">September 17, 2009</a></li>
+<li><a href="https://github.com/mets/wiki/blob/master/meetings/2009/20090806.doc">August 6, 2009</a></li>
+<li><a href="https://github.com/mets/wiki/blob/master/meetings/2009/20090625.doc">June 25, 2009</a></li>
+<li><a href="https://github.com/mets/wiki/blob/master/meetings/2009/20090129.doc">January 29, 2009</a></li>
 </ul>
 
 <h3>2008 Meetings</h3>
 <ul>
-<li><a href="https://github.com/mets/wiki/blob/master/meetings/2008/20080131.doc">January 31, 2008</a></li>
-<li><a href="https://github.com/mets/wiki/blob/master/meetings/2008/20080313.doc">March 13, 2008</a></li>
-<li><a href="https://github.com/mets/wiki/blob/master/meetings/2008/20080430_dlf.doc">April 30, 2008 (DLF)</a></li>
-<li><a href="https://github.com/mets/wiki/blob/master/meetings/2008/20080904.doc">September 4, 2008</a></li>
-<li><a href="https://github.com/mets/wiki/blob/master/meetings/2008/20081110_dlf.doc">November 10, 2008 (DLF)</a></li>
 <li><a href="https://github.com/mets/wiki/blob/master/meetings/2008/20081218.doc">December 18, 2008</a></li>
+<li><a href="https://github.com/mets/wiki/blob/master/meetings/2008/20081110_dlf.doc">November 10, 2008 (DLF)</a></li>
+<li><a href="https://github.com/mets/wiki/blob/master/meetings/2008/20080904.doc">September 4, 2008</a></li>
+<li><a href="https://github.com/mets/wiki/blob/master/meetings/2008/20080430_dlf.doc">April 30, 2008 (DLF)</a></li>
+<li><a href="https://github.com/mets/wiki/blob/master/meetings/2008/20080313.doc">March 13, 2008</a></li>
+<li><a href="https://github.com/mets/wiki/blob/master/meetings/2008/20080131.doc">January 31, 2008</a></li>
 </ul>
 
 <h3>2007 Meetings</h3>
 <ul>
-<li><a href="https://github.com/mets/wiki/blob/master/meetings/2007/20070217.doc">February 17, 2007</a></li>
-<li><a href="https://github.com/mets/wiki/blob/master/meetings/2007/20070712.doc">July 12, 2007</a></li>
-<li><a href="https://github.com/mets/wiki/blob/master/meetings/2007/20070816.doc">August 16, 2007</a></li>
 <li><a href="https://github.com/mets/wiki/blob/master/meetings/2007/20071107_dlf.doc">November 7, 2007 (DLF)</a></li>
+<li><a href="https://github.com/mets/wiki/blob/master/meetings/2007/20070816.doc">August 16, 2007</a></li>
+<li><a href="https://github.com/mets/wiki/blob/master/meetings/2007/20070712.doc">July 12, 2007</a></li>
+<li><a href="https://github.com/mets/wiki/blob/master/meetings/2007/20070217.doc">February 17, 2007</a></li>
 </ul>
 
 <h3>2006 Meetings</h3>
 <ul>
-<li><a href="https://github.com/mets/wiki/blob/master/meetings/2006/20060412_dlf.doc">April 12, 2006 (DLF)</a></li>
-<li><a href="https://github.com/mets/wiki/blob/master/meetings/2006/20060721.doc">July 21, 2006</a></li>
 <li><a href="https://github.com/mets/wiki/blob/master/meetings/2006/20061107_dlf.doc">November 7, 2006 (DLF)</a></li>
+<li><a href="https://github.com/mets/wiki/blob/master/meetings/2006/20060721.doc">July 21, 2006</a></li>
+<li><a href="https://github.com/mets/wiki/blob/master/meetings/2006/20060412_dlf.doc">April 12, 2006 (DLF)</a></li>
 </ul>
