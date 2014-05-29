@@ -23,7 +23,7 @@
 			<li>
 				changes to the METS website (categorization &#38; searching)</li>
 			<li>
-				Profile playground <img alt="link: mim-2006 [MIM Wiki]" class="st-widget st-inline-widget" data-wafl="{link: mim-2006 [MIM Wiki]}" src="/data/wafl/link%3A%20mim-2006%20%5BMIM%20Wiki%5D" /></li>
+				Profile playground <a href="https://www.socialtext.net/mim-2006/mim_wiki">MIM Wiki</a></li>
 			<li>
 				More implementation meetings</li>
 		</ul>
