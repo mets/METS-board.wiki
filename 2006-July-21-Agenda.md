@@ -18,7 +18,7 @@
 	<li>
 		<a href="XML%20Signature">XML Signature</a></li>
 	<li>
-		issues to bring forward from the &#34;MIM&#34; <img alt="link: mim-2006 [Meeting Report]" class="st-widget st-inline-widget" data-wafl="{link: mim-2006 [Meeting Report]}" src="/data/wafl/link%3A%20mim-2006%20%5BMeeting%20Report%5D" />
+		issues to bring forward from the "MIM" [Meeting Report](https://www.socialtext.net/mim-2006/meeting_report)</li>
 		<ul>
 			<li>
 				changes to the METS website (categorization &#38; searching)</li>
