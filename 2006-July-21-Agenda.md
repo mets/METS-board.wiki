@@ -18,7 +18,7 @@
 	<li>
 		<a href="XML%20Signature">XML Signature</a></li>
 	<li>
-		issues to bring forward from the "MIM" [Meeting Report](https://www.socialtext.net/mim-2006/meeting_report)</li>
+		issues to bring forward from the "MIM" <a href="https://www.socialtext.net/mim-2006/meeting_report"></a>Meeting Report</li>
 		<ul>
 			<li>
 				changes to the METS website (categorization &#38; searching)</li>
