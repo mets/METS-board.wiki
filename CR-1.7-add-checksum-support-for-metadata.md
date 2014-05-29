@@ -10,7 +10,7 @@ From: Metadata Encoding and Transmission Standard <a href="mailto%3AMETS%40loc.g
 On Behalf Of Robin Wendler<br />
 Sent: Monday, April 16, 2007 6:22 PM<br />
 To: <a href="mailto:METS%40LISTSERV.LOC.GOV">METS@LISTSERV.LOC.GOV</a><br />
-Subject: Re: <a href="METS">METS</a> Fwd: Where do checksums for metadata belong?<br />
+Subject: Re: METS Fwd: Where do checksums for metadata belong?<br />
 <br />
 Hi, Patrick -- mdRef was the original case, but I think relevant mdWrap<br />
 cases would be if you have a base-64 encoded MARC record as wrapped<br />
