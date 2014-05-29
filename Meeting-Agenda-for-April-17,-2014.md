@@ -1,10 +1,10 @@
 Agenda:
 
-Membership
-Proposal for TPDL/JCDL
-Local arrangements for September meeting
-METS 2.0 sub group
-Other?
+* Membership
+* Proposal for TPDL/JCDL
+* Local arrangements for September meeting
+* METS 2.0 sub group
+* Other?
 
 Mets wiki: https://github.com/mets/wiki/wiki
 
