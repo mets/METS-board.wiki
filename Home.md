@@ -25,16 +25,12 @@ Running Task List
 
 
 ### METS Documentation
-<ul>
-<li>METS Documentation Errors List</li>
-<li>Draft Schema 1.8 with documentation aligned with Primer</li>
-<li>[METS Primer (Revised)](https://github.com/mets/wiki/blob/master/METSPrimerRevised.doc)</li>
-<li>Stylesheet to generate documentation from a Schema:</li>
-<ul>
-<li>March 2010 edited version xsd2doc.xsl</li>
-<li>Original version: http://www.oac.cdlib.org/mets/schema_documentation/xsd2doc.xsl</li>
-</ul>
-</ul>
+ * METS Documentation Errors List
+ * Draft Schema 1.8 with documentation aligned with Primer
+ * [METS Primer (Revised)](https://github.com/mets/wiki/blob/master/METSPrimerRevised.doc)
+ * Stylesheet to generate documentation from a Schema:
+  * March 2010 edited version xsd2doc.xsl
+  * Original version: http://www.oac.cdlib.org/mets/schema_documentation/xsd2doc.xsl
 
 METS Documentation Work Group
 *  Created to write the METS Primer & Reference Manual, available in PDF at METS Primer & Reference Manual
