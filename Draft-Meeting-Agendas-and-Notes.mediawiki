@@ -76,9 +76,8 @@ DLF Fall Forum, November 2-3, Baltimore<br>
 <h3>2007 Meetings</h3>
 <ul>
 <li><a href="https://github.com/mets/wiki/raw/master/meetings/2007/20071107_dlf.doc">November 7, 2007 (DLF) - Notes</a></li>
-<li><a href="https://github.com/mets/wiki/raw/master/meetings/2007/20070816.doc">August 16, 2007 - Notes</a></li>
+<li>August 16, 2007</li>
 <li><a href="https://github.com/mets/wiki/wiki/2007-July-12">July 12, 2007 - Agenda</a></li>
-<li><a href="https://github.com/mets/wiki/raw/master/meetings/2007/20070712.doc">July 12, 2007 - Notes</a></li>
 <li>May 4, 2007 - Goettingen, Germany</li>
 <li><a href="https://github.com/mets/wiki/wiki/2007-Feb-16">February 16, 2007 - Agenda</a></li>
 <li><a href="https://github.com/mets/wiki/raw/master/meetings/2007/20070217.doc">February 16, 2007 - Notes</a></li>
@@ -87,7 +86,7 @@ DLF Fall Forum, November 2-3, Baltimore<br>
 <h3>2006 Meetings</h3>
 <ul>
 <li><a href="https://github.com/mets/wiki/wiki/2006-Nov-7">November 7, 2006 (DLF) - Agenda</a></li>
-<li><a href="https://github.com/mets/wiki/raw/master/meetings/2006/20061107_dlf.doc">November 7, 2006 (DLF) - Notes</a></li>
+<li><a href="http://www.loc.gov/standards/mets/boardmtg061107.doc">November 7, 2006 (DLF) - Notes</a></li>
 <li><a href="https://github.com/mets/wiki/wiki/2006-July-21-Agenda">July 21, 2006 - Agenda</a></li>
 <li><a href="https://github.com/mets/wiki/raw/master/meetings/2006/20060721.doc">July 21, 2006 - Notes</a></li>
 <li><a href="https://github.com/mets/wiki/raw/master/meetings/2006/20060412_dlf.doc">April 12, 2006 (DLF) - Notes</a></li>
