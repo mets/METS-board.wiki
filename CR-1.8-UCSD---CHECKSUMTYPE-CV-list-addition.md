@@ -20,19 +20,18 @@ Solution:
 
 Element <file>
 
-CHECKSUM
-CHECKSUMTYPE must contain one of the following values:
-
-CRC32
-HAVAL
-MD5
-SHA-1
-SHA-256
-SHA-384
-SHA-512
-TIGER
-WHIRLPOOL
+CHECKSUM<br/>
+CHECKSUMTYPE must contain one of the following values:<br/>
+CRC32<br/>
+HAVAL<br/>
+MD5<br/>
+SHA-1<br/>
+SHA-256<br/>
+SHA-384<br/>
+SHA-512<br/>
+TIGER<br/>
+WHIRLPOOL<br/>
 
 Thus, we kindly request that CRC32 be added as an optional attribute for checksum algorithms.
 
-Requested by UCSD, Gabriella Montoya, gmontoya@library.ucsd.edu
+**Requested by UCSD, Gabriella Montoya,** gmontoya@library.ucsd.edu
