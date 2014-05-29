@@ -14,7 +14,7 @@
 	<li>
 		filling board openings (6 weeks before boston deadline) <a href="Board%20membership%20criteria%20%26%20procedures">Board membership criteria &#38; procedures</a></li>
 	<li>
-		schema <a href="revision%20process">revision process</a></li>
+		<a href="http://www.loc.gov/standards/mets/mets-boardprocedures.html">schema revision process</a></li>
 	<li>
 		<a href="XML%20Signature">XML Signature</a></li>
 	<li>
