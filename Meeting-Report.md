@@ -12,7 +12,6 @@ Sponsored by the METS Editorial Board, the first METS Implementation Meeting was
 <h4>
 	Participants and Workshop Format:</h4>
 Workshop participants representing at least twenty institutions from around the world provided extended introductions to their institutions. These introductions plus the &#8220;Lightning Talks&#8221; contributed by a number of participants focused the topics to be discussed.<br />
-<br />
 <h4>
 	<a href="Implementation%20Status">Implementation Status</a>:</h4>
 Participants recognized that the adoption of profiles was key to distributed use of METS. Consequently, the discussion identified barriers to the development and formal documentation of profiles, and generated ideas for facilitating profile development. Participants noted a reluctance to officially register a profile until it was well developed and tested internally. Formal registration implies a more formal and arduous approach to instituting changes in the profile, especially when used by others. Moving from a local environment to more distributed use is made more difficult by the need to replace local identifiers with the identifiers assigned once the profile is registered.<br />
