@@ -78,7 +78,8 @@ DLF Fall Forum, November 2-3, Baltimore<br>
 <li><a href="https://github.com/mets/wiki/raw/master/meetings/2007/20071107_dlf.doc">November 7, 2007 (DLF) - Notes</a></li>
 <li><a href="https://github.com/mets/wiki/raw/master/meetings/2007/20070816.doc">August 16, 2007 - Notes</a></li>
 <li><a href="https://github.com/mets/wiki/raw/master/meetings/2007/20070712.doc">July 12, 2007 - Notes</a></li>
-<li><a href="https://github.com/mets/wiki/raw/master/meetings/2007/20070217.doc">February 17, 2007 - Notes</a></li>
+<li><a href="https://github.com/mets/wiki/wiki/2007-Feb-16">February 16, 2007 - Agenda</a></li>
+<li><a href="https://github.com/mets/wiki/raw/master/meetings/2007/20070217.doc">February 16, 2007 - Notes</a></li>
 </ul>
 
 <h3>2006 Meetings</h3>
