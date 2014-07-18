@@ -11,3 +11,9 @@
 *  Europeana Newspaper Project with CCS; new data model for newspapers.
 *  National Libraries
 *  Look at recently submitted METS Profiles
+
+### Call for special issue of International Journal on Digital Libraries
+
+https://docs.google.com/document/d/1NzVPVR4Qvb-xu5bvrjejLOmEhP9sr0yTxbTQmLE31xw/edit?usp=sharing
+
+
