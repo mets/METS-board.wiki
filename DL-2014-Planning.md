@@ -1,9 +1,8 @@
 ### Invitations Sent 7/19 by Tom
 *  Veridian (Frederick Zarndt) (Accepted 7/23)
-*  ExLibris (Adi Alter, Adi.Alter@exlibrisgroup.com, Rosetta Product Manager) (tentative accept 7/21)
+*  ExLibris (Adi Alter, Adi.Alter@exlibrisgroup.com, Rosetta Product Manager) (Unable to attend 7/24)
 *  CCS Docworks – Joachim Bauer former board member, big producer of METS (out of office until August 4)
 *  Europeana linked data pilot (Antoine Isaac, RDF based model, based on ORE) 
-
 *  Tesella (Leah will contact potential panelist) http://tessella.com/services/digital-preservation/
 
 ### Other possible panel presenters (please add other possible presenters or contact information, if you have it)
