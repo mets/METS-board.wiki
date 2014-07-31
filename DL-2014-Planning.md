@@ -1,5 +1,15 @@
+### From Workshop Proposal to TPDL
+* Audience Solicitation Plans:
+Notices will be sent out to appropriate listservs and blogs (for aggregation formats, content encoding
+schemes such as EAD, DDI, ALTO, general and specialized metadata such as PREMIS, libraries, archives,
+museums, and digital preservation communities), and invitations to commercial vendors using METS and
+other aggregation formats, METS tool builders, and software vendors using or accommodating METS.
+METS Board members will also utilize their professional networks, such as Twitter and LinkedIn, to
+advertise the session.
+
 ### PR Campaign
 * Betsy will take lead in putting list together
+* Karin will send notices to PREMIS and EAD lists, if can get letter ASAP, but before Sunday, August 3rd.
 
 ### Invitations Sent 7/19 by Tom
 *  Tesella (Leah contacted potential panelist 7/24) http://tessella.com/services/digital-preservation/
