@@ -29,9 +29,10 @@ https://docs.google.com/document/d/1NzVPVR4Qvb-xu5bvrjejLOmEhP9sr0yTxbTQmLE31xw/
 **1. Brief history (including significant changes to the METS 1.x schema)**
 
 (15 minutes; Betsy & Brian)
+
 Cover significant changes:
-*anyAttribute
-*adding controlled vocabulary terms to lists
+* anyAttribute
+* adding controlled vocabulary terms to lists
  
 **2.  Data model based on current METS 1 schema **
 (30 minutes; Tom)
