@@ -48,6 +48,8 @@ Cover significant changes:
  
 **3. Panel presentations on METS data models used by commercial vendors, and key institutional users**
 
+Encourage the use of graphics when presenting
+
 (e.g., ccs:docWorks, Ex Libris, International Image Interoperability Framework, various academic and national libraries) 
 
 Includes: Data model abstracted from new IEEE standard for aggregation formats (P1484.13.1.-2012 - RAMLET) based on ATOM, METS, MPEG-DID, IMS-CP, and OAI-ORE 
@@ -64,6 +66,7 @@ We would like them to
 
 * * If you have a METS profile provide a brief overview
 * * Describe their current model for aggregation
+* * 
 
 2. We will review what they want to present up front to ensure they focus on the data model, not their software and services
 3. We would like them to provide feedback on our draft 2.0 model and describe how it could impact their present model or what they might do with 2.0
@@ -74,6 +77,7 @@ We would like them to
 
 (1.5 hours) 
 (Tom, Andreas, & others…)
+Tom will do outline
 
 Break
 
