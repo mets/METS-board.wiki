@@ -58,12 +58,14 @@ We would like them to
 **Friday, September 12**
  
 **5. Presentation on draft METS 2.0 data model **
+
 (1.5 hours) 
 (Tom, Andreas, & others…)
 
 Break
 
-**6.   Panel and audience feedback / discussion of METS 2.0 data model **
+**6.   Panel and audience feedback / discussion of METS 2.0 data model**
+
 (1.5 hours)
 Provide feedback on 2.0 data model, and
 Discuss how it would impact their present model and what they might do with 2.0
