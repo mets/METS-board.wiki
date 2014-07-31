@@ -40,9 +40,10 @@ Cover significant changes:
  
 **3. Panel presentations on METS data models used by commercial vendors, and key institutional users**
 
-(e.g., ccs:docWorks, Ex Libris, International Image Interoperability Framework, various academic and national libraries) //
+(e.g., ccs:docWorks, Ex Libris, International Image Interoperability Framework, various academic and national libraries) 
 
 Includes: Data model abstracted from new IEEE standard for aggregation formats (P1484.13.1.-2012 - RAMLET) based on ATOM, METS, MPEG-DID, IMS-CP, and OAI-ORE 
+
 (5 presenters plus RAMLET, 20 minutes each -  2.5 hours)
  
 Need to recruit vendors, national libraries, and other library initiatives for panel.
