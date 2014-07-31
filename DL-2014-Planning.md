@@ -1,4 +1,7 @@
 ### From Workshop Proposal to TPDL
+
+[Link to Workshop Proposal](meetings/2014/METS-Workshop-Proposal-for-DL-2014.pdf)
+
 * Audience Solicitation Plans:
 Notices will be sent out to appropriate listservs and blogs (for aggregation formats, content encoding
 schemes such as EAD, DDI, ALTO, general and specialized metadata such as PREMIS, libraries, archives,
