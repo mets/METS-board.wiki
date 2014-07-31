@@ -47,8 +47,11 @@ Includes: Data model abstracted from new IEEE standard for aggregation formats (
 (5 presenters plus RAMLET, 20 minutes each -  2.5 hours)
  
 Need to recruit vendors, national libraries, and other library initiatives for panel.
+
 **Vendors**
+
 We would like them to
+
 1. Provide background and context of their system
 * If you have a METS profile provide a brief overview
 * Describe their current model for aggregation
