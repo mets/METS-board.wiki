@@ -53,8 +53,10 @@ Need to recruit vendors, national libraries, and other library initiatives for p
 We would like them to
 
 1. Provide background and context of their system
+
 ** If you have a METS profile provide a brief overview
 ** Describe their current model for aggregation
+
 2. We will review what they want to present up front to ensure they focus on the data model, not their software and services
 3. We would like them to provide feedback on our draft 2.0 model and describe how it could impact their present model or what they might do with 2.0
  
