@@ -24,4 +24,44 @@ https://docs.google.com/document/d/1NzVPVR4Qvb-xu5bvrjejLOmEhP9sr0yTxbTQmLE31xw/
 
 ### Workshop Outline
 
+**Thursday, September 11**
+
+**1. Brief history (including significant changes to the METS 1.x schema) **
+(15 minutes; Betsy & Brian)
+Cover significant changes:
+*anyAttribute
+*adding controlled vocabulary terms to lists
+ 
+**2.  Data model based on current METS 1 schema **
+(30 minutes; Tom)
+ 
+**3. Panel presentations on METS data models used by commercial vendors, and key institutional users **
+(e.g., ccs:docWorks, Ex Libris, International Image Interoperability Framework, various academic and national libraries) 
+Includes: Data model abstracted from new IEEE standard for aggregation formats (P1484.13.1.-2012 - RAMLET) based on ATOM, METS, MPEG-DID, IMS-CP, and OAI-ORE 
+(5 presenters plus RAMLET, 20 minutes each -  2.5 hours)
+ 
+Need to recruit vendors, national libraries, and other library initiatives for panel.
+**Vendors**
+We would like them to
+1. Provide background and context of their system
+* If you have a METS profile provide a brief overview
+* Describe their current model for aggregation
+2. We will review what they want to present up front to ensure they focus on the data model, not their software and services
+3. We would like them to provide feedback on our draft 2.0 model and describe how it could impact their present model or what they might do with 2.0
+ 
+**Friday, September 12**
+ 
+**5. Presentation on draft METS 2.0 data model **
+(1.5 hours) 
+(Tom, Andreas, & others…)
+
+Break
+
+**6.   Panel and audience feedback / discussion of METS 2.0 data model **
+(1.5 hours)
+Provide feedback on 2.0 data model, and
+Discuss how it would impact their present model and what they might do with 2.0
+*Mapping your model into or out of METS 2?
+*How might it address current problems? Create new problems?
+
 
