@@ -25,6 +25,7 @@ _The workshop will take place over two half days:  Thursday, September 11 (after
 * PREMIS (Karin)
 * METS (Betsy)
 * MODS (Betsy)
+* DLF-Announce (Betsy)
 
 ### Invitations Sent 7/19 by Tom
 *  Tesella (Leah contacted potential panelist 7/24) http://tessella.com/services/digital-preservation/
