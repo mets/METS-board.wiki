@@ -21,8 +21,8 @@ _The workshop will take place over two half days:  Thursday, September 11 (after
 
 **Sent to the following lists**
 
-*EAD (Karin)
-*PREMIS (Karin)
+* EAD (Karin)
+* PREMIS (Karin)
 
 ### Invitations Sent 7/19 by Tom
 *  Tesella (Leah contacted potential panelist 7/24) http://tessella.com/services/digital-preservation/
