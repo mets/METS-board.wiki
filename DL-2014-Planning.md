@@ -32,7 +32,7 @@ _The workshop will take place over two half days:  Thursday, September 11 (after
 
 ### Confirmed attendees
 *  Veridian and CCS (Frederick Zarndt / Joachim Bauer ) (Accepted 7/23 -- most likely just one will attend )
-  * CCS Docworks – Joachim Bauer former board member, big producer of METS (out of office until August 4)
+  * CCS Docworks – Joachim Bauer former board member, big producer of METS (Joachim will be in attendance, but not Fredrick -- 8/4)
 *  Europeana linked data pilot (Antoine Isaac, RDF based model, based on ORE) (tentative accept 7/23, confirmed attendance 7/30)
 * Karin -- Swedish National Archive METS Data Model/Profile
 * Nate -- LoC METS: Newspaper Project, Performing Arts, Veterans History Different METS Profiles
