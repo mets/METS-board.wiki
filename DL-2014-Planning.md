@@ -20,6 +20,7 @@ _The Metadata Encoding and Transmission Standard (METS) 1.x schema has an establ
 _The workshop will take place over two half days:  Thursday, September 11 (afternoon) and Friday, September 12.  For more information and registration, please visit the Digital Libraries 2014 site or contact Betsy Post (betsy.post@bc.edu)._
 
 **Sent to the following lists**
+
 *EAD (Karin)
 *PREMIS (Karin)
 
