@@ -27,10 +27,8 @@ _The workshop will take place over two half days:  Thursday, September 11 (after
 * MODS (Betsy)
 * DLF-Announce (Betsy)
 
-### Invitations Sent 7/19 by Tom
-*  Tesella (Leah contacted potential panelist 7/24) http://tessella.com/services/digital-preservation/
-
 ### Confirmed attendees
+*  Tesella/Preservica (Leah contacted potential panelist 7/24, confirmation of acceptance sent 8/5) http://tessella.com/services/digital-preservation/
 *  Veridian and CCS (Frederick Zarndt / Joachim Bauer ) (Accepted 7/23 -- most likely just one will attend )
   * CCS Docworks – Joachim Bauer former board member, big producer of METS (Joachim will be in attendance, but not Fredrick -- 8/4)
 *  Europeana linked data pilot (Antoine Isaac, RDF based model, based on ORE) (tentative accept 7/23, confirmed attendance 7/30)
