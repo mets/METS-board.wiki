@@ -26,6 +26,8 @@ _The workshop will take place over two half days:  Thursday, September 11 (after
 * METS (Betsy)
 * MODS (Betsy)
 * DLF-Announce (Betsy)
+* ALTO (Frederick)
+* IFLA (Frederick)
 
 ### Confirmed attendees
 *  Tesella/Preservica (Leah contacted potential panelist 7/24, confirmation of acceptance sent 8/5) http://tessella.com/services/digital-preservation/
