@@ -69,6 +69,8 @@ Cover significant changes:
 **2.  Data model based on current METS 1 schema**
 
 (30 minutes; Tom)
+
+[Presentation Outline](DataModelPresentationOutline)
  
 **3. Panel presentations on METS data models used by commercial vendors, and key institutional users**
 
@@ -102,6 +104,8 @@ We would like them to
 (1.5 hours) 
 (Tom, Andreas, & others…)
 Tom will do outline
+
+[Presentation Outline](NewDataModelPresentationOutline)
 
 Break
 
