@@ -54,7 +54,7 @@ Suggestions from past Editorial Board meetings include:
 
 ### Other
 * [METS website](http://www.loc.gov/standards/mets/mets-board.html)
-* [Meeting Agendas and Notes](https://github.com/mets/wiki/wiki/Meeting-Agendas-and-Notes)
+* [Meeting Agendas and Notes](https://github.com/mets/wiki/wiki/Draft-Meeting-Agendas-and-Notes)
 * [Procedures](https://github.com/mets/wiki/wiki/METS-Board-Procedures)
 * [Schema Change Requests](https://github.com/mets/wiki/wiki/Schema-Change-Requests)
 
