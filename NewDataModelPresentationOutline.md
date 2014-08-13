@@ -1,6 +1,7 @@
  1. Introduction
   1. Present Re-imagining METS Document
   1. Present Affinity Diagram
+  1. **This is a proposal for community feedback**
  2. Present Overriding Principles/Goals
   2. Closer alignment with latest revisions of peer standards (MODS, PREMIS, etc.)
   2. Support for both XML Schema and Linked Data/Semantic Web
