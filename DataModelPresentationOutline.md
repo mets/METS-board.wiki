@@ -9,3 +9,13 @@
   4. File/Stream Entity
     4. File Entity
     4. Stream Entity
+ 5. Structural Division
+  5. Division Relationships
+  5. Manifestations
+ 6. Manifestations
+  6. Information Package
+  6. File/Stream Entity
+  6. File Area
+  6. Parallel Files
+  6. Sequential Files
+ 7. Possible Refactoring / Simplification
