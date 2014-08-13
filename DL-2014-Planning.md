@@ -70,7 +70,7 @@ Cover significant changes:
 
 (30 minutes; Tom)
 
-[Presentation Outline](DataModelPresentationOutline)
+[Presentation Outline](Abstraction of Existing Data Model - Presentation Outline)
  
 **3. Panel presentations on METS data models used by commercial vendors, and key institutional users**
 
