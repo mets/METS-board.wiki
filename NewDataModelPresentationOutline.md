@@ -1,0 +1,11 @@
+ 1. Introduction
+  1. Present Re-imagining METS Document
+  1. Present Affinity Diagram
+ 2. Present Overriding Principles/Goals
+  2. Closer alignment with latest revisions of peer standards (MODS, PREMIS, etc.)
+  2. Support for both XML Schema and Linked Data/Semantic Web
+  2. Doesn't need to be backward compatible, but should provide a path forward (mappings from 2 -> 2)
+  2. Improved Extensibility
+    2. Controlled Vocabularies
+    2. Reuse Existing Schema when possible
+  
