@@ -114,6 +114,9 @@ Break
 **6.   Panel and audience feedback / discussion of METS 2.0 data model**
 
 (1.5 hours)
+Maybe overflow presentations from first day:
+ Also presentation on IIIF - Marcus
+
 Provide feedback on 2.0 data model, and
 Discuss how it would impact their present model and what they might do with 2.0
 *Mapping your model into or out of METS 2?
