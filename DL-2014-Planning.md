@@ -122,4 +122,6 @@ Discuss how it would impact their present model and what they might do with 2.0
 *Mapping your model into or out of METS 2?
 *How might it address current problems? Create new problems?
 
+**METS Editorial Board Meeting After Workshop (Board goes out for Lunch) (The meeting 2:30-4:30)**
 
+ * Need call-in capability (Need conference phone line with speakers, Ready Talk?)
