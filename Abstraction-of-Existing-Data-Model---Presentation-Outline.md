@@ -18,4 +18,4 @@
   6. File Area
   6. Parallel Files
   6. Sequential Files
- 7. Possible Refactoring / Simplification
+ 7. Possible Refactoring / Simplification (getting ready for METS 2)
