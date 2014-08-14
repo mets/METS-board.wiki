@@ -14,4 +14,6 @@
   3. RAMLET
   3. OAI-ORE
   3. Etc.
+ 4. Present high-level model
+ 5. Show concrete examples using RDF Turtle or similar
   
