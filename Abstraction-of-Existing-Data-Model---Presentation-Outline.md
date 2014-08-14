@@ -19,3 +19,5 @@
   6. Parallel Files
   6. Sequential Files
  7. Possible Refactoring / Simplification (getting ready for METS 2)
+
+(Use concrete examples to illustrate the abstract entities)
