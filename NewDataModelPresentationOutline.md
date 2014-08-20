@@ -9,6 +9,7 @@
   2. Improved Extensibility
     2. Controlled Vocabularies can be added without requesting modifications to the schema
     2. Reuse Existing Schema when possible (i.e. PREMIS for technical metadata)
+  2. Interoperability vs Exchange
  3. Other Related Standards
   3. DIDL
   3. RAMLET
