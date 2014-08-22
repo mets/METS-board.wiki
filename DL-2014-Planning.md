@@ -75,6 +75,7 @@ Cover significant changes:
 [Presentation Outline](Abstraction of Existing Data Model - Presentation Outline)
  
 **3. Panel presentations on METS data models used by commercial vendors, and key institutional users**
+(Who will moderate this panel?)
 
 Encourage the use of graphics when presenting
 
@@ -112,6 +113,7 @@ Tom will do outline
 Break
 
 **6.   Panel and audience feedback / discussion of METS 2.0 data model**
+(Who will moderate this panel?)
 
 (1.5 hours)
 Maybe overflow presentations from first day:
