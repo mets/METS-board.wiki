@@ -105,7 +105,8 @@ We would like them to
 **Overflow Presentations from Thursday**
 
 Finnish National Digital Lib Preservation-- Juha Lehtonen
-IIIF Presentation
+
+Also presentation on IIIF - Marcus IIIF Presentation
  
 **5. Presentation on draft METS 2.0 data model**
 
