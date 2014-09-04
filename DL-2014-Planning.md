@@ -103,7 +103,9 @@ We would like them to
 **Friday, September 12**
 
 **Overflow Presentations from Thursday**
+
 Finnish National Digital Lib Preservation-- Juha Lehtonen
+IIIF Presentation
  
 **5. Presentation on draft METS 2.0 data model**
 
