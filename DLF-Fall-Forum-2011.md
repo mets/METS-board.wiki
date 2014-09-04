@@ -2,4 +2,4 @@
 Conway Room<br>
 Wednesday, November 2, 1:30-5:00<br>
 [METS Use Cases](https://github.com/mets/wiki/blob/master/meetings/dlf2011/20111031_METS_used-cases.pdf)<br>
-Skicky Board for SWOT exercise
+<a href="https://github.com/mets/wiki/blob/Documentation-files/METS_Board_affinity_stickies.jpg">Skicky Board for Affinity exercise</a>
