@@ -34,6 +34,8 @@ METS...Now, and Then: Current and Future Data Models </li>
 <li>Markus Enders, Technical Architect, British Library, London, re IIIF</li>
 <li>Juha Lehtonen, Applications Architect, CSC - IT Center for Science Ltd., Espoo, Finland</li>
 </ul>
+<li>METS 2.0 Data Model Presentation</li>
+<li>Reactions and Open Discussion (METS Board, Panelists, and Audience)</li>
 
 </ul>
 <li>August 14, 2014</li>
