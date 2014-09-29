@@ -14,7 +14,7 @@ Nate:
 
 Rob:    	
 * It would be good if all schemas had a view of what they are trying to do and what they are not trying to do so we know how to use them together without confusion.
-***
+
 
 Antoine:	
 * Could have a data model with indications of what is re-used for serialization (e.g. note when we are delegating to PREMIS).
