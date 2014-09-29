@@ -1,4 +1,4 @@
-METS … Now, and Then: Current and Future Data Models
+# METS … Now, and Then: Current and Future Data Models
 Notes from Panel Discussion (9/12/2014) recorded by Betsy Post:
 Rob:  	Conceptually liked the METS 2.0 data model presentation; thoughts about how to get there.
 Want a data model for METS but also want to re-use parts of other models – but which bit is METS.
@@ -52,6 +52,5 @@ Andreas:  If we are looking closely at PREMIS, then we are using PREMIS for tech
 Rob:  Some parts of PREMIS are basic so you wouldn’t use that part of PREMIS; eg. Premis:rights
 Nate:  If the METS schema is to be closely tied to PREMIS, then a more formal relationship between the schemas is needed.
 Rob:  There is a danger of being too closely aligned to PREMIS -> sometimes his company is forced to work with a national schema due to legal requirements.
-
 
 
