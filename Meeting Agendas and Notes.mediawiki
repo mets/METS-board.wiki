@@ -25,7 +25,7 @@ METS...Now, and Then: Current and Future Data Models </li>
 <li>METS 1.x Data Model Presentation, Tom Habing</li>
 <li>Panel of Experienced Implementers</li>
 <ul>
-<li>[https://github.com/mets/wiki/raw/master/2014Workshop/METS and Preservica-Rob.pptx Rob Sharpe, Operations Director, Preservica Digital Preservation (part of the Tessella Group), Abingdon England]</li>
+<li>[https://github.com/mets/wiki/raw/master/2014Workshop/METSandPreservica-Rob.pptx Rob Sharpe, Operations Director, Preservica Digital Preservation (part of the Tessella Group), Abingdon England]</li>
 <li>[https://github.com/mets/wiki/raw/master/2014Workshop/METS-Workshop_dWProfile_2014-09-Jo.pptx Joachim Bauer, Senior System Engineer, CCS Docworks, Hamburg, Germany]</li>
 <li>Antoine Isaac, R&D Manager, Europeana, The Hague Area, Netherlands</li>
 <li>Karin Bredenberg, Technical Advisor, Metadata, Swedish National Archives, Stockholm County, Sweden</li>
