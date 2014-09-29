@@ -60,8 +60,8 @@ Karin:
 Rob: 
 * Backward compatibility needs to be thought through
 * If you are going to have a container (a strength)
-* * Then need to think about where data is coming from – may be a data dump that is not in RDF
-* * Define use cases
+* (1) Then need to think about where data is coming from – may be a data dump that is not in RDF
+* (2) Define use cases
 
 
 Tom:  	
@@ -73,8 +73,8 @@ Markus:
 * **Do people still see METS as a container?**
 * Now people are using METS to store data
 * Markus has a use case which requires accessing different objects within the container
-* * Difference between container and aggregation entity
-* * Markus has the need to create different dissemination packages from a single METS object i.e. He wants to create different DIPS; not the whole container
+* (1) Difference between container and aggregation entity
+* (2) Markus has the need to create different dissemination packages from a single METS object i.e. He wants to create different DIPS; not the whole container
 
 
 Andreas:
@@ -83,8 +83,8 @@ Andreas:
 
 Tobias:  
 * It is called METS [T is for Transmission]
-* * BUT, is it more than a transmission standard
-* * Is it a description of a data model you want to use in your own system?
+* (1) BUT, is it more than a transmission standard
+* (2) Is it a description of a data model you want to use in your own system?
 
 
 Markus:  
@@ -97,7 +97,7 @@ Rob:
 
 Antoine:  
 * Not having a container will really hurt???
-* * Think of a new version that just focuses on the structMap
+* Think of a new version that just focuses on the structMap
 
 
 Jo:  
@@ -107,7 +107,7 @@ Jo:
 
 Andreas:  
 * If we are looking closely at PREMIS, then we are using PREMIS for technical metadata
-* * Consider owl:same as instead of sub-classing
+* Consider owl:same as instead of sub-classing
 
 
 Rob:  
