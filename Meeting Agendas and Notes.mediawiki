@@ -24,7 +24,7 @@ METS...Now, and Then: Current and Future Data Models </li>
 <li>Welcome and Brief Overview, Betsy Post</li>
 <li>METS 1.x Data Model Presentation, Tom Habing</li>
 <li>Panel of Experienced Implementers</li>
-<ol>
+<ul>
 <li>Rob Sharpe, Operations Director, Preservica Digital Preservation (part of the Tessella Group), Abingdon England</li>
 <li>Joachim Bauer, Senior System Engineer, CCS Docworks, Hamburg, Germany</li>
 <li>Antoine Isaac, R&D Manager, Europeana, The Hague Area, Netherlands</li>
@@ -33,7 +33,7 @@ METS...Now, and Then: Current and Future Data Models </li>
 <li>Nancy Hoebelheinrich, Principal, Knowledge Motifs, San Francisco Bay Area</li>
 <li>Markus Enders, Technical Architect, British Library, London, re IIIF</li>
 <li>Juha Lehtonen, Applications Architect, CSC - IT Center for Science Ltd., Espoo, Finland</li>
-</ol>
+</ul>
 
 </ul>
 <li>August 14, 2014</li>
