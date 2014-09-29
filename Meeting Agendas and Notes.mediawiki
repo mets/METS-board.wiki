@@ -19,7 +19,7 @@ Times are:<br>
 <li>September 11, 12, 2014: METS...Now, and Then Workshop at DL2014 (London)</li>
 <ul>
 <li>[[DL-2014-Planning|Planning page]]</li>
-<li>[Workshop Proposal https://github.com/mets/wiki/raw/master/2014Workshop/METS-Workshop-Proposal-for-DL-2014.pdf]</li>
+<li>[https://github.com/mets/wiki/raw/master/2014Workshop/METS-Workshop-Proposal-for-DL-2014.pdf Workshop Proposal]</li>
 
 </ul>
 <li>August 14, 2014</li>
