@@ -20,8 +20,8 @@ Antoine:
 
 Markus:  
 * Consider
-* (1) Creating subclasses of what PREMIS has done
-* (2) OR, define for both schemas and use owl:sameas
+**(1) Creating subclasses of what PREMIS has done
+** (2) OR, define for both schemas and use owl:sameas
 * Advantage of using owl:sameas is that when the definitions change in a related schema you can just change the sameas
 * owl:sameas approach is more resilient than subproperty or subclass
 
