@@ -38,7 +38,7 @@ Nate:
 Jo:
 * Statement about what schema does and does not do reminds him of METS Lite
 * METS is easy to explain and transmit to clients.
-→ Size of METS is a problem too big to parse in 
+* → Size of METS is a problem too big to parse in 
 
 
 Tobias:  Thinking about what METS is and why to use it is an important question
