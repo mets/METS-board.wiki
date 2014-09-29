@@ -20,19 +20,19 @@ Antoine:
 
 Markus:  
 * Consider
-**(1) Creating subclasses of what PREMIS has done
-** (2) OR, define for both schemas and use owl:sameas
+* (1) Creating subclasses of what PREMIS has done
+* (2) OR, define for both schemas and use owl:sameas
 * Advantage of using owl:sameas is that when the definitions change in a related schema you can just change the sameas
 * owl:sameas approach is more resilient than subproperty or subclass
 
 
 Rob:
-* This approach is delegating responsibility, but not completely….
-* ….consequently making it harder to say (on a permanent basis); what we are not doing
+* This approach is delegating responsibility, but not completely…
+* …consequently making it harder to say (on a permanent basis); what we are not doing
 
 
 Nate:	
-* So maybe that we need to negotiate changes (trivial changes?) with other standards for synchronization.
+* So maybe we will need to negotiate changes (trivial changes?) with other standards for synchronization.
 
 
 Jo:
