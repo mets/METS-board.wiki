@@ -5,6 +5,8 @@ Rob:
 * Conceptually liked the METS 2.0 data model presentation; thoughts about how to get there.
 * Want a data model for METS but also want to re-use parts of other models – but which bit is METS.
 * How do you have a full data model when re-using parts of other models.
+***
+
 
 Nate:  	
 * METS is a wrapper
