@@ -10,7 +10,7 @@ Rob:
 
 Nate:  	
 * METS is a wrapper
-***
+
 
 Rob:    	
 * It would be good if all schemas had a view of what they are trying to do and what they are not trying to do so we know how to use them together without confusion.
