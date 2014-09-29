@@ -16,7 +16,8 @@ Times are:<br>
 <li>November 13, 2014</li>
 <li>October 02, 2014</li>
 <li>September 12, 2014 <b>@DL2014!</b></li>
-<li>September 11, 12, 2014: METS...Now, and Then Workshop at DL2014 (London)</li>
+<li>September 11, 12, 2014: Workshop @ DL2014 (London)<br>
+METS...Now, and Then: Current and Future Data Models </li>
 <ul>
 <li>[[DL-2014-Planning|Planning page]]</li>
 <li>[https://github.com/mets/wiki/raw/master/2014Workshop/METS-Workshop-Proposal-for-DL-2014.pdf Workshop Proposal]</li>
