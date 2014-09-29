@@ -20,7 +20,7 @@ Times are:<br>
 METS...Now, and Then: Current and Future Data Models </li>
 <ul>
 <li>[[DL-2014-Planning|Planning page]]</li>
-<li>[METS-Workshop-Proposal-for-DL-2014.pdf Workshop Proposal]</li>
+<li>[https://github.com/mets/wiki/raw/master/2014Workshop/METS-Workshop-Proposal-for-DL-2014.pdf Workshop Proposal]</li>
 <li>Welcome and Brief Overview, Betsy Post</li>
 <li>METS 1.x Data Model Presentation, Tom Habing</li>
 <li>Panel of Experienced Implementers</li>
