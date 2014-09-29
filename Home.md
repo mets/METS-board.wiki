@@ -11,7 +11,6 @@ Running Task List
 
 ### Board Business
 
-*  [DL 2014 London -- Planning](DL-2014-Planning)
 *  [Meeting Schedule, Agendas, and Notes](https://github.com/mets/wiki/wiki/Meeting-Agendas-and-Notes)
 *  [Final Meeting Notes on METS LoC website](http://www.loc.gov/standards/mets/mets-boardnotes.html)
 *  [Mission](https://github.com/mets/wiki/wiki/Mission) and [[Board expectations - superceded](https://github.com/mets/wiki/wiki/Board-expectations-%28superceded%29)]
