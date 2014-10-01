@@ -28,7 +28,7 @@ METS...Now, and Then: Current and Future Data Models </li>
 <li>[https://github.com/mets/wiki/raw/master/2014Workshop/METSandPreservica-Rob.pptx Rob Sharpe, Operations Director, Preservica Digital Preservation (part of the Tessella Group), Abingdon England]</li>
 <li>[https://github.com/mets/wiki/raw/master/2014Workshop/METS-Workshop_dWProfile_2014-09-Jo.pptx Joachim Bauer, Senior System Engineer, CCS Docworks, Hamburg, Germany]</li>
 <li>[https://github.com/mets/wiki/raw/master/2014Workshop/Isaac-METS14-Antoine.ppt Antoine Isaac, R&D Manager, Europeana, The Hague Area, Netherlands]</li>
-<li>Karin Bredenberg, Technical Advisor, Metadata, Swedish National Archives, Stockholm County, Sweden</li>
+<li>[https://github.com/mets/wiki/raw/master/2014Workshop/METS at SNA-Karin.pdf Karin Bredenberg, Technical Advisor, Metadata, Swedish National Archives, Stockholm County, Sweden]</li>
 <li>[https://github.com/mets/wiki/raw/master/2014Workshop/METSattheLibraryofCongress2-Nate.pptx Nate Trail, Digital Project Coordinator, NDMSO, Library of Congress, Washington, DC]</li>
 <li>Nancy Hoebelheinrich, Principal, Knowledge Motifs, San Francisco Bay Area</li>
 <li>Markus Enders, Technical Architect, British Library, London, re IIIF</li>
