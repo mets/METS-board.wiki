@@ -32,7 +32,7 @@ METS...Now, and Then: Current and Future Data Models </li>
 <li>[https://github.com/mets/wiki/raw/master/2014Workshop/METSattheLibraryofCongress2-Nate.pptx Nate Trail, Digital Project Coordinator, NDMSO, Library of Congress, Washington, DC]</li>
 <li>Nancy Hoebelheinrich, Principal, Knowledge Motifs, San Francisco Bay Area</li>
 <li>Markus Enders, Technical Architect, British Library, London, re IIIF</li>
-<li>Juha Lehtonen, Applications Architect, CSC - IT Center for Science Ltd., Espoo, Finland</li>
+<li>[https://github.com/mets/wiki/raw/master/2014Workshop/digital-preservation-in-finland-london-2014-publ-Juha.pdf Juha Lehtonen, Applications Architect, CSC - IT Center for Science Ltd., Espoo, Finland]</li>
 </ul>
 <li>METS 2.0 Data Model Presentation</li>
 <li>[[Reactions and Open Discussion | Reactions and Open Discussion]] (METS Board, Panelists, and Audience)</li>
