@@ -1,4 +1,4 @@
-* [London work](Reactions-and-Open-Discussion)Review of London work
+* Review  of [London Meeting Reactions and Open Discussion](Reactions-and-Open-Discussion)
 * Board meeting minutes
 * Change request?
 * Teleconference Schedule
