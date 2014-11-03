@@ -22,7 +22,7 @@ METS...Now, and Then: Current and Future Data Models </li>
 <li>[[DL-2014-Planning|Planning page]]</li>
 <li>[https://github.com/mets/wiki/raw/master/2014Workshop/METS-Workshop-Proposal-for-DL-2014.pdf Workshop Proposal]</li>
 <li>[https://github.com/mets/wiki/raw/master/2014Workshop/METS-DL2014_Intro-Betsy.pptx Welcome and Brief History, Betsy Post]</li>
-<li>[https://github.com/mets/wiki/raw/master/2014Workshop/METS1_Model.pptx METS 1.x Data Model Presentation, Tom Habing]</li>
+<li>[https://github.com/mets/wiki/raw/master/2014Workshop/METS1_Model-Tom.pptx METS 1.x Data Model Presentation, Tom Habing]</li>
 <li>Panel of Experienced Implementers</li>
 <ul>
 <li>[https://github.com/mets/wiki/raw/master/2014Workshop/METSandPreservica-Rob.pptx Rob Sharpe, Operations Director, Preservica Digital Preservation (part of the Tessella Group), Abingdon England]</li>
@@ -34,7 +34,7 @@ METS...Now, and Then: Current and Future Data Models </li>
 <li>Markus Enders, Technical Architect, British Library, London, re IIIF</li>
 <li>[https://github.com/mets/wiki/raw/master/2014Workshop/digital-preservation-in-finland-london-2014-publ-Juha.pdf Juha Lehtonen, Applications Architect, CSC - IT Center for Science Ltd., Espoo, Finland]</li>
 </ul>
-<li>[https://github.com/mets/wiki/raw/master/2014Workshop/METS2.pptx METS 2.0 Data Model Presentation]</li>
+<li>[https://github.com/mets/wiki/raw/master/2014Workshop/METS2-Tom.pptx METS 2.0 Data Model Presentation]</li>
 <li>[[Reactions and Open Discussion | Reactions and Open Discussion]] (METS Board, Panelists, and Audience)</li>
 
 </ul>
