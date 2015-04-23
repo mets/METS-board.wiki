@@ -39,9 +39,16 @@ After an initial technical check of the profile, the two profiles were approved.
 --They are in the final stages of publishing PREMIS guidelines - they will be ready around the same time as iPres.<br>
 --There will be more information about hardware and operating system; also intellectual entity<br>
 --Karin will share as soon as she has something<br>
---Need a small working group to put together proposal (Betsy?)
---Leah will start by putting copy of the London proposal on the wiki (https://github.com/mets/wiki/wiki/Nov.-2nd-through-6th-:-iPRES-Chapel-Hill---Workshop-Proposal)
+--Need a small working group to put together proposal (Betsy?)<br>
+--Leah will start by putting copy of the London proposal on the wiki (https://github.com/mets/wiki/wiki/Nov.-2nd-through-6th-:-iPRES-Chapel-Hill---Workshop-Proposal)<br>
+--The Board will have a conference call meeting on May 14th to make final revisions, etc. and submit on the 15th.
 
+* If time allows, discuss the PAIS METS Test Case that was submitted by Bertrand Caron of BNF.<br>
+--PAIS (Producer-Archive Interface Specification) provides a standard method for packaging information objects as SIPs (Submission Information Packages).<br>
+--PAIMAS - "Identifies and provides a structure for the interactions which take place between an information producer and a deposit archive. The standard covers the first stages of the ingest process defined by OAIS. It identifies the phases required for transferring information, and defines objectives, actions and expected results for each phase. It provides a methodological framework for achieving the phases and forms the basis for identifying and developing standards and technologies to support their delivery."
+--Concrete instantiation of abstract concept - list of things for ingest procedures - steps and things to be aware of
+--Complex; lots that is specific to only certain use cases
+--Bertrand submitted a METS instantiation - should be written as a METS profile
+--Everyone should take a look and respond to the METS list with any comments.
 
-If time allows, discuss the PAIS METS Test Case that was submitted by Bertrand Caron of BNF.
-
+   
