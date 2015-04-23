@@ -40,7 +40,7 @@ After an initial technical check of the profile, the two profiles were approved.
 --There will be more information about hardware and operating system; also intellectual entity<br>
 --Karin will share as soon as she has something<br>
 --Need a small working group to put together proposal (Betsy?)
---Leah will start by putting copy of the London proposal on the wiki
+--Leah will start by putting copy of the London proposal on the wiki (https://github.com/mets/wiki/wiki/Nov.-2nd-through-6th-:-iPRES-Chapel-Hill---Workshop-Proposal)
 
 
 If time allows, discuss the PAIS METS Test Case that was submitted by Bertrand Caron of BNF.
