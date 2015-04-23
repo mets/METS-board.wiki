@@ -18,7 +18,7 @@ Times are:<br>
 <li>June 25, 2015</li>
 <li>August 06, 2015</li>
 <li>September 17, 2015</li>
-<li>November 2-6 - iPRES, Chapel Hill</li> - https://github.com/mets/wiki/wiki/Nov.-2-6-iPRES-Chapel-Hill</li>
+<li>November 2-6 - iPRES, Chapel Hill</li> - [https://github.com/mets/wiki/wiki/Nov.-2-6-iPRES-Chapel-Hill]</li>
 <h3>2014 Meetings</h3>
 <ul>
 <li>November 13, 2014</li>
