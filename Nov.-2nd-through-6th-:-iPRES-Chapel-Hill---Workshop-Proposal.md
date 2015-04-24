@@ -37,3 +37,13 @@ museums, and digital preservation communities), and invitations to commercial ve
 other aggregation formats, METS tool builders, and software vendors using or accommodating METS.
 METS Board members will also utilize their professional networks, such as Twitter and LinkedIn, to
 advertise the session.
+
+### To add in the proposal (Karin)<br>
+We need to say that out presentation cant be at the same time as the PREMIS one since we target the same audience.
+
+### PREMIS in METS guidelines (Karin)<br>
+These will be updated and we need to decide if we take this block here or if we want to have it at the PREMIS event. There will be PREMIS people available for comming here and I count on vice versa.
+
+### PREMIS (Karin)<br>
+If its possible for getting a good coordination with the PREMIS event can we share our draft?
+
