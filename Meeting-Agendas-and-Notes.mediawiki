@@ -14,7 +14,7 @@ Times are:<br>
 <li>January 08, 2015</li>
 <li>February 19, 2015</li>
 <li>[https://github.com/mets/wiki/wiki/2015-04-02-Meeting-Notes April 02, 2015]</li>
-<li>[https://github.com/mets/wiki/wiki/May 14, 2015 May 14, 2015]</li>
+<li>[https://github.com/mets/wiki/wiki/2015-05-14-Agenda May 14, 2015]</li>
 <li>June 25, 2015</li>
 <li>August 06, 2015</li>
 <li>September 17, 2015</li>
