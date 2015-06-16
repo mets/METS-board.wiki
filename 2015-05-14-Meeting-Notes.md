@@ -15,6 +15,30 @@ Would guidelines for PREMIS in METS fit in?
 Karen - PREMIS in METS is being updated
 PREMIS Implementation Fair - METS workshop should be in the beginning because PREMIS is at the end - METS Board members could go to both. Helen Tibbo is the organizer - a personal note would be good to ask that if both workshops are accepted that they don't overlap. Nancy will put in the proposal and Betsy will follow-up with Helen.
 
-2.0 - Tom could do presentation like last year, but the meat should be 2.0 use cases from the sub-team.
+2.0 - Tom could do presentation like last year, but the meat should be 2.0 use cases from the working group.
 
+Need bios for organizers - Tom, Bertrand, Andreas, Nancy
+
+Board meeting at iPRES
+* Betsy will talk with Helen Tibbo about this.
+* Joint meeting with ALTO Board? 2 separate meetings and then potential overlap meeting. There is an ALTO Board meeting in early June and Yukka will keep us updated.
+
+Portland Common Data Model - Fedora 4 - Complex Objects
+* Came out of Code4Lib
+* We should recruit someone (Esma Cowles?) to talk about it
+* It is complementary to METS
+* We don't want to be seen as myopic
+* Brian talked with Patrick a little bit
+
+Linked Data Model - our 2.0 linked data model would hopefully be complementary
+
+Exchange Format - ICE - Karin doesn't have access to the documents but she will see what she can find and send it to the group.
+
+2 Board members are stepping down
+
+2.0 Working Group
+Taking Tom's presentation about 2.0 modeling and applying it to specific cases at institutions - where are the issues.
+
+METS 1.0 change request
+* Tom is inclined to approve BNF request - supporting 3D use case would be useful and interesting; they would be like specialized <div>s; add ANY attribute as well; Tom will push out to Github
 
