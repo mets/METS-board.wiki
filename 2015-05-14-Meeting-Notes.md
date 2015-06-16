@@ -34,10 +34,19 @@ Linked Data Model - our 2.0 linked data model would hopefully be complementary
 
 Exchange Format - ICE - Karin doesn't have access to the documents but she will see what she can find and send it to the group.
 
-2 Board members are stepping down
-
 2.0 Working Group
-Taking Tom's presentation about 2.0 modeling and applying it to specific cases at institutions - where are the issues.
+* Taking Tom's presentation about 2.0 modeling and applying it to specific cases at institutions
+* Where are the issues. 
+* After issues are identified, taking a top-down approach. 
+* Andreas uploaded his approach to Github.
+* Linked Data aspect is important
+* Want to get 1 or 2 other organizations to participate
+* working Group is use case driven - if there are specific issues that should be considered then let the group know
+* They will meet again in 3 weeks
+
+2 Board members are stepping down
+* Jean-Phillip - thinks Bertrand should take his place - Board members were fine with this
+* Markus - will ask him is there is someone else from the British Library that he can recommend, and if not will put out a general call 
 
 METS 1.0 change request
 * Tom is inclined to approve BNF request - supporting 3D use case would be useful and interesting; they would be like specialized <div>s; add ANY attribute as well; Tom will push out to Github
