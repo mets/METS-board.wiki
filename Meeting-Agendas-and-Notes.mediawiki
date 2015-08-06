@@ -18,6 +18,7 @@ Times are:<br>
 <li>June 25, 2015 postponed</li>
 <li>[https://github.com/mets/wiki/wiki/2015-07-23-Meeting-Notes July 23, 2015]</li>
 <li>August 06, 2015</li>
+<li>[https://github.com/mets/wiki/wiki/August-06,-2015]</li>
 <li>September 17, 2015</li>
 <li>November 2-6 - iPRES, Chapel Hill - [https://github.com/mets/wiki/wiki/Nov.-2nd-through-6th-:-iPRES-Chapel-Hill---Workshop-Proposal]</li>
 <h3>2014 Meetings</h3>
