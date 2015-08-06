@@ -13,6 +13,9 @@
 * Face-to-face meeting with PREMIS group - Betsy not having success getting a response from the iPRES organizers in trying to get a venue to meet. It would work well if such a meeting could happen on Friday afternoon once the PREMIS Implementation Fair is over.
 * The workshop description on the iPRES website is talking about PREMIS - Nancy will contact the organizers and point them to the wiki.
 * There will be a Fedora 4 Camp in the area the following week (Betsy may attend as they are an early adopter of Hydra in a Box)
+* Some worry expressed about how the workshop will be organized but there was a reminder that there is an outline on the Github page. Need to wait to get more specific after we check with PCDM people.
+* At the next METS 2.0 meeting they will talk about putting together presentation - a draft model
+* Are there other vendors that we should approach to participate? Betsy will contact DuraSpace
 
 ### METS 2.0
 * Use cases - Bertand has one; Andreas has a couple; and Tobias and Nancy are working on one
@@ -30,5 +33,17 @@
 * Document aggregates objects (pages, etc.) through filegroups
 * OAI/ORE ontology could fit; maintain description of document METS document = Resource Map (ORE); differentiating between METS document and aggregation
 * METS as a subclass of PREMIS - facilitate reuse of PREMIS technical metadata, properties, characteristics, checksums, etc.
-* Do we need a METS class? In London some were hesitant to just use PREMIS wholesale without subclasses - what if PREMIS deprecates - a METS subclass would make separation easier
+* Do we need a METS class? In London some were hesitant to just use PREMIS wholesale without subclasses - what if PREMIS deprecates - a METS subclass would make separation easier. 
+* One consideration is that PREMIS is for preservation and METS has other uses - this was also an issue raised in London. But the concepts are quite stable and support was expressed for using PREMIS language for file, bitstream, etc.
+* Description metadata - treat it the same as any other file - equivalent concepts. If using native RDF it may make more sense to incorporate it - need to address this. We should be able to accommodate both.
+* Source/Technical/Descriptive metadata - how should we distinguish? Deal with it through predicates (e.g. "has technical metadata" - slide 33 from Tom's presentation) - links to relationship vocabularies at LC
+* IT dept. colleagues could use a class for agent, status about METS document
+* Possible alignment between METS concept - structMap and PREMIS representation - could discuss with PREMIS group
+* Andreas has posted METS example conforming to the proposal
+* Create ontology from METS document - suggestions and examples 
+* A slide deck with other examples would be useful - like Tom's from last year
+
+### Other Business
+* Membership - Markus hasn't replied - it will take a while for things to settle out for them - the group decided to wait rather than open a search up
+* METS 1.11 just got published
 
