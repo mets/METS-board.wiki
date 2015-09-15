@@ -1,5 +1,5 @@
-METS Workshop Proposal for DL 2014
-Joint ACM/IEEE Joint Conference on Digital Libraries (JCDL) & Theory and Practice of Digital Libraries (TPDL), 8 – 12 September 2014, London UK
+METS Workshop Proposal for iPres 2015
+
 **************************************************
 Title: METS Now, and Then… Discussions of Current and Future Data Models
 
