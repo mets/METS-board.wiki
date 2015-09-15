@@ -12,7 +12,7 @@ Workshop Format:<br>
 Presentations, Panel presentation / discussion, and Audience feedback / participation
 
 Proposed Agenda: <br>
-<l> 9 am – 9:15 am	Welcome / Introduction / Workshop Goals, Betsy Post
+<l> 9 am – 9:15 am	Welcome / Introduction / Workshop Goals, Betsy Post </l>
 <l> 9:15 am – 9:45 am	Brief history (including significant changes to the METS 1.x schema:  
                            anyAttribute, adding controlled vocabulary terms to list), Tom Habing, UIUC
 <l> 9:45 am – 10:45 am	Data models derived from key & canonical METS 1.x schema profiles, Tom Habing, UICU
