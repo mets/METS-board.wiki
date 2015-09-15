@@ -12,6 +12,7 @@ Workshop Format:<br>
 Presentations, Panel presentation / discussion, and Audience feedback / participation
 
 Proposed Agenda: <br>
+<ul>
 <l> 9 am – 9:15 am	Welcome / Introduction / Workshop Goals, Betsy Post </l>
 <l> 9:15 am – 9:45 am	Brief history (including significant changes to the METS 1.x schema:  
                            anyAttribute, adding controlled vocabulary terms to list), Tom Habing, UIUC </l>
@@ -31,4 +32,5 @@ Proposed Agenda: <br>
 <l> 4:15 pm – 4:30 pm	Reconvene & report back on issues raised, Small group discussion leaders </l>
 <l> 4:30 pm – 4:50 pm 	Open discussion / audience feedback of METS 2.0 data model & RDF issues, Tom Habing, UIUC </l>
 <l> 4:50 pm – 5 pm	Next steps & close, Tom Habing, UIUC</l>
+</ul>
 
