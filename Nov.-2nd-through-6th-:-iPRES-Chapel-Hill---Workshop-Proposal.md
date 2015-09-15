@@ -14,20 +14,21 @@ Presentations, Panel presentation / discussion, and Audience feedback / particip
 Proposed Agenda: <br>
 <l> 9 am – 9:15 am	Welcome / Introduction / Workshop Goals, Betsy Post </l>
 <l> 9:15 am – 9:45 am	Brief history (including significant changes to the METS 1.x schema:  
-                           anyAttribute, adding controlled vocabulary terms to list), Tom Habing, UIUC
-<l> 9:45 am – 10:45 am	Data models derived from key & canonical METS 1.x schema profiles, Tom Habing, UICU
-<l> 10:45 am – 11 am	Break	
-<l> 11 am – 11:50 am	Presentation on draft METS 2.0 data model, Bertrand Caron, BnF
-<l> 11:50 am – 12:10 pm	Presentation of use cases applying the METS 2.0 data model #1, Andreas Nef, docuTeam
-<l> 12:10 pm – 12:30 pm	Presentation of use cases applying the METS 2.0 data model #2, Bertrand Caron, BnF
-<l> 12:30 pm – 2 pm	Lunch 	
-<l> 2 pm – 2:30 pm	Presentation on Portland Common Data Model (PCDM), Steve Marks, Duraspace 
+                           anyAttribute, adding controlled vocabulary terms to list), Tom Habing, UIUC </l>
+<l> 9:45 am – 10:45 am	Data models derived from key & canonical METS 1.x schema profiles, Tom Habing, UICU </l>
+<l> 10:45 am – 11 am	Break	</l>
+<l> 11 am – 11:50 am	Presentation on draft METS 2.0 data model, Bertrand Caron, BnF </l>
+<l> 11:50 am – 12:10 pm	Presentation of use cases applying the METS 2.0 data model #1, Andreas Nef, docuTeam </l>
+<l> 12:10 pm – 12:30 pm	Presentation of use cases applying the METS 2.0 data model #2, Bertrand Caron, BnF </l>
+<l> 12:30 pm – 2 pm	Lunch 	</l>
+<l> 2 pm – 2:30 pm	Presentation on Portland Common Data Model (PCDM), Steve Marks, Duraspace </l> 
 <l> 2:30 pm – 3 pm	Advantages / disadvantages of alignment of METS 2.0 with other standards/ efforts to
-                         structure data including PREMIS and OAI-ORE, Andreas Nef, docuTeam                          
+                         structure data including PREMIS and OAI-ORE, Andreas Nef, docuTeam </l>                         
 <l> 3 pm – 4 pm	        Small group discussions of issues raised in adapting XML to RDF based on experiences with
                          RAMLET, METS,  PREMIS, Group appointed discussion leaders (bring your own or prepared 
-                         questions)  
-<l> 4 pm – 4:15 pm	Break	
-<l> 4:15 pm – 4:30 pm	Reconvene & report back on issues raised, Small group discussion leaders
-<l> 4:30 pm – 4:50 pm 	Open discussion / audience feedback of METS 2.0 data model & RDF issues, Tom Habing, UIUC
-<l> 4:50 pm – 5 pm	Next steps & close, Tom Habing, UIUC
+                         questions)  </l>
+<l> 4 pm – 4:15 pm	Break </l>	
+<l> 4:15 pm – 4:30 pm	Reconvene & report back on issues raised, Small group discussion leaders </l>
+<l> 4:30 pm – 4:50 pm 	Open discussion / audience feedback of METS 2.0 data model & RDF issues, Tom Habing, UIUC </l>
+<l> 4:50 pm – 5 pm	Next steps & close, Tom Habing, UIUC</l>
+
