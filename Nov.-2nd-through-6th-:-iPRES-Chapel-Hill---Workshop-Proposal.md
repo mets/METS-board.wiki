@@ -25,7 +25,7 @@ Proposed Agenda: <br>
 <li> 1:45 pm – 2:15 pm	  Presentation on Portland Common Data Model (PCDM), Steve Marks, Duraspace </li> 
 <li> 2:15 pm - 2:35 pm    Data model abstracted from IEEE standard for aggregation formats (P1484.13.1.-2012 - RAMLET) based on ATOM, METS, MPEG-DID, IMS-CP, and OAI-ORE, Nancy Hoebelheinrich, Knowledge Motifs LLC </li>
 <li> 2:35 pm – 3 pm	  Advantages / disadvantages of alignment of METS 2.0 with other standards/ efforts to
-                           structure data including PREMIS and OAI-ORE, Andreas Nef, docuTeam </li>                         
+                           structure data including PREMIS and OAI-ORE, Andreas Nef, Docuteam GmbH </li>                         
 <li> 3 pm – 4 pm	  Small group discussions of issues raised in adapting XML to RDF based on experiences with RAMLET, METS,  PREMIS, Group appointed discussion leaders (bring your own or prepared questions)  </li>
 <li> 4 pm – 4:15 pm	  Break </li>	
 <li> 4:15 pm – 4:30 pm	  Reconvene & report back on issues raised, Small group discussion leaders </li>
