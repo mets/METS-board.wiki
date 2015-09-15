@@ -1,4 +1,4 @@
-METS Workshop Proposal for iPres 2015
+METS Workshop for iPres 2015, 9 am – 5 pm Monday, November 2nd, 2015 
 
 **************************************************
 Title: Testing the Proposed METS 2.0 Data Model against Use Cases and Complementary Data Models:  Presentations and Community Discussion 
@@ -7,12 +7,28 @@ Description: <br>
 ABSTRACT
 The Metadata Encoding and Transmission Standard (METS) 1.x schema has an established community of users including academic and national libraries, archives, and museums as well as support from a number of commercial and open source tool and service vendors. While the established community of METS users has adapted systems and tools to METS expressed in XML, many in the library and archive communities are moving toward the use of newer technologies such as those of the Semantic Web and linked data for the digital content that they have been collecting.  As a result, the METS Editorial Board (MEB) has been contemplating a data model for a next generation METS schema that will facilitate these kinds of technologies. The initial approach to a new METS data model aligned very closely to metadata schemes in the preservation arena, namely PREMIS, but the MEB thought it essential to test the new METS 2.0 data model against existing canonical implementations of METS, and developing complementary data models.  This workshop will describe current and ongoing efforts to evaluate and further develop a new METS data model.  Participants are invited to participate in the discussions, and the subsequent evaluation / refinement of a METS 2.0 data model.
 
-Duration: Full day
+Duration: Full day, 9 am – 5 pm Monday, November 2nd, 2015 
 
 Workshop Format:<br>
 Presentations, Panel presentation / discussion, and Audience feedback / participation
 
 Proposed Agenda:
-
-
-
+9 am – 9:15 am	        Welcome / Introduction / Workshop Goals, Betsy Post
+9:15 am – 9:45 am	Brief history (including significant changes to the METS 1.x schema:  
+                           anyAttribute, adding controlled vocabulary terms to list), Tom Habing, UIUC
+9:45 am – 10:45 am	Data models derived from key & canonical METS 1.x schema profiles, Tom Habing, UICU
+10:45 am – 11 am	Break	
+11 am – 11:50 am	Presentation on draft METS 2.0 data model, Bertrand Caron, BnF
+11:50 am – 12:10 pm	Presentation of use cases applying the METS 2.0 data model #1, Andreas Nef, docuTeam
+12:10 pm – 12:30 pm	Presentation of use cases applying the METS 2.0 data model #2, Bertrand Caron, BnF
+12:30 pm – 2 pm	Lunch 	
+2 pm – 2:30 pm	        Presentation on Portland Common Data Model (PCDM), Steve Marks, Duraspace 
+2:30 pm – 3 pm	        Advantages / disadvantages of alignment of METS 2.0 with other standards/ efforts to
+                         structure data including PREMIS and OAI-ORE, Andreas Nef, docuTeam                          
+3 pm – 4 pm	        Small group discussions of issues raised in adapting XML to RDF based on experiences with
+                         RAMLET, METS,  PREMIS, Group appointed discussion leaders (bring your own or prepared 
+                         questions)  
+4 pm – 4:15 pm	        Break	
+4:15 pm – 4:30 pm	Reconvene & report back on issues raised, Small group discussion leaders
+4:30 pm – 4:50 pm 	Open discussion / audience feedback of METS 2.0 data model & RDF issues, Tom Habing, UIUC
+4:50 pm – 5 pm	        Next steps & close, Tom Habing, UIUC
