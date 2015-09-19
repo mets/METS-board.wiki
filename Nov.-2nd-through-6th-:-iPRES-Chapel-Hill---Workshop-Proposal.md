@@ -14,11 +14,10 @@ Presentations, Panel presentation / discussion, and Audience feedback / particip
 Proposed Agenda: <br>
 <ul>
 <li> 9 am – 9:10 am	  Welcome / Introduction / Workshop Goals, Betsy Post </li>
-<li> 9:10 am – 9:40 am	  Brief history (including significant changes to the METS 1.x schema:  
-                           anyAttribute, adding controlled vocabulary terms to list), Tom Habing, UIUC </li>
-<li> 9:40 am – 10:30 am	  Data models derived from key & canonical METS 1.x schema profiles, Tom Habing, UIUC </li>
+<li> 9:10 am – 10:30 am	  Brief history of latest significant changes to the METS 1.x schema; and   
+                           data models derived from key & canonical METS 1.x schema profiles Tom Habing, UIUC </li>
 <li> 10:30 am – 10:45 am	  Break	</li>
-<li> 10:45 am – 11:45 am	  Presentation on draft METS 2.0 data model, Bertrand Caron, BnF </li>
+<li> 10:45 am – 11:45 am	  Presentation on draft METS 2.0 data model, Bertrand Caron, BnF and Andreas Nef, Docuteam GmbH</li>
 <li> 11:45 am – 12:05 pm  Presentation of use cases applying the METS 2.0 data model #1, Andreas Nef, Docuteam GmbH </li>
 <li> 12:05 pm – 12:20 pm  Presentation of use cases applying the METS 2.0 data model #2, Bertrand Caron, BnF </li>
 <li> 12:20 pm – 1:45 pm	  Lunch 	</li>
