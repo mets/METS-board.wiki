@@ -19,7 +19,7 @@ Proposed Agenda: <br>
 <li> 10:30 am – 10:45 am	  Break	</li>
 <li> 10:45 am – 12:30 pm 	  Presentation on draft METS 2.0 data model and use cases applied, Bertrand Caron, BnF and Andreas Nef, Docuteam GmbH</li>
 <li> 12:30 pm – 2 pm	  Lunch 	</li>
-<li> 2 pm – 2:30 pm	  Presentation on Portland Common Data Model (PCDM), Steve Marks, Duraspace </li> 
+<li> 2 pm – 2:30 pm	  Presentation on Portland Common Data Model (PCDM), Steve Marks, University of Toronto Libraries </li> 
 <li> 2:30 pm - 2:45 pm    Data model abstracted from IEEE standard for aggregation formats (P1484.13.1.-2012 - RAMLET) based on ATOM, METS, MPEG-DID, IMS-CP, and OAI-ORE, Nancy Hoebelheinrich, Knowledge Motifs LLC </li>
 <li> 2:45 pm – 3:05 pm	  Advantages / disadvantages of alignment of METS 2.0 with other standards/ efforts to
                            structure data including PREMIS and OAI-ORE, Andreas Nef, Docuteam GmbH </li>                         
