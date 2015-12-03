@@ -4,11 +4,11 @@
 * Betsy has been administrative co-chair for four years, and Tom has been technical co-chair for that same period of time, and they are both asking for people to consider replacing them as co-chairs
 * Thanks to Frederick for securing the room for the meeting
 * 2010 - Reimagining METS paper
-METS Light
-Alignment with the PREMIS Community
-Workshop in London
-Decided to do it again in Chapel Hill
-Will likely be back at DLF next year
+* METS Light
+* Alignment with the PREMIS Community
+* Workshop in London
+* Decided to do it again in Chapel Hill
+* Will likely be back at DLF next year
 Workshop on Monday
 Tom talked about METS 1.x and the data model derived from it - also the recent changes
 Bertrand did METS RDF - METS/METS Light - METS and PREMIS
