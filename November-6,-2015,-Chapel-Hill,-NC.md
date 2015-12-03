@@ -11,15 +11,15 @@
 * Will likely be back at DLF next year
 
 Workshop on Monday
-Tom talked about METS 1.x and the data model derived from it - also the recent changes
-Bertrand did METS RDF - METS/METS Light - METS and PREMIS
-Nancy talked about RAMLET
-Andreas talked about pros and cons of alignment with other models
-Breakout sessions - 30-40 people; lively conversations
-METS RDF not completely well received
-METS Light came up again as a need
-Don’t really need something new - what is the problem 2.0 is trying to solve
-A METS generic profile would be the base for a tool set and a viewer
+* Tom talked about METS 1.x and the data model derived from it - also the recent changes
+* Bertrand did METS RDF - METS/METS Light - METS and PREMIS
+* Nancy talked about RAMLET
+* Andreas talked about pros and cons of alignment with other models
+* Breakout sessions - 30-40 people; lively conversations
+* METS RDF not completely well received
+* METS Light came up again as a need
+* Don’t really need something new - what is the problem 2.0 is trying to solve
+* A METS generic profile would be the base for a tool set and a viewer
 This is being done in Sweden - one base profile; models that are institute-specific
 We could move conversations back to profiles from the 2.0 direction
 A useful task would also be to create a data dictionary such as PREMIS - we don’t have definitions
