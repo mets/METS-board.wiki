@@ -9,6 +9,7 @@
 * Workshop in London
 * Decided to do it again in Chapel Hill
 * Will likely be back at DLF next year
+
 Workshop on Monday
 Tom talked about METS 1.x and the data model derived from it - also the recent changes
 Bertrand did METS RDF - METS/METS Light - METS and PREMIS
