@@ -21,15 +21,16 @@ Workshop on Monday
 * Don’t really need something new - what is the problem 2.0 is trying to solve
 * A METS generic profile would be the base for a tool set and a viewer
 This is being done in Sweden - one base profile; models that are institute-specific
-We could move conversations back to profiles from the 2.0 direction
-A useful task would also be to create a data dictionary such as PREMIS - we don’t have definitions
-What is the coverage of the profiles - should we compile use cases that don’t have profiles - need to gather documents for those that don’t have (and never will have) profiles
-Need a stylesheet to render 2.0 profiles - this has been a to do for a while and we need to make it a priority
-Should we coordinate with Europeana and DPLA?
-Every profile has at least one example
+* We could move conversations back to profiles from the 2.0 direction
+* A useful task would also be to create a data dictionary such as PREMIS - we don’t have definitions
+* What is the coverage of the profiles - should we compile use cases that don’t have profiles - need to gather documents for those that don’t have (and never will have) profiles
+* Need a stylesheet to render 2.0 profiles - this has been a to do for a while and we need to make it a priority
+* Should we coordinate with Europeana and DPLA?
+* Every profile has at least one example
+
 fileSec and structMap
-fileSec needs to be flat - just a listing of all of the files connected to technical metadata
-If we don’t go to a METS 2.0 then do we need to talk about a METS Light - in London the METS Light conversation was in context of a more complicated METS 2.0
+* fileSec needs to be flat - just a listing of all of the files connected to technical metadata
+* If we don’t go to a METS 2.0 then do we need to talk about a METS Light - in London the METS Light conversation was in context of a more complicated METS 2.0
 PREMIS in METS need to be revised since PREMIS 3 - METS 2 could be streamlined with PREMIS
 Could reduce complications
 Eliminate redundancies
