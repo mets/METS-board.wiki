@@ -27,16 +27,14 @@ This is being done in Sweden - one base profile; models that are institute-speci
 * Need a stylesheet to render 2.0 profiles - this has been a to do for a while and we need to make it a priority
 * Should we coordinate with Europeana and DPLA?
 * Every profile has at least one example
-
-fileSec and structMap
-* fileSec needs to be flat - just a listing of all of the files connected to technical metadata
+* fileSec and structMap - fileSec needs to be flat - just a listing of all of the files connected to technical metadata
 * If we don’t go to a METS 2.0 then do we need to talk about a METS Light - in London the METS Light conversation was in context of a more complicated METS 2.0
-PREMIS in METS need to be revised since PREMIS 3 - METS 2 could be streamlined with PREMIS
-Could reduce complications
-Eliminate redundancies
-With the any attribute - could start putting something like DC data in the divs of the structMap
-Maybe we need to be working on an RDF serialization for METS 1.x - but need a data dictionary/data model
-Primer and comments in schema act somewhat as a data dictionary
+* PREMIS in METS need to be revised since PREMIS 3 - METS 2 could be streamlined with PREMIS
+* Could reduce complications
+* Eliminate redundancies
+* With the any attribute - could start putting something like DC data in the divs of the structMap
+* Maybe we need to be working on an RDF serialization for METS 1.x - but need a data dictionary/data model
+* Primer and comments in schema act somewhat as a data dictionary
 
 PREMIS and METS - what do we want to do together?
 Point of contact is the guidelines
