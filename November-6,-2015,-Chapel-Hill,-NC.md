@@ -72,3 +72,5 @@ Separate working group for METS RDF - Board would work on METS 1.x
 Work that has been up until now could be a base to start this work
 
 Joint meeting METS/PREMIS to also talk with PCDM representative
+
+Karin: I talked about this overview which is an easy introduction but may need an update: [Overview](http://www.loc.gov/standards/mets/METSOverview.html)
