@@ -99,24 +99,27 @@ METS...Now, and Then: Current and Future Data Models </li>
 </ul>
 
 <h3>2010 Meetings</h3>
+<ul>
+<li><a href="http://www.loc.gov/standards/mets/Notes%20from%20METS%20Board%20Meeting%20of%207%20January%202010.doc">January 10, 2010</a></li>
+</ul>
 
 <h3>2009 Meetings</h3>
 <ul>
-<li><a href="https://github.com/mets/wiki/raw/master/meetings/2009/20091113.doc">November 13, 2009 - Notes</a></li>
-<li><a href="https://github.com/mets/wiki/raw/master/meetings/2009/20090917.doc">September 17, 2009 - Notes</a></li>
-<li><a href="https://github.com/mets/wiki/raw/master/meetings/2009/20090806.doc">August 6, 2009 - Notes</a></li>
-<li><a href="https://github.com/mets/wiki/raw/master/meetings/2009/20090625.doc">June 25, 2009 - Notes</a></li>
-<li><a href="https://github.com/mets/wiki/raw/master/meetings/2009/20090129.doc">January 29, 2009 - Notes</a></li>
+<li><a href="https://github.com/mets/wiki/raw/master/meetings/2009/20091113.doc">November 13, 2009 - Notes (Word Doc)</a></li>
+<li><a href="https://github.com/mets/wiki/raw/master/meetings/2009/20090917.doc">September 17, 2009 - Notes (Word Doc)</a></li>
+<li><a href="https://github.com/mets/wiki/raw/master/meetings/2009/20090806.doc">August 6, 2009 - Notes (Word Doc)</a></li>
+<li><a href="https://github.com/mets/wiki/raw/master/meetings/2009/20090625.doc">June 25, 2009 - Notes (Word Doc)</a></li>
+<li><a href="https://github.com/mets/wiki/raw/master/meetings/2009/20090129.doc">January 29, 2009 - Notes (Word Doc)</a></li>
 </ul>
 
 <h3>2008 Meetings</h3>
 <ul>
-<li><a href="https://github.com/mets/wiki/raw/master/meetings/2008/20081218.doc">December 18, 2008 - Notes</a></li>
-<li><a href="https://github.com/mets/wiki/raw/master/meetings/2008/20081110_dlf.doc">November 10, 2008 (DLF) - Notes</a></li>
-<li><a href="https://github.com/mets/wiki/raw/master/meetings/2008/20080904.doc">September 4, 2008 - Notes</a></li>
-<li><a href="https://github.com/mets/wiki/raw/master/meetings/2008/20080430_dlf.doc">April 30, 2008 (DLF) - Notes</a></li>
-<li><a href="https://github.com/mets/wiki/raw/master/meetings/2008/20080313.doc">March 13, 2008 - Notes</a></li>
-<li><a href="https://github.com/mets/wiki/raw/master/meetings/2008/20080131.doc">January 31, 2008 - Notes</a></li>
+<li><a href="https://github.com/mets/wiki/raw/master/meetings/2008/20081218.doc">December 18, 2008 - Notes (Word Doc)</a></li>
+<li><a href="https://github.com/mets/wiki/raw/master/meetings/2008/20081110_dlf.doc">November 10, 2008 (DLF) - Notes (Word Doc)</a></li>
+<li><a href="https://github.com/mets/wiki/raw/master/meetings/2008/20080904.doc">September 4, 2008 - Notes (Word Doc)</a></li>
+<li><a href="https://github.com/mets/wiki/raw/master/meetings/2008/20080430_dlf.doc">April 30, 2008 (DLF) - Notes (Word Doc)</a></li>
+<li><a href="https://github.com/mets/wiki/raw/master/meetings/2008/20080313.doc">March 13, 2008 - Notes (Word Doc)</a></li>
+<li><a href="https://github.com/mets/wiki/raw/master/meetings/2008/20080131.doc">January 31, 2008 - Notes (Word Doc)</a></li>
 </ul>
 
 <h3>2007 Meetings</h3>
