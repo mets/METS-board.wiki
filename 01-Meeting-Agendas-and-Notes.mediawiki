@@ -26,7 +26,8 @@ Times are:<br>
 <li>[https://github.com/mets/wiki/wiki/2015-08-06-Minutes August 6, 2015 - Minutes]</li>
 <li>[https://github.com/mets/wiki/wiki/2015-07-23-Meeting-Notes July 23, 2015 - Minutes]</li>
 <li>June 25, 2015 postponed</li>
-<li>[https://github.com/mets/wiki/wiki/2015-05-14-Agenda May 14, 2015 - Minutes]</li>
+<li>[https://github.com/mets/wiki/wiki/2015-05-14-Minutes May 14, 2015 - Minutes]</li>
+<li>[https://github.com/mets/wiki/wiki/2015-05-14-Agenda May 14, 2015 - Agenda]</li>
 <li>[https://github.com/mets/wiki/wiki/2015-04-02-Minutes April 02, 2015 - Minutes]</li>
 <li>February 19, 2015</li>
 <li>January 08, 2015</li>
