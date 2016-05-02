@@ -10,6 +10,10 @@ Times are:<br>
 4 pm Europe/London Daylight Savings time<br>
 5 pm Europe/Berlin Daylight Savings time<br>
 6 pm Europe/Helsinki Daylight Savings time</p>
+
+<h3>2016 Meetings</h3>
+<li>February 25, 2016</li>
+
 <h3>2015 Meetings</h3>
 <li>January 08, 2015</li>
 <li>February 19, 2015</li>
