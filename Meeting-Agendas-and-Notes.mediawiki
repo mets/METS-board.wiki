@@ -12,26 +12,30 @@ Times are:<br>
 6 pm Europe/Helsinki Daylight Savings time</p>
 
 <h3>2016 Meetings</h3>
+<ul>
+<li>[https://github.com/mets/wiki/wiki/2016-04-07-Minutes April 7, 2016 - Minutes]</li>
 <li>[https://github.com/mets/wiki/wiki/2016-02-25-Minutes February 25, 2016 - Minutes]</li>
-<li>[https://github.com/mets/wiki/wiki/2016-04-07-Minutes April 7, 2016]</li>
+</ul>
 
 <h3>2015 Meetings</h3>
-<li>January 08, 2015</li>
-<li>February 19, 2015</li>
-<li>[https://github.com/mets/wiki/wiki/2015-04-02-Minutes April 02, 2015]</li>
-<li>[https://github.com/mets/wiki/wiki/2015-05-14-Agenda May 14, 2015]</li>
-<li>June 25, 2015 postponed</li>
-<li>[https://github.com/mets/wiki/wiki/2015-07-23-Meeting-Notes July 23, 2015]</li>
-<li>[https://github.com/mets/wiki/wiki/2015-08-06-Minutes August 6, 2015]</li>
-<li>September 17, 2015</li>
+<ul>
+<li>[https://github.com/mets/wiki/wiki/2015-12-03-Minutes December 3, 2015 - Minutes]</li>
+<li>[https://github.com/mets/wiki/wiki/2015-11-06-Chapel-Hill-NC November 6, 2015, Chapel Hill, NC - Notes]</li>
 <li>November 2-6 - iPRES, Chapel Hill - [https://github.com/mets/wiki/wiki/Nov.-2nd-through-6th-:-iPRES-Chapel-Hill---Workshop-Proposal]</li>
-<li>[https://github.com/mets/wiki/wiki/2015-11-06-Chapel-Hill-NC November 6, 2015, Chapel Hill, NC]</li>
-<li>[https://github.com/mets/wiki/wiki/2015-12-03-Minutes December 3, 2015]</li>
+<li>September 17, 2015</li>
+<li>[https://github.com/mets/wiki/wiki/2015-08-06-Minutes August 6, 2015 - Minutes]</li>
+<li>[https://github.com/mets/wiki/wiki/2015-07-23-Meeting-Notes July 23, 2015 - Minutes]</li>
+<li>June 25, 2015 postponed</li>
+<li>[https://github.com/mets/wiki/wiki/2015-05-14-Agenda May 14, 2015 - Minutes]</li>
+<li>[https://github.com/mets/wiki/wiki/2015-04-02-Minutes April 02, 2015 - Minutes]</li>
+<li>February 19, 2015</li>
+<li>January 08, 2015</li>
+</ul>
 
 <h3>2014 Meetings</h3>
 <ul>
 <li>November 13, 2014</li>
-<li>[[October-2,-2014-Agenda | October 02, 2014]]</li>
+<li>[https://github.com/mets/wiki/wiki/2014-10-02 October 02, 2014]</li>
 <li>September 12, 2014 <b>@DL2014!</b></li>
 <li>September 11, 12, 2014: Workshop @ DL2014 (London)<br>
 METS...Now, and Then: Current and Future Data Models </li>
