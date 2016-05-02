@@ -96,11 +96,19 @@ METS...Now, and Then: Current and Future Data Models </li>
 <h3>2011 Meetings</h3>
 <ul>
 <li><a href="https://github.com/mets/wiki/wiki/DLF-Fall-Forum-2011">DLF Fall Forum, November 2-3, Baltimore</a></li>
+<li><a href="http://www.loc.gov/standards/mets/MetsBoardSummary20110920.docx">September 20, 2011 (Word Doc)</a></li>
+<li><a href="http://www.loc.gov/standards/mets/MetsBoardSummary20110811.docx">August 11, 2011 (Word Doc)</a></li>
+<li><a href="http://www.loc.gov/standards/mets/METS%20Board%20Meeting%20Notes_3Mar11.doc">March 3, 2011 (Word Doc)</a></li>
+<li><a href="http://www.loc.gov/standards/mets/METS%20Board%20Meeting%20Notes_27Jan11.doc">January 27, 2011 (Word Doc)</a></li>
 </ul>
 
 <h3>2010 Meetings</h3>
 <ul>
-<li><a href="http://www.loc.gov/standards/mets/Notes%20from%20METS%20Board%20Meeting%20of%207%20January%202010.doc">January 10, 2010</a></li>
+<li><a href="http://www.loc.gov/standards/mets/Notes%20from%20METS%20Board%20Meeting%20of%203%20Nov%202010.DOC">November 3&4, 2010 (Word Doc)</a></li>
+<li><a href="http://www.loc.gov/standards/mets/Notes%20from%20METS%20Board%20Meeting%20of%202%20September%202010.doc">September 2, 2010 (Word Doc)</a></li>
+<li><a href="http://www.loc.gov/standards/mets/Notes%20from%20METS%20Board%20Meeting%20of%205%20August%202010.doc">August 5, 2010 (Word Doc)</a></li>
+<li><a href="http://www.loc.gov/standards/mets/Notes%20from%20METS%20Board%20Meeting%20of%201%20April%202010.doc">April 1, 2010 (Word Doc)</a></li>
+<li><a href="http://www.loc.gov/standards/mets/Notes%20from%20METS%20Board%20Meeting%20of%207%20January%202010.doc">January 7, 2010 (Word Doc)</a></li>
 </ul>
 
 <h3>2009 Meetings</h3>
