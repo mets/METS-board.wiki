@@ -83,7 +83,7 @@ METS...Now, and Then: Current and Future Data Models </li>
 <h3>2012 Meetings</h3>
 <ul>
 <li><a href="https://github.com/mets/wiki/raw/master/meetings/2012/METS%2520Editorial%2520Board%2520Meeting.pptx">November 2, 2012, DLF Fall Forum Denver - Agenda</a></li>
-<li>October 18, 2012</li>
+<li>[https://github.com/mets/wiki/wiki/2012-10-18-Agenda October 18, 2012 - Agenda]</li>
 <li>September 6, 2012</li>
 <li>July 26, 2012</li>
 <li>June 14, 2012</li>
