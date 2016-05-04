@@ -83,14 +83,14 @@ METS...Now, and Then: Current and Future Data Models </li>
 <h3>2012 Meetings</h3>
 <ul>
 <li><a href="https://github.com/mets/wiki/raw/master/meetings/2012/METS%2520Editorial%2520Board%2520Meeting.pptx">November 2, 2012, DLF Fall Forum Denver - Agenda</a></li>
-<li><a href="October%202012%20Agenda" wiki_page="October 2012 Agenda">October 18, 2012 - Agenda</a></li>
-<li><a href="September%202012%20agenda" wiki_page="September 2012 agenda">September 6, 2012 - Agenda</a></li>
-<li><a data-tmp-="" href="draft_agenda_26_july_2012" wiki_page="draft_agenda_26_july_2012">July 26, 2012 - Agenda</a></li>
-<li><a href="Draft%20Agenda%2C%2014%20June%202012">June 14, 2012 - Agenda</a></li>
-<li><a href="Draft%20Agenda%2C%203%20May%202012">May 3, 2012 - Agenda</a></li>
-<li><a href="Draft%20Agenda%2C%2029%20March%202012">March 29, 2012 - Agenda</a></li>
-<li><a href="Draft%20Agenda%2C%209%20February%202012">February 9, 2012 - Agenda</a></li>
-<li><a href="Draft%20Agenda%2C%205%20January%202012">January 5, 2012 - Agenda</a></li>
+<li>October 18, 2012</li>
+<li>September 6, 2012</li>
+<li>July 26, 2012</li>
+<li>June 14, 2012</li>
+<li>May 3, 2012</li>
+<li>March 29, 2012</li>
+<li>February 9, 2012</li>
+<li>January 5, 2012</li>
 </ul>
 
 <h3>2011 Meetings</h3>
