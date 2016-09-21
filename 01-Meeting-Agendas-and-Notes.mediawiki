@@ -13,6 +13,7 @@ Times are:<br>
 
 <h3>2016 Meetings</h3>
 <ul>
+<li>[https://github.com/mets/wiki/wiki/2016-08-11-Minutes August 11, 2016 - Minutes]</li>
 <li>[https://github.com/mets/wiki/wiki/2016-06-30-Minutes June 30, 2016 - Minutes]</li>
 <li>[https://github.com/mets/wiki/wiki/2016-05-19-Minutes May 19, 2016 - Minutes]</li>
 <li>[https://github.com/mets/wiki/wiki/2016-04-07-Minutes April 7, 2016 - Minutes]</li>
