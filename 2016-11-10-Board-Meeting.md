@@ -22,6 +22,10 @@ wait till new members are on board
 
 ## PCDM
 
+Discussed a proposal that METS Board will not pursue a METS in linked data.
+
+Folks who were working on a METS RDF should evaluate PCDM. 
+
 ## Wiki / Github
 
 ## 
