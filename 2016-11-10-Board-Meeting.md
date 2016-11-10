@@ -7,3 +7,24 @@
 Removing the sentence from the guidelines makes sense.
 
 METS Board should review the new guidelines [Action: review by Nov 30; email reminder]
+
+## Recruiting for new members
+
+review committee will convene soon [Action: Tom will schedule after Nov 27] 
+
+## Board Chairs
+
+wait till new members are on board
+
+## Licensing 
+
+[Action: add a note to http://www.loc.gov/standards/mets/mets-schemadocs.html ]
+
+## PCDM
+
+## Wiki / Github
+
+## 
+
+## Future Items
+Extension schema review 
