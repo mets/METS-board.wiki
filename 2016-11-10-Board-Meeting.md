@@ -26,9 +26,24 @@ Discussed a proposal that METS Board will not pursue a METS in linked data.
 
 Folks who were working on a METS RDF should evaluate PCDM. 
 
+Board should investigate mappings between METS and PCDM.  Also revisit previous work on mapping METS to ORE. [Action: Tom will find links]
+
 ## Wiki / Github
 
-## 
+How do we clean up / discussed proposal to create intro/landing/landing page on github using `gh-pages`
+
+Issue templates for METS-schema and METS-profile
+
+create one issue per schema change requested
+
+ * title
+ * abstract
+ * summary of change request
+ * use case
+ * examples
+ * contact info
+
+Link on this page needs updating http://www.loc.gov/standards/mets/mets-schemadocs.html -- will need to link to https://github.com/mets/METS-schema -- need to add a README
 
 ## Future Items
 Extension schema review 
