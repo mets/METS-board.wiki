@@ -11,7 +11,7 @@ Times are:<br>
 5 pm Europe/Berlin Daylight Savings time<br>
 6 pm Europe/Helsinki Daylight Savings time</p>
 
-<h3>2016 Meetings</h3>https://github.com/mets/METS-board/wiki/2016-11-10-Board-Meeting
+<h3>2016 Meetings</h3>
 <ul>
 <li>[https://github.com/mets/wiki/wiki/2016-11-10-Board-Meeting November 10, 2016 Board Meeting - Minutes]</li>
 <li>[https://github.com/mets/wiki/wiki/2016-09-22-Minutes September 22, 2016 - Minutes]</li>
