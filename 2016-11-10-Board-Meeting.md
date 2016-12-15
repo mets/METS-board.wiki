@@ -28,7 +28,7 @@ Folks who were working on a METS RDF should evaluate PCDM.
 
 Board should investigate mappings between METS and PCDM.  Also revisit previous work on mapping METS to ORE. [Action: Tom will find links]
 
-Links to ORE<->METS Mapping
+Links to ORE<->METS Mapping Papers
 
 http://hdl.handle.net/2142/18685
 
