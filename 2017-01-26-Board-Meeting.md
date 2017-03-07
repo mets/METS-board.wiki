@@ -1,4 +1,5 @@
 METS Editorial Board Meeting
+
 1/26/2017
 Recruiting – We received seven application for membership to the Board. The membership sub-committee narrowed the pool down to three and Leah set up appointments for Tom and Betsy to speak with them.
 
