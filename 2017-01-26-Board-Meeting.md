@@ -15,4 +15,5 @@ There was further discussion about membership of the Board and levels of partici
 Congratulations to Karin and Tom on the publication of Digital Preservation Metadata for Practitioners, in which each has authored a chapter. 
 
 There was discussion about where the face-to-face meeting for 2016 should be, and a Google spreadsheet ([https://docs.google.com/spreadsheets/d/1Xa6sK7eoDppNSy4Gkbin1clym52oQ0qbD_Rvitdtqks/edit?usp=sharing](https://docs.google.com/spreadsheets/d/1Xa6sK7eoDppNSy4Gkbin1clym52oQ0qbD_Rvitdtqks/edit?usp=sharing)) was created for everyone to enter possibilities. 
+
 At the next meeting we will take stock of where we are, what our priorities are, and general rebooting for the upcoming year.
