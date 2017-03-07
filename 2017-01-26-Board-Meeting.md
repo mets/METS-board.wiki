@@ -4,9 +4,9 @@
 ## Recruiting
 We received seven application for membership to the Board. The membership sub-committee narrowed the pool down to three and Leah set up appointments for Tom and Betsy to speak with them.
 
-**Aaron Elkiss**, Systems Programmer/Senior Analyst, University of Michigan Library IT 
-**Sean Mosely**, Digital Preservation Technical Specialist, National Library of New Zealand 
-**Juha Lehtonen**, Digital Preservation Specialist, CSC – IT Center for Science, Finland 
+**Aaron Elkiss**, Systems Programmer/Senior Analyst, University of Michigan Library IT  
+**Sean Mosely**, Digital Preservation Technical Specialist, National Library of New Zealand  
+**Juha Lehtonen**, Digital Preservation Specialist, CSC – IT Center for Science, Finland  
 
 All three have strong support from their institutions; they all said that they could attend face-to-face meetings when associated with library conferences. It was decided that all three would be invited to join the Board. They will undergo orientation and it was suggested that we set up peer-to-peer mentoring with current members of the Board. [Afterword: Since the meeting three members have volunteered: Tom will work with Aaron, Leah with Sean, and Jukka will work with Juha] 
 
