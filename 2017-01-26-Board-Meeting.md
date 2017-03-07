@@ -1,7 +1,8 @@
-METS Editorial Board Meeting
-
+# METS Editorial Board Meeting 
 1/26/2017
-Recruiting – We received seven application for membership to the Board. The membership sub-committee narrowed the pool down to three and Leah set up appointments for Tom and Betsy to speak with them.
+
+## Recruiting
+We received seven application for membership to the Board. The membership sub-committee narrowed the pool down to three and Leah set up appointments for Tom and Betsy to speak with them.
 
 Aaron Elkiss, Systems Programmer/Senior Analyst, University of Michigan Library IT
 Sean Mosely, Digital Preservation Technical Specialist, National Library of New Zealand
