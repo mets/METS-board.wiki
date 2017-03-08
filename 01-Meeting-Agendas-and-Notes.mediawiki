@@ -17,6 +17,7 @@ Times are:<br>
 <h3>2017 Meetings</h3>
 <ul>
 <li>[https://github.com/mets/wiki/wiki/2017-01-26-Board-Meeting January 26, 2017 Board Meeting - Minutes]</li>
+</ul>
 
 <h3>2016 Meetings</h3>
 <ul>
