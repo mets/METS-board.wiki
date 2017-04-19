@@ -24,4 +24,4 @@ After some discussion, several of the options were removed from contention.  Boa
 
 ## Overview of METS 2 Efforts of Past Few Years
 
-Mostly for the benefit of the new members, but also in order to refocus the efforts of the Board, an overview and discussion of the Boards past efforts toward rethinking the METS standard was held.  The discussion included a recap of the major ideas that have been explored, such as a new linked-data, RDF-focused version of METS, an XML Schema METS-lite version, aligning METS more closely with allied standards such as PREMIS, OAI-ORE, or the PCDM efforts.
+Mostly for the benefit of the new members, but also in order to refocus the efforts of the Board, an overview and discussion of the Board's past efforts toward rethinking the METS standard was held.  The discussion included a recap of the major ideas that have been explored, such as a new linked-data, RDF-focused version of METS, an XML Schema METS-lite version, aligning METS more closely with allied standards such as PREMIS, OAI-ORE, or the PCDM efforts.
