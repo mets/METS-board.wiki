@@ -20,7 +20,7 @@ Sadly, it was also announced that longtime member Terry Reese is leaving the Boa
 
 It was decided that the Board would not be prepared for a new public workshop as part of the face-to-face meeting, but instead would hold just a normal Board Meeting.  Betsy provided a spreadsheet describing possible venues: https://docs.google.com/spreadsheets/d/1Xa6sK7eoDppNSy4Gkbin1clym52oQ0qbD_Rvitdtqks/edit#gid=0
 
-After some discussion, several of the options were removed from contention.  Board members were asked to rank the remaining choices in order of their preferences.  After the everyone had a chance to rank their choices, the winner was the iPRES conference being held in Kyoto, Japan, September 25 - 29.
+After some discussion, several of the options were removed from contention.  Board members were asked to rank the remaining choices in order of their preferences.  After the meeting everyone had a chance to rank their choices, the winner was the iPRES conference being held in Kyoto, Japan, September 25 - 29.
 
 ## Overview of METS 2 Efforts of Past Few Years
 
