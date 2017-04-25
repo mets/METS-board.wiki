@@ -26,7 +26,7 @@ Running Task List
 ### METS Documentation
  * METS Documentation Errors List
  * Draft Schema 1.8 with documentation aligned with Primer
- * [METS Primer (Revised)](http://www.loc.gov/standards/mets/METSPrimerRevised.pdf)
+ * [METS Primer (Revised)](http://www.loc.gov/standards/mets/METSPrimer.doc)
  * Stylesheet to generate documentation from a Schema:
   * March 2010 edited version xsd2doc.xsl
   * Original version: http://www.oac.cdlib.org/mets/schema_documentation/xsd2doc.xsl
