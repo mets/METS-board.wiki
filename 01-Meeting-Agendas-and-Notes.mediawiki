@@ -20,6 +20,7 @@ Times are:<br>
 <li>[https://github.com/mets/wiki/wiki/2017-03-09-Board-Meeting March 7, 2017 Board Meeting - Minutes]</li>
 <li>[https://github.com/mets/wiki/wiki/2017-04-20-Board-Meeting April 20, 2017 Board Meeting - Minutes]</li>
 <li>[https://github.com/mets/wiki/wiki/2017-06-01-Board-Meeting June 1, 2017 Board Meeting - Minutes]</li>
+<li>[https://github.com/mets/wiki/wiki/2017-09-25-Board-Meeting September 25, 2017 Board Meeting - Minutes]</li>
 </ul>
 
 <h3>2016 Meetings</h3>
