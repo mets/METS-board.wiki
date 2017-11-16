@@ -1,8 +1,6 @@
 # Minutes
 _**Attending:**_ Brian, Aaron, Juha, Robin, Karin, Bertrand, Tobias, Andreas
 
-## Discussion Items
-
 ### METS profile 00000046
 https://github.com/mets/METS-board/issues/26
 * We've received a new version of it, including notes in both English and Spanish
