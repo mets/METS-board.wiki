@@ -17,4 +17,9 @@ Minutes from the previous meeting were approved.
 
 ### Web site and schema maintenance activities
 * For improved portability and accessibility, a PDF version of the METS Primer needs to be created to replace the current MS Word version which is available from the METS LoC web site.  Tom will do this and contact Glenn at LoC to do the web site revisions.
-* Tom will also upload the METS Profile XML Schema into the Board's Git repository.
+* Tom will upload the METS Profile XML Schema into the Board's Git repository.
+* Tom will also update the METS Profile XML Schema to add xml:lang attributes to any element intended to hold human-readable text.
+
+### Other business
+* Andreas will update the Trello Board, https://trello.com/b/J0mtVuKg/meeting-planning, to add columns for upcoming meetings.
+* Bertrand invited METS Board members to become involved in an ongoing discussion related to a METS Profiles for optical media images, such as ISO images of audio disks, http://qanda.digipres.org/1146/where-store-metadata-about-optical-media-sector-layout-premis, especially regarding how disk sector layouts might be represented.  Related to this there was some discussion about expanding the allowable values for the BETYPE and EXTTYPE enums associated with the BEGIN, END, and EXTENT attributes of the <area> element.  The Board decided to wait for an official schema change request before taking up the issue.
