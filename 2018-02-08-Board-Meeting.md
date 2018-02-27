@@ -8,7 +8,7 @@ Minutes from the previous meeting were approved.
 
 ### Planning for next face-to-face meeting
 * The consensus was that the iPRES meeting in Boston would be the best venue, https://ipres2018.org/.
-* Most people attending the teleconference indicated that they might be able to attend.
+* Most people attending the board meeting indicated that they might be able to attend.
 * There was also some discussion about whether the Board should adopt the iPRES conference as its official venue for all future face-to-face meetings.  This the PREMIS Board's official venue for meetings.  
 * Based on feedback from the previous meeting in Kyoto, the Board would like to present a METS Tutorial at this meeting.
 * Tutorial proposal are due to the conference organizers by April 16.
