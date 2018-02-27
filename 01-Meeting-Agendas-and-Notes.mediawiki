@@ -14,6 +14,11 @@ Times are:<br>
 5 pm Europe/Berlin Daylight Savings time<br>
 6 pm Europe/Helsinki Daylight Savings time</p>
 
+<h3>2018 Meetings</h3>
+<ul>
+<li>[https://github.com/mets/wiki/wiki/2018-02-08-Board-Meeting February 8, 2018 Board Meeting - Minutes]</li>
+</ul>
+
 <h3>2017 Meetings</h3>
 <ul>
 <li>[https://github.com/mets/wiki/wiki/2017-01-26-Board-Meeting January 26, 2017 Board Meeting - Minutes]</li>
