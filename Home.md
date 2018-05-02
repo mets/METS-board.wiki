@@ -55,5 +55,6 @@ Suggestions from past Editorial Board meetings include:
 * [METS website](http://www.loc.gov/standards/mets/mets-board.html)
 * [Procedures](https://github.com/mets/wiki/wiki/METS-Board-Procedures)
 * [Schema Change Requests](https://github.com/mets/wiki/wiki/Schema-Change-Requests)
+* External schemas for use with METS
 
 
