@@ -12,5 +12,7 @@
  No rights statement found
 * **EAD 3.0**  
  No rights statement found
+* **LOM**  
+ This work is licensed under the Creative Commons Attribution-ShareAlike License.
 * **VideoMD**  
  No rights statement found
