@@ -3,7 +3,7 @@
 (Process approved 06 November 2006). <br>
 See 
 <a href="http://www.loc.gov/standards/mets/mets-boardprocedures.html">METS website </a>for details.<br>
-### Proposal requirements:
+<h3>Proposal requirements:</h3>
 * Statement of change
 * Description of solution, if any
 * Reasons/use case for the request
