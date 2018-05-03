@@ -2,7 +2,7 @@
 <p>
 (Process approved 06 November 2006). <br>
 See 
-[METS website](http://www.loc.gov/standards/mets/mets-boardprocedures.html) 
+[METS website](http://www.loc.gov/standards/mets/mets-boardprocedures.html)
 for details.<br>
 ### Proposal requirements:
 * Statement of change
