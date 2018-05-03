@@ -8,7 +8,8 @@
  Standard page: http://www.aes.org/standards/schemas/aes60-2011.xsd (not sure this is the current version)
 * **AudioMD**  
  No rights statement found
- Owner: LoC, http://www.loc.gov/standards/amdvmd/audiovideoMDschemas.html
+ Owner: LoC
+ Standard page: http://www.loc.gov/standards/amdvmd/audiovideoMDschemas.html
 * **DCMI**  
  Unless indicated otherwise, DCMI documents are licensed under a Creative Commons Attribution 4.0 International License (CC BY 4.0)
 * **DDI Lifecycle 3.2**  
@@ -25,4 +26,5 @@
  This work is licensed under the Creative Commons Attribution-ShareAlike License.
 * **VideoMD**  
  No rights statement found
- Owner: LoC, http://www.loc.gov/standards/amdvmd/audiovideoMDschemas.html
+ Owner: LoC
+ Standard page: http://www.loc.gov/standards/amdvmd/audiovideoMDschemas.html
