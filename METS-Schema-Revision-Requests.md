@@ -4,10 +4,12 @@
 See 
 <a href="http://www.loc.gov/standards/mets/mets-boardprocedures.html">METS website </a>for details.<br>
 <h3>Proposal requirements:</h3>
-* Statement of change
-* Description of solution, if any
-* Reasons/use case for the request
-* Name of requestor / organization and email contact
+<ul>
+<li>Statement of change</li>
+<li>Description of solution, if any</li>
+<li>Reasons/use case for the request</li>
+<li>Name of requestor / organization and email contact</li>
+</ul>
 
 [METS 1.10 - Change Requests](https://github.com/mets/wiki/wiki/Schema-Change-Requests-1.10)
 
