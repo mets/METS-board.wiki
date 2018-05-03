@@ -1,9 +1,9 @@
 * **AES57-2011 - Audio Object XML Schema**  
- No rights statement found 
+ No rights statement found   
  Owner: AES http://www.aes.org/ 
  Standard page: http://www.aes.org/standards/schemas/aes57-2011-08-27.xsd (not sure this is the current version)
 * **AES60-2011 - Core Audio Metadata XML Schema**  
- No rights statement found
+ No rights statement found  
  Owner: AES http://www.aes.org/
  Standard page: http://www.aes.org/standards/schemas/aes60-2011.xsd (not sure this is the current version)
 * **AudioMD**  
