@@ -18,6 +18,7 @@ Times are:<br>
 <ul>
 <li>[https://github.com/mets/wiki/wiki/2018-02-08-Board-Meeting February 8, 2018 Board Meeting - Minutes]</li>
 <li>[https://github.com/mets/METS-board/wiki/2018-03-22-Board-Meeting March 22, 2018 Board Meeting - Minutes]</li>
+<li>[https://github.com/mets/METS-board/wiki/2018-05-03-Board-Meeting May 5, 2018 Board Meeting - Minutes]</li>
 </ul>
 
 <h3>2017 Meetings</h3>
