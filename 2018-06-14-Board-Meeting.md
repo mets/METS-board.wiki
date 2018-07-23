@@ -1,18 +1,20 @@
-METS Editorial Board
+# METS Editorial Board Minutes
 6/14/2018
 
-Profile schema and METS schema updates
-Schema changes were announced at the end of last week
-Added xsd:anyattribute to the agent/note element - have heard no comments back; if there are no commnents by end of next week, will ask Glen to go ahead and post to the LC website to officially publish those changes
+_Attending:_ Karin, Leah, Sean, Tobias, Tom
 
-Looking at endorsed schemas to determine which are owned by the METS Board
-Leah looked at this and confirmed that the only endorsed schema that is "owned" by the METS Board in the Rights schema
-Need to make sure it is in the Github repository
-Need to apply same 
+## Discussion
+### Profile schema and METS schema updates
+* Profile schema and METS schema changes were announced at the end of last week
+* Added xsd:anyattribute to the agent/note element
+* Have heard no comments back; if there are no comments by end of next week, will ask Glenn to go ahead and post to the LC website to officially publish those changes
 
-Not clear in the rights schema that we are the owner - need to take control of it so everyone knows - need to go through it at next meeting to see if anything needs to be changed or clarified - will look at it at the next meeting.
-
-Issue #25 - There will be a possible request to adjust the schema (Archives Modern Europe Foundation) - some say they can't use it because they don't know who owns it. We really need to show that it is in our custody. Need a place for people to request changes to the schema, parallel to our process for other schema changes. Tom will put it into a Github project. Need to figure out how to display information about the schema on the LC web page. The only way to find it now is to find the link in the profile where it is mentioned. It doesn't have it's own page. A card was added to the Trello board.<LINK to where it is now>
+### Looking at endorsed schemas to determine which are owned by the METS Board (Issue #25)
+* Leah looked at this and confirmed that the only endorsed schema that is "owned" by the METS Board in the METSRights schema
+* Need to make sure it is in the Github repository
+* Not clear in the rights schema that we are the owner - need to take control of it so everyone knows - will go through it at next meeting to see if anything needs to be changed or clarified.
+* There will be a possible request to adjust the schema - some say they can't use it because they don't know who owns it. 
+* Need a place for people to request changes to the schema, parallel to our process for other schema changes. Tom will put it into a Github project. Need to figure out how to display information about the schema on the LC web page (a subpage perhaps). The only way to find it now is to find the link in the profile where it is mentioned.
 
 Close Issues
 Review open issues on Github repository - closed out issues that were years old
