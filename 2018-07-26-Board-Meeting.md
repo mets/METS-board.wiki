@@ -5,8 +5,9 @@ _Attending:_ Tom, Karin, Aaron, Jukka, Bertrand, Robin, Andreas
 
 ## Discussion
 ### Ownership of METS Rights schema
+* Schema is in our github repository: https://github.com/mets/METS-Rights-Schema
 * Robin checks with Nancy about possible ownership questions
-* CC would be target license
+* CC would be the targeted license
 * Once above issues are sorted out, publish the updated version on the LoC website
 
 ### iPres Conference
