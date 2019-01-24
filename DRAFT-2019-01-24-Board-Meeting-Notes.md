@@ -1,5 +1,3 @@
-# METS board meeting notes 2019-01-24
-
 Attendees:
 
 * Aaron Elkiss
