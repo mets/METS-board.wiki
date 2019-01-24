@@ -128,19 +128,21 @@ Open issues? - Tom was holding some of them.
 Open requests? - Haven't put up an issue template for people who want changes
 to schema, etc.
 
-Where is profile registrations sent? Both the ones submitting and the handling
+##Updating the web site
+
+Where are profile registrations sent? Both the ones submitting and the handling
 afterwards. - All those mails as far as Karin knows have been going to Tom.
 What does the web site say? Did Tom take over all of Brian's stuff? He was
 responsible for profiles before. EMail address: mets@loc.gov (which doesn't
-work - should be mets@listserv.loc.gov or something), need to have a look
+work - should be mets@listserv.loc.gov). Need to have a look
 through the web pages and correct email addresses. Glen should be able to
 answer where mets-profile@loc.gov ends up. Andreas created a Github ticket for
 this. *Karin will email Glen about this.*
 
 List of board members (on LoC web site) also needs to be updated. Need to
-remove Leah and Tom; remove co-chair info; Ex-officio people should be moved to
-the end of the list, add Inge. *Tobias will take the list and make it up to
-date. Should remove individual emails.*
+remove Leah and Tom; add Inge; remove co-chair info; move ex-officio people to
+the end of the list; remove individual emails. *Tobias will take the list and make it up to
+date.*
 
 LoC is online and they are working, but some people aren't able to participate
 in certain things because of the shutdown. They have a budget but there might
@@ -152,15 +154,12 @@ be updated? Some broken links?
  - Still true that METS board meeting are open to the public? Connection info
    is available, but we don't publish it beforehand when we're going to have
 the meetings... The big open meeting is the yearly F2F meeting.
- - Should remove entire paragraph (More information ... individual Board
+ - Should just remove entire paragraph (More information ... individual Board
    members)
 
 Will ask Glen to redirect emails about METS profile mails to METS board
-listserv.
+listserv. (*Karin will do this?*)
 
 Lots of stuff elsewhere that is out of date .. front page with news, tools
-page, etc.
-
-Should make a GitHub issue for reviewing the web site - everybody takes one
-page? Sounds like a good idea. Maybe just link more to the wiki? We should go
-through and send a set of changes to Glen.
+page, etc. There is general agreement that we need to review the web site in general. Perhaps more things (for example the list of tools) could be linked to the wiki for easier editing. *We should make a GitHub issue for reviewing the web site, and everybody could take one
+page.*
