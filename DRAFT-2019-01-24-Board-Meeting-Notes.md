@@ -128,7 +128,7 @@ Open issues? - Tom was holding some of them.
 Open requests? - Haven't put up an issue template for people who want changes
 to schema, etc.
 
-##Updating the web site
+## Updating the web site
 
 Where are profile registrations sent? Both the ones submitting and the handling
 afterwards. - All those mails as far as Karin knows have been going to Tom.
