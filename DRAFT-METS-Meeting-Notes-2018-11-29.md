@@ -17,13 +17,13 @@ See issues on https://github.com/mets/METS-board/issues:
 
 [#28](https://github.com/mets/METS-board/issues/28): The METS schema documentation and structure diagram still reflect v.1.9. The documentation is automatically generated. Tom will investigate other ways of generating this output. The structure diagram is generated at Berkeley, raising a 403 permissions error. Whom can we contact about that?
 
-[#30](https://github.com/mets/METS-board/issues/30): Will adding the `resourceLink` attribute group (from http://www.loc.gov/standards/xlink/xlink.xsd) to mets:div cause backward incompatibility?
+[#30](https://github.com/mets/METS-board/issues/30): Will adding the `resourceLink` attribute group (from http://www.loc.gov/standards/xlink/xlink.xsd) to `mets:div` cause backward incompatibility?
 
-[#31](https://github.com/mets/METS-board/issues/31): review and revise METS overview. Aaron will send the link; Richard and Robin (and other board members) will review.
+[#31](https://github.com/mets/METS-board/issues/31): review and revise METS overview. Aaron will send the link ([here](https://github.com/mets/METS-board/blob/master/web%20documents/metsoverview.md); Richard and Robin (and other board members) will review.
 
 [#32](https://github.com/mets/METS-board/issues/32): This is complete pending editing the overview. Then we post it.
 
-[#33](https://github.com/mets/METS-board/issues/33): smLink missing the xlink:type attribute (similar to #30). Aaron proposes to make from and to optional and use the arcLink attribute group (similar to #30), but there may be backward compatibility concerns. Either ask METS list for examples from people who use smLink and/or look through METS profiles for use.
+[#33](https://github.com/mets/METS-board/issues/33): `smLink` missing the `xlink:type` attribute (similar to #30). Aaron proposes to make from and to optional and use the `arcLink` attribute group (similar to #30), but there may be backward compatibility concerns. Either ask METS list for examples from people who use `smLink` and/or look through METS profiles for use.
 
 ## Calendar setup for next year
 
