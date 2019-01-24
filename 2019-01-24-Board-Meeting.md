@@ -39,15 +39,15 @@ should try to have everything finalized by then.
 
 Besides a tutorial we need to check to see that we can have a meeting room for a board meeting.
 
-##METS Rights Schema
+## METS Rights Schema
 
 We should be set to go. Do we need anything from Nancy (as the creator?)
 Shouldn't need anything but permission. Need to see what DLF needs for
 assigning permission. ** Will ask Robin to contact DLF or otherwise look into it.**
 
-##METS Overview
+## METS Overview
 
-###behaviorSec
+### behaviorSec
 
 Sections about behaviorSec  a bunch of links to the Fedora context at the
 time. Andreas is inclined to remove it - of historical value to know
@@ -67,7 +67,7 @@ The tutorial in Boston mentioned it but didn't elaborate.
 Probably makes sense to remove from the overview/introduction, at least except
 for a brief mention.
 
-###Translations
+### Translations
 Where did translations come from? Probably like with the introduction with PREMIS - somebody just
 sent a translation. Since we are making it up to date, we could send a message
 to the METS list and see if anybody wants to re-translate and we can publish.
@@ -79,7 +79,7 @@ the whole thing.
 
 We can go ahead and merge the pull requests.
 
-###METS Schema Documentation
+### METS Schema Documentation
 
 Karin provides the Oxygen export for other schemas she's working with. We still
 don't get the comments from the METS schema given the history. They should be
@@ -97,14 +97,14 @@ Schema documentation: Concerns about accessibility of embedded images. Seems
 broadly comparable to what's there, but would like to get more feedback from
 others.
 
-###XLink issues
+### XLink issues
 
 XLink:type example - depends on which validator you are using. Karin will see
 if it's reproducible or has some documentation about the failures.
 
 Other XLink issues: will wait until we have resolution on #19.
 
-##Board membership changes
+## Board membership changes
 
 General agreement Inge should join. Karin will send welcome info.
 
@@ -112,7 +112,7 @@ Tom also sent info on the old Google Drive with applications. Should we open up
 a new call? There are some  people who haven't attended meetings recently who are still on the
 board. We will hold off on a new call for now.
 
-###Migrating things from Tom's ownership.
+### Migrating things from Tom's ownership.
 
 Karin put a list of information in the Trello board about what we need:
 
