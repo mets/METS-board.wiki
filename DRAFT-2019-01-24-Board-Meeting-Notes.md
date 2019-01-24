@@ -114,7 +114,7 @@ board. We will hold off on a new call for now.
 
 Karin put a list of information in the Trello board about what we need:
 
-Contact info LC - Karin has it
+Contact info for LC - Karin has it
 
 Move the Trello Board? - *currently owned by Tom, needs to be moved*
 
