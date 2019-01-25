@@ -16,7 +16,7 @@ Times are:<br>
 
 <h3>2019 Meetings</h3>
 <ul>
-<li>[https://github.com/mets/METS-board/wiki/2019-01-24-Board-Meeting January 24, 2019 Board Meeting - Minutes]</li>
+<li>[https://github.com/mets/METS-board/wiki/DRAFT-2019-01-24-Board-Meeting-Notes DRAFT January 24, 2019 Board Meeting - Minutes]</li>
 </ul>
 
 <h3>2018 Meetings</h3>
@@ -28,7 +28,7 @@ Times are:<br>
 <li>[https://github.com/mets/METS-board/wiki/2018-07-26-Board-Meeting July 26, 2018 Board Meeting - Minutes]</li>
 <li>[https://github.com/mets/METS-board/wiki/2018-09-06-Board-Meeting September 6, 2018 Board Meeting - Minutes]</li>
 <li>[https://github.com/mets/METS-board/wiki/2018-10-17-Board-Meeting October 17, 2018 Board Meeting - Minutes]</li>
-<li>[https://github.com/mets/METS-board/wiki/2018-11-29-Board-Meeting November 29, 2018 Board Meeting - Minutes]</li>
+<li>[https://github.com/mets/METS-board/wiki/DRAFT-METS-Meeting-Notes-2018-11-29 DRAFT November 29, 2018 Board Meeting - Minutes]</li>
 </ul>
 
 <h3>2017 Meetings</h3>
