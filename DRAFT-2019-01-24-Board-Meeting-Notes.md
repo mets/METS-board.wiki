@@ -16,8 +16,14 @@ originally planned), not Edinburgh?
 
 Karin had uploaded a link to her Google Drive draft for submission for
 https://drive.google.com/drive/folders/1sLr1owm2vPdcnOief-DUEcpf_kNPtVfl. The
-last day for submission is the 18th of March. Combined PREMIS and METS tutorial
-seems promising. Need to have 3 people on the paper. Not all 3 need to go.
+last day for submission is the 18th of March. 
+
+Karin is working on three submissions:
+* Preservation Metadata Workshop (Combination METS  and PREMIS)
+* METS Tutorial (METS Board)
+* PREMIS Tutorial (PREMIS EC)
+
+Combined PREMIS and METS tutorial seems promising. Need to have 3 people on the paper. Not all 3 need to go.
 There were 3 for the Boston tutorial so we could change who was talking. We can
 re-use a lot from that tutorial, probably almost everything. Last time Karin,
 Tom, Juha talked. Andreas is very likely to attend, so can be a part of that.
