@@ -22,7 +22,7 @@ Glenn was asked to but did not yet move the existing METSRights.xsd aside and pu
 
 On Monday 16 September there will be a 1,5 hours PREMIS tutorial, then a 2 hours METS tutorial and finally a 1,5 hours Preservation Metadata Workshop. There was already a virtual meeting to prepare both tutorials and the workshop and there will be two more.
 
-It is planned to have a face-to-face meeting at the iPRES. This could be on Monday after the workshop (16:30) or on Thursday afternoon. Monday is preferred and Karin will contact the organizers about the room.
+It is planned to have a face-to-face meeting at the iPRES. This could be on Monday after the workshop (16:30) or on Thursday afternoon. Monday is preferred and Inge will contact the organizers about the room.
 
 ## Replacing Betsy and Leah
 
