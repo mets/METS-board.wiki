@@ -13,7 +13,9 @@ and coordinate from there.
 
 Done; web page is updated; closed github issue.
 
-# Tools page (https://www.loc.gov/standards/mets/mets-tools.html)
+# Tools page
+
+https://www.loc.gov/standards/mets/mets-tools.html
 
 There is an outdated link to one of the tools. We should review the
 entire tools list and check all the links. Do we really need to have the tools page? The maintenance is always a problem. We will move it to the wiki on GitHub.
