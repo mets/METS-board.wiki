@@ -13,7 +13,7 @@ and coordinate from there.
 
 Done; web page is updated; closed github issue.
 
-# Tools page
+# Tools page (https://www.loc.gov/standards/mets/mets-tools.html)
 
 There is an outdated link to one of the tools. We should review the
 entire tools list and check all the links. Do we really need to have the tools page? The maintenance is always a problem. We will move it to the wiki on GitHub.
@@ -68,10 +68,10 @@ other schemas such as SEDA are used with METS.
 
 Both EAD3 and PREMIS3 no longer use XLink at all, though they have taken
 slightly different approaches. PREMIS 2 only used the "simple" XLink type, and
-in PREMIS3 this is replaced with a 'simpleLink' attribute of type 'xs:anyURI'.
-EAD 2002 had in addition to simple links (ptr, ref, dao, extref) had two
-elements (daogrp and linkgrp) that could contain extended, arc, and resource
-links. In EAD3, linkgrp and daogrp and their children are all removed
+in PREMIS3 this is replaced with a `simpleLink` attribute of type `xs:anyURI`.
+EAD 2002 had in addition to simple links (`ptr`, `ref`, `dao`, `extref`) had two
+elements (`daogrp` and `linkgrp`) that could contain extended, arc, and resource
+links. In EAD3, `linkgrp` and `daogrp` and their children are all removed
 entirely. The simple links retain XLink-modeled attributes (unlike PREMIS3),
 but put them in the EAD3 namespace.
 
@@ -81,7 +81,7 @@ compatibility with existing documents that use the xlink-namedspaced
 attributes via <xsd:anyAttribute namespace="##other">:
 https://github.com/mets/METS-schema/compare/noxlink
 
-However, I wonder if the time is ripe to bring up the question of METS2 /
+However, Aaron wonders if the time is ripe to bring up the question of METS2 /
 METS-lite and consider removing the extended linking elements altogether.
 
 Karin and Andreas would be prone to agree that the change (however we do it)
