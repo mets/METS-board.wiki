@@ -48,7 +48,7 @@ the web site.
 - Change comment for "Prepared for" - add a heading to indicate it's the
   original group doing it and move up the current version.
 
-Can be closed after it's regenerated with that change history visible.
+The issue (https://github.com/mets/METS-board/issues/28) can be closed after the schema docs are regenerated with that change history visible.
 
 # METS Rights schema
 
