@@ -27,13 +27,13 @@ All three will continue their tenure on the METS Board.
 * The person who will be working on the Portuguese translation is not currently able to work on it; this should hopefully change around December or so.
 
 ## Schema docs
-* Aaron has been working on (https://github.com/mets/METS-schema/pull/1 "a pull request") to move the change history to xsd:documentation attributes.
+* Aaron has been working on [a pull request](https://github.com/mets/METS-schema/pull/1) to move the change history to xsd:documentation attributes.
 * The Board has agreed that this change should be versioned as 1.12.1.
 * Aaron will complete these changes, and email the link to Karin so she can get Glen to update it on the LoC website.
 
 ## Tools list
 * Andreas placed a list of tools in the relevant issue, but we should put it in the GitHub wiki
-* Bertand suggested we consider (https://coptr.digipres.org "COPTR") as a new home for the tools list. He will investigate to see if we can have a METS page there and indicate something about METS on the individual tools pages.
+* Bertand suggested we consider [COPTR](https://coptr.digipres.org) as a new home for the tools list. He will investigate to see if we can have a METS page there and indicate something about METS on the individual tools pages.
 
 ## METS Rights
 * The GitHub issue for METSRights was still open at the time of the meeting. Aaron closed the issue.
