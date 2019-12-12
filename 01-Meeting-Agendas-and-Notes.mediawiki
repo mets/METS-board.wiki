@@ -1,21 +1,11 @@
-Join from PC, Mac, Linux, iOS or Android: <b>https://UCOP.zoom.us/j/5109870443</b>
-<br>Or Telephone:
-Dial: <b>+1 646 558 8656</b> (US Toll) or <b>+1 408 638 0968</b> (US Toll)
-Meeting ID: <b>510 987 0443</b>
-<br>International numbers available: https://UCOP.zoom.us/zoomconference?m=BFUgLx6c2YxzTe9WZMMwnkgRZKKLhqNN
-
-<p>Calls are an hour and 15 minutes.<br>
-Times are:<br>
-8 am US Pacific Daylight Savings time<br>
-9 am US Mountain Daylight Savings time<br>
-10 am US Central Daylight Savings time<br>
-11 am US Eastern Daylight Savings time<br>
-4 pm Europe/London Daylight Savings time<br>
-5 pm Europe/Berlin Daylight Savings time<br>
-6 pm Europe/Helsinki Daylight Savings time</p>
+<h3>2020 Meetings</h3>
+<ul>
+<li>January 16, 2020 Board Meeting</li>
+</ul>
 
 <h3>2019 Meetings</h3>
 <ul>
+<li>[https://github.com/mets/METS-board/wiki/2019-12-12-Board-Meeting-Notes December 12, 2019 Board Meeting - Minutes]</li>
 <li>[https://github.com/mets/METS-board/wiki/2019-10-03-Board-Meeting-Notes October 3, 2019 Board Meeting - Minutes]</li>
 <li>[https://github.com/mets/METS-board/wiki/2019-16-September-F2F-Meeting September 16, 2019 F2F Board Meeting - Minutes]</li>
 <li>[https://github.com/mets/METS-board/wiki/2019-08-22-Board-Meeting-Notes August 22, 2019 Board Meeting - Minutes]</li>
