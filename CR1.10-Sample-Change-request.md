@@ -1,4 +1,5 @@
 [Home](https://github.com/mets/METS-board/wiki) / [METS Schema Revision Requests](https://github.com/mets/METS-board/wiki/METS-Schema-Revision-Requests) / [METS 1.10 Change Requests](https://github.com/mets/METS-board/wiki/METS-1.10---Change-Requests) / CR1.10 Sample Change request
+
 A change request for version 1.10 of the schema should include:<br />
 <br />
 <ul>
