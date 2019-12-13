@@ -1,3 +1,5 @@
+[Home](https://github.com/mets/METS-board/wiki) / [METS Schema Revision Requests](https://github.com/mets/METS-board/wiki/METS-Schema-Revision-Requests) /
+
 Please start the title of Change Requests for version 1.10 of the METS Schema with &#34;CR 1.10&#34; and then a terse description of the request.<br />
 <br />
 <a href="CR1.10%20Sample%20Change%20request">CR1.10 Sample Change request</a><br />
