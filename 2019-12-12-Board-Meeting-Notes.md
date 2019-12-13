@@ -1,3 +1,5 @@
+[https://github.com/mets/METS-board/wiki/01-Meeting-Agendas-and-Notes Meetings]
+
 Attendees:
 * Juha Lehtonen (chair)
 * Jukka Kervinen (minutes)
