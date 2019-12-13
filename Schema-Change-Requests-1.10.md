@@ -1,4 +1,4 @@
-[Home](https://github.com/mets/METS-board/wiki) / [METS Schema Revision Requests](https://github.com/mets/METS-board/wiki/METS-Schema-Revision-Requests) /
+[Home](https://github.com/mets/METS-board/wiki) / [METS Schema Revision Requests](https://github.com/mets/METS-board/wiki/METS-Schema-Revision-Requests) / Schema Change Requests 1.10
 ## Possible change for METS 1.10 release (2013)
 ### From National Library of Wales
 #### Add RDF to the allowed values for MDTYPE
