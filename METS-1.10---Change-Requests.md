@@ -1,4 +1,4 @@
-[Home](https://github.com/mets/METS-board/wiki) / [METS Schema Revision Requests](https://github.com/mets/METS-board/wiki/METS-Schema-Revision-Requests) /
+[Home](https://github.com/mets/METS-board/wiki) / [METS Schema Revision Requests](https://github.com/mets/METS-board/wiki/METS-Schema-Revision-Requests) / METS 1.10 Change Requests
 
 Please start the title of Change Requests for version 1.10 of the METS Schema with &#34;CR 1.10&#34; and then a terse description of the request.<br />
 <br />
