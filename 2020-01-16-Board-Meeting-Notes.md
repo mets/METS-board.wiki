@@ -2,3 +2,5 @@
 
 Attendees:
 
+## Announcements
+
