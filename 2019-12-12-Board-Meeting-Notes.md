@@ -1,4 +1,4 @@
-[https://github.com/mets/METS-board/wiki/01-Meeting-Agendas-and-Notes Meetings]
+[Meeting Agendas and Notes](https://github.com/mets/METS-board/wiki/01-Meeting-Agendas-and-Notes)
 
 Attendees:
 * Juha Lehtonen (chair)
