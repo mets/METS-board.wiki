@@ -1,1 +1,3 @@
+[Home](https://github.com/mets/METS-board/wiki) / [METS Schema Revision Requests](https://github.com/mets/METS-board/wiki/METS-Schema-Revision-Requests) / [METS 1.10 Change Requests](https://github.com/mets/METS-board/wiki/METS-1.10---Change-Requests) / CR1.10 SNA: Add EAC CPF in the value list for MDTYPE
+
 See change request from Swedish National Archive: [Change request 3 20111020.pdf](https://github.com/mets/wiki/blob/master/ChangeRequests/Change%20request%203%2020111020.pdf)
