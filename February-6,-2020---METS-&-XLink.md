@@ -1,4 +1,25 @@
-### Notes
+# Background
+
+There are problems with the XLink schema that the METS schema references - specifically, that it is incompatible with the XLink schema published by W3C, which causes problems when METS is used together with schemas that rely on the W3C-published XLink schema.
+
+We have decided to look into removing the dependency on the XLink schema, as XLink is not a widely used standard and PREMIS3 and EAD3 have both removed their dependencies on XLink.
+
+Most of the discussion of the issue on this GitHub issue: https://github.com/mets/METS-board/issues/19
+
+A couple other issues also touch on it:
+
+https://github.com/mets/METS-board/issues/33
+https://github.com/mets/METS-board/issues/30
+
+See also the notes on the Trello board, for example https://trello.com/c/aeZ0iJ94/157-xlink-issues
+
+## Approaches to removing XLink
+
+ - PREMIS 2 used only XLink simpleLinks; PREMIS 3 replaced the simpleLink attribute group with a single "simpleLink" attribute of type xs:anyURI
+ - EAD2002 had several elements that used the extended XLink attributes as well as several that used the simple XLink attributes. So far as I can tell (not being that familiar with EAD), EAD3 does away with the elements that used the extended XLink attributes. For simple XLinks, it retains those attributes, but in the EAD namespace.
+ - SVG2 (still a draft standard) deprecates xlink:href and xlink:title; xlink:href moves to a new 'href' attribute in the SVG namespace (https://www.w3.org/TR/SVG2/linking.html)
+
+# Notes
 
 We discussed a couple possibilities for making a backwards-compatible change:
 - just adding `xsd:anyAttr` as necessary to remove the dependence on the XLink schema, possibly with an auxiliary Schematron document for doing the XLink validation
