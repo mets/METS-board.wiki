@@ -1,5 +1,6 @@
 <h3>2020 Meetings</h3>
 <ul>
+<li>[https://github.com/mets/METS-board/wiki/2020-09-24-Board-Meeting-Notes September 24, 2020 Board Meeting]</li>
 <li>[https://github.com/mets/METS-board/wiki/2020-08-06-Board-Meeting-Notes August 6, 2020 Board Meeting]</li>
 <li>[https://github.com/mets/METS-board/wiki/2020-07-02-Board-Meeting-Notes July 2, 2020 Board Meeting]</li>
 <li>[https://github.com/mets/METS-board/wiki/2020-05-21-Board-Meeting-Notes May 21, 2020 Board Meeting]</li>
