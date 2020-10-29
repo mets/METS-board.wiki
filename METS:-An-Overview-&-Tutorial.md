@@ -1,5 +1,3 @@
-# METS: An Overview & Tutorial
-
 ## Introduction
 
 METS is a standard for the encoding of descriptive, administrative, and
