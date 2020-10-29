@@ -30,6 +30,7 @@ Running Task List
  * Stylesheet to generate documentation from a Schema:
   * March 2010 edited version xsd2doc.xsl
   * Original version: http://www.oac.cdlib.org/mets/schema_documentation/xsd2doc.xsl
+ * [METS Overview and Tutorial](https://github.com/mets/METS-board/wiki/METS-Overview-and-Tutorial) in several languages
 
 METS Documentation Work Group
 *  Created to write the METS Primer & Reference Manual, available in PDF at METS Primer & Reference Manual
