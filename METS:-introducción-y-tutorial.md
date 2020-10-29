@@ -1,5 +1,3 @@
-# METS: introducción y tutorial
-
 ## Introducción
 
 La gestión de una biblioteca de objetos digitales requiere la gestión de
