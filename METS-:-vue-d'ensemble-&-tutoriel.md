@@ -1,5 +1,3 @@
-# METS : vue d'ensemble & tutoriel
-
 ## Introduction
 
 Maintenir une bibliothèque d'objets numériques nécessite de maintenir
