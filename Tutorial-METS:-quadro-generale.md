@@ -1,5 +1,3 @@
-# Tutorial METS: quadro generale
-
 ## Introduzione
 
 Curare una biblioteca di oggetti digitali significa gestirne,
