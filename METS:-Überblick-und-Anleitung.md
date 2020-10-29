@@ -1,5 +1,3 @@
-# METS: Überblick und Anleitung
-
 ## Einleitung
 
 Die Pflege einer Sammlung digitaler Objekte benötigt Metadaten über
