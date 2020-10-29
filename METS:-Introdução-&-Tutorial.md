@@ -1,5 +1,3 @@
-# METS: Introdução & Tutorial
-
 ## Introdução
 
 A manutenção de uma biblioteca de objectos digitais exige a manutenção
