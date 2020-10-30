@@ -20,7 +20,7 @@ técnicos apropriados para lhe permitir refrescar e migrar os dados,
 garantindo a durabilidade de recursos valiosos.
 
 O projecto [Making of America II
-(MOA2)](http://sunsite.berkeley.edu/MOA2/) tentou abordar parcialmente
+(MOA2)](https://web.archive.org/web/20130114224223/http://sunsite.berkeley.edu/moa2/) tentou abordar parcialmente
 estas questões providenciando um formato de codificação para metadados
 administrativos e estruturais para trabalhos textuais e baseados em
 imagens. METS, uma iniciativa da Digital Liberará Federativos, tenta
@@ -34,7 +34,7 @@ Package - SIP), um Pacote de Informação de Arquivo (Archival Information
 Package - AIP) ou um Pacote de Informação de Disseminação (Dissemination
 Information Package - DIP) no contexto do [Open Archival Information
 System (OAIS) Reference
-Model](http://ssdoo.gsfc.nasa.gov/nost/isoas/ref_model.html).
+Model](http://www.oais.info/).
 
 Um documento METS consiste em sete secções principais:
 
