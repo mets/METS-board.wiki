@@ -10,7 +10,7 @@ their users. Depending on its use, a METS document can  be used in the role of
 Submission Information Package (SIP), Archival Information Package (AIP), or
 Dissemination Information Package (DIP) within the [Open Archival Information
 System (OAIS) Reference
-Model](http://nssdc.gsfc.nasa.gov/nost/isoas/ref_model.html).
+Model](http://www.oais.info/).
 
 METS provides a coherent integrated framework for the complex set of metadata
 needed for maintaining a library of digital objects. This metadata is both more
