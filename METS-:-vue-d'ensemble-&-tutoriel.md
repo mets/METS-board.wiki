@@ -21,7 +21,7 @@ bibliothèque doit avoir accès aux métadonnées techniques appropriées
 afin d'assurer la pérennité de ressources précieuses, en effectuant des
 rafraîchissements et migrations périodiques des données.
 
-Le projet [Making of America II](http://sunsite.berkeley.edu/MOA2/)
+Le projet [Making of America II](https://web.archive.org/web/20130114224223/http://sunsite.berkeley.edu/moa2/)
 (MOA2) a cherché à aborder en partie ces questions en fournissant un
 format d'encodage des métadonnées descriptives, administratives et de
 structure, pour des ouvrages basés sur du texte et de l'image. METS,
@@ -35,7 +35,7 @@ Selon l'usage qu'on en fait, un document METS peut être utilisé dans un
 Paquet d'informations à verser (SIP), un Paquet d'informations archivé
 (AIP) ou un Paquet d'informations diffusé (DIP) à l'intérieur du [Modèle
 de référence pour un Système ouvert d'archivage d'information
-(OAIS)](http://public.ccsds.org/publications/archive/650x0b1\(F\).pdf).
+(OAIS)](http://www.oais.info/).
 
 Un document METS comprend sept sections principales :
 
