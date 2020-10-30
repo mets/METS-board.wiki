@@ -31,7 +31,7 @@ digitalen Bibliothek in einer Sammlung wie auch für den Austausch
 solcher Objekte mit anderen Sammlungen (oder die Übermittlung an
 Benutzer) aufnehmen kann. Ein METS-Dokument kann zudem im Kontext des
 [Open Archival Information System
-(OAIS)-Referenzmodells.](http://ssdoo.gsfc.nasa.gov/nost/isoas/ref_model.html)
+(OAIS)-Referenzmodells.](http://www.oais.info/)
 \[für die langfristige Erhaltung digitaler Aufzeichnungen\] entweder als
 Liefereinheit (Submission Information Package - SIP),
 Archivierungseinheit (Archival Information Package - AIP), oder
