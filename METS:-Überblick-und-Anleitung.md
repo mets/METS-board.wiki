@@ -19,7 +19,7 @@ Datenadministration benötigt die Bibliothek außerdem technische
 Metadaten, um die Digitalisate regelmäßig auffrischen oder migrieren zu
 können und so die wertvollen Quellen langfristig zugänglich zu erhalten.
 
-Das Projekt [Making of America II](http://sunsite.berkeley.edu/MOA2/)
+Das Projekt [Making of America II](https://web.archive.org/web/20130114224223/http://sunsite.berkeley.edu/moa2/)
 Making of America II (MOA2) versuchte Lösungen für diese Probleme zu
 finden, indem es ein Kodierungsformat zur Speicherung und Nutzung von
 Erschließungsangaben, Verwaltungsdaten und Metadaten zur Struktur für
