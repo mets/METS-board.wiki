@@ -21,7 +21,7 @@ gestione interna, una biblioteca deve avere accesso a metadati tecnici
 appropriati per rinnovare e migrare periodicamente i dati, assicurando
 che la risorsa abbia un valore durevole.
 
-Il progetto [Making of America II](http://sunsite.berkeley.edu/MOA2/)
+Il progetto [Making of America II](https://web.archive.org/web/20130114224223/http://sunsite.berkeley.edu/moa2/)
 (MOA2) ha gia' fronteggiato questi problemi in parte fornendo un formato
 per i metadati descrittivi, amministrativi e strutturali per lavori
 testuali e basati su immagini. METS, e' un'iniziativa della [Digital
@@ -35,7 +35,7 @@ potrebbe essere usato sia come Submission Information Package (SIP), sia
 come Archival Information Package (AIP), che come Dissemination
 Information Package (DIP) del modello di riferimento del [Open Archival
 Information System
-(OAIS)](http://ssdoo.gsfc.nasa.gov/nost/isoas/ref_model.html)
+(OAIS)](http://www.oais.info/)
 
 Un documento METS e' costituito da sette sezioni principali :
 
