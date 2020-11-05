@@ -42,8 +42,8 @@ From earlier discussions/sessions, we gathered that people are not interested in
 It seems that both perspectives overlap to a large degree on aspects of simplification/cleanup. Working on a future version of METS would focus on existing core aspects, but get rid of current technical, organizational or functional overflow.
 
 **Assumptions:**
-* get rid of the <behaviourSec>
-* get rid of the <structLink>
+* get rid of the behaviourSec
+* get rid of the structLink
 * all technical metadata should be covered by respective standards rather than METS
   * MIME type, checksum/checksumtype
 * get rid of the xlink schema import, have the attributes just without the "xlink:" namespace
