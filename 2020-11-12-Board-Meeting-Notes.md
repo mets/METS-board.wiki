@@ -30,7 +30,7 @@ No changes, apart from enumerations for attributes agent/@ROLE and agent/@TYPE -
 Proposed / discussed simplifications:
 * To use only general mdSecs with attributes of type instead of existing dmdSec etc 
 * Introduce mdGroup (parallel to fileGrp) ; hierarchy of mdSec / mdGrp / MD to make fileSec and mdSec more equal
-* Attribute mdRef/@XPTR ; according to EXCEL “Evaluate dmdSec Usage in METS” this attribute is not used in any of the registered profiles; mdRef/@href will be sufficient to link to metadata files. Example from our METS (apparently based on somebody's misunderstanding 15 years ago): `<METS:mdRef MDTYPE="MARC" LOCTYPE="OTHER" OTHERLOCTYPE="Item ID stored as second call number in item record" XPTR="uc1.b3387194"/>` ; further no live examples of XPTR usage in METS in a quick google search (just documentation or libraries that try to completely cover the METS standard)
+* Attribute mdRef/@XPTR ; according to EXCEL “Evaluate dmdSec Usage in METS” this attribute is not used in any of the registered profiles; mdRef/@href will be sufficient to link to metadata files. Example from HathiTrust METS (apparently based on somebody's misunderstanding 15 years ago): `<METS:mdRef MDTYPE="MARC" LOCTYPE="OTHER" OTHERLOCTYPE="Item ID stored as second call number in item record" XPTR="uc1.b3387194"/>` ; further no live examples of XPTR usage in METS in a quick google search (just documentation or libraries that try to completely cover the METS standard)
 * If we make metadata sections more general, IDREFS attributes @DMDID and @ADMID can both become @MDID
 
 ## fileSec
