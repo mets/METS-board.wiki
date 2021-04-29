@@ -1,12 +1,12 @@
 # METS Board 2020-03-11
 Attending:
-* Aaron Elkiss
+* Aaron Elkiss (host)
 * Tobias Steinke
 * Inge Hofsink
 * Karin Bredenberg
 * Jukka Kervinen
 * Juha Lehtonen
-* Robin Wendler
+* Robin Wendler (minutes)
 
 # METS 2 schema draft
 Aaron presented his draft
