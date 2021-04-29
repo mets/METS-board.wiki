@@ -1,14 +1,14 @@
 # METS Board meeting (2021-04-22)
 
 Attendees
-Karin Bredenberg
-Bertrand Caron
-Aaron Elkiss (host)
-Inge Hofsink (minutes)
-Juha Lehtonen
-Sean Mosely
-Tobias Steinke
-Robin Wendler
+* Karin Bredenberg
+* Bertrand Caron
+* Aaron Elkiss (host)
+* Inge Hofsink (minutes)
+* Juha Lehtonen
+* Sean Mosely
+* Tobias Steinke
+* Robin Wendler
 
 # METS2
 Aaron updated the METS2 XSD and added some METS 2 examples and Inge gathered all proposed changed in the white paper on Google docs. We discuss the questions and remarks in the white paper.
