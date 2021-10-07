@@ -1,7 +1,11 @@
 # METS Board Meeting 2021-10-07
 
-Host: Karin
-Notes: Aaron
+## Attendees
+
+* Karin Bredenberg (host)
+* Aaron Elkiss (notes)
+* Tobias Steinke
+* Juha Lehtonen
 
 ## iPRES Tutorial
 
