@@ -11,7 +11,7 @@
 
 ## [iPres 2022](https://ipres2022.scot/) (12-16 September, Glasgow)
 - Submission was accepted.
-- No edits required, some inputs from the reviewers.
+- No edits required, some inputs from the reviewers: https://inconference.eventsair.com/PresentationPortal/ipres-2022/paper-submission/Presentation/Update/31850c32-e85c-4d04-a7be-d046cae0020c?draft=False
 - Karin, Inge and Juha are definitely attending and will sign up to present.
 
 ## White paper
