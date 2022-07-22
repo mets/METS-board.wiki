@@ -22,6 +22,11 @@ Running Task List
 *  METS Profile Revision Group
 *  Agenda May
 
+### METS 2 Schema Design and Documentation
+
+* [Overview of proposed changes in METS 2](https://github.com/mets/wiki/wiki/METS-2)
+* [Current draft METS 2 schema](https://github.com/mets/METS-schema/blob/mets2/v2/mets.xsd)
+* [Examples of migration from METS 1 to METS 2](https://github.com/mets/METS-schema/tree/mets2/METS2_samples)
 
 ### METS Documentation
  * METS Documentation Errors List
@@ -47,10 +52,11 @@ Suggestions from past Editorial Board meetings include:
 <li>Education & Training Plan</li>
 </ol>
 
-### [METS 2.0 Sandbox](https://github.com/mets/wiki/wiki/METS-2.0-Sandbox)
-*  [Reimagining METS: An Exploration for Discussion (April 2011)](https://github.com/mets/wiki/blob/master/wiki%20documents/METS%202.0/METSNextGeneration_vs16April2011.doc)
+#### Previous work and exploration towards METS 2 (2011-2015)
 
-### People
+* [Old working drafts of METS 2 schema design](https://github.com/mets/METS2)
+* [METS 2.0 Sandbox](https://github.com/mets/wiki/wiki/METS-2.0-Sandbox)
+* [Reimagining METS: An Exploration for Discussion (April 2011)](https://github.com/mets/wiki/blob/master/wiki%20documents/METS%202.0/METSNextGeneration_vs16April2011.doc)
 
 ### Other
 * [METS website](http://www.loc.gov/standards/mets/mets-board.html)
