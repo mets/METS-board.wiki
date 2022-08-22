@@ -1,8 +1,8 @@
 ## Attendees
 
-* @aelkiss
-* @karinbredenberg
-* @gewappnet
+* Aaron Elkiss
+* Karin Bredenberg
+* Tobias Steinke
 
 ## Notes
 
