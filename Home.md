@@ -55,7 +55,6 @@ Suggestions from past Editorial Board meetings include:
 #### Previous work and exploration towards METS 2 (2011-2015)
 
 * [Old working drafts of METS 2 schema design](https://github.com/mets/METS2)
-* [METS 2.0 Sandbox](https://github.com/mets/wiki/wiki/METS-2.0-Sandbox)
 * [Reimagining METS: An Exploration for Discussion (April 2011)](https://github.com/mets/wiki/blob/master/wiki%20documents/METS%202.0/METSNextGeneration_vs16April2011.doc)
 
 ### Other
