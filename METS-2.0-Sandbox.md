@@ -1,3 +1,6 @@
+> :warning: This information is outdated; please see https://github.com/mets/METS-schema/blob/mets2/METS2.md for the latest information (as of 2023) on METS 2.
+
+
 This page will be used for sharing ideas or proposals related to the development a new version of the METS standard. This version will be labeled 2.0 and is not required to be backward compatible with the 1.x versions. This revision, to the extent possible, should be informed by the ["Reimagining METS"](https://docs.google.com/leaf?id=0BzMhAsKzul-tMmI0YjJjZDktNzRjOS00YWZiLWI4ZDgtMzM0YTRkZjFiZjBk&hl=en&authkey=CKSY76MF>) document, the ["METS Roadmap"](http://btingle.bitbucket.org/mets2/roadmap.html), as well as other previous work by the METS Editorial Board, including outstanding revision requests.
 
 After the August 11, 2011 meeting the Board decided to concentrate on three specific areas related to METS 2:
