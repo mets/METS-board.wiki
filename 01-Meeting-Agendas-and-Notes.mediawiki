@@ -1,5 +1,7 @@
 <h3>2023 Meetings</h3>
 <ul>
+<li>[https://github.com/mets/METS-board/wiki/September-28,-2023-Board-Meeting September 28, 2023 Board Meeting]</li>
+<li>August 17, 2023 Board Meeting</li>
 <li>[https://github.com/mets/METS-board/wiki/2023-07-06-Board-Meeting-Notes July 6, 2023 Board Meeting]</li>
 <li>[https://github.com/mets/METS-board/wiki/2023-05-25-Board-Meeting-Notes May 25, 2023 Board Meeting]</li>
 <li>[https://github.com/mets/METS-board/wiki/2023-04-13-Board-Meeting-Notes April 13, 2023 Board Meeting]</li>
