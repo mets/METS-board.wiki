@@ -20,7 +20,7 @@
 ## METS 2 next steps
 
 ### METS primer
-* We need a new primer that would be a rewrite of the current primer.
+* We need a new primer specific for METS 2 that would be a rewrite of the current primer.
   * Does the overall structure still make sense?
   * Check through the board list who could work on this
 * Would have to include a section (or separate document) on the differences and how to get from one to the other. Also give some guidance on why you would choose which version.
