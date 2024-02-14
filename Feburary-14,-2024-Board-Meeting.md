@@ -32,9 +32,9 @@
   * Aaron is updating the documentation from the profiles and reviewing the registration process.
 
 ## Primer
-* The primer has been split and uploaded to the [wiki](https://github.com/mets/METS-schema/wiki). Suggestions are to be found in the [google doc]( https://docs.google.com/document/d/1DZptyJdqrtCY8Q3Z9MA7EUHVoXedYynoLmZPnIOW3t8/edit#heading=h.z2lvolug4qpk).
+* The primer has been split and uploaded to the [wiki](https://github.com/mets/METS-schema/wiki). Suggestions are to be found in the google doc which is only for internal Board use.
 * Examples should not be integrated into the primer but managed separately to be able to update/extend them more easily. Examples would just be fragments of an entire METS XML file (which are usually accompanying the profiles).
-* Tobias could continue looking at chapter 1 and 2. Need a decision on what to do with chpater 2, i.e. doing an entire example.
+* Tobias could continue looking at chapter 1 and 2. Need a decision on what to do with chater 2, i.e. doing an entire example.
 * Spliting chapter 3 into separte wiki pages based on recommendations 
 * Chapter 4 by Andreas (Inge?)
 * Chapter 5 to be covered by Aaron in the context of the profiles.
