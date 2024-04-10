@@ -1,6 +1,6 @@
-** Agenda
+## Agenda
 
 * iPres poster submission
 * METS primer
-** Status
-** Re-use existing example, or create new one?
+  * Status
+  * Re-use existing example, or create new one?
