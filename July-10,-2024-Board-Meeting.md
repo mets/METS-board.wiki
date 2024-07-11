@@ -27,7 +27,7 @@
 - One recommendation for submissions: Use persistent identifiers for external references
 - There is a submitting person needed, not just an organization
 #### Version 1 profiles and links to schemas at LoC
-- Nate (LoC) contacted us about links within a registered profile that are outdated. These are references to schemas at the LoC that were moved.
+- Nate (LoC) contacted us about links within a registered profile (https://www.loc.gov/standards/mets/profiles/00000018.html) that are outdated. These are references to schemas at the LoC that were moved.
 - The METS Board does not maintain registered profiles and update their content. The profiles are provided as they were submitted. Updates and changes must be provided by the submitting institutions.
 - This case is special as the references point to LoC sources. If the LoC could install redirects for the outdated URLs it would be helpful.
 - Karin will send an answer to the request on the board list
