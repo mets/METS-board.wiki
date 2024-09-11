@@ -19,8 +19,8 @@ Final poster has been submitted, all ready. Our session is Wednesday at 1.30pm.
 
 ### Finalizing XSD for version 2
 - Some type declarations could be simplified, i.e. split into separate definitions.
-- We need new page(s) on loc.gov, probably mostly linking to the resources on Github.
-- Defining the URL for the new schema:
+- We need new page(s) on loc.gov, probably mostly linking to the resources on Github. Karen will prepare the documents to indicate changes in.
+- Defining the URL for the new schema.
 - Assuming that https://www.loc.gov/standards/mets/mets.xsd will remain
 
 ### Primer
