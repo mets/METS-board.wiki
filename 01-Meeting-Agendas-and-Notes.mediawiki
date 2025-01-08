@@ -1,6 +1,6 @@
 <h3>2025 Meetings</h3>
 <ul>
-<li></li>
+<li>[https://github.com/mets/METS-board/wiki/January-8,-2025-Board-Meeting]</li>
 </ul>
 <h3>2024 Meetings</h3>
 <ul>
