@@ -1,12 +1,12 @@
 ## Attendees
-Karin Bredenberg
-Aaron Elkiss
-Glenn Gardner (guest)
-Inge Hofsink
-Juha Lehtonen
-Andreas Nef
-Tobias Steinke
-Robin Wendler (notes)
+* Karin Bredenberg
+* Aaron Elkiss
+* Glenn Gardner (guest)
+* Inge Hofsink
+* Juha Lehtonen
+* Andreas Nef
+* Tobias Steinke
+* Robin Wendler (notes)
 
 ## Agenda
 * GitHub task list, https://github.com/mets/METS-primer/issues
