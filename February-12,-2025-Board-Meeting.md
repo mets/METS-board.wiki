@@ -36,7 +36,7 @@ Inge will review and draft edits of the Board Membership Criteria and Board Busi
 Plan to update those pages on Github, remove the pages from the LoC site, update LoC links to point to Github.
 
 ### GitHub task list
-* Board members should start proofreading Github Primer pages. See [ticket ](https://github.com/mets/METS-primer/issues/16) and add comments on which you take.
+* Board members should start proofreading Github Primer pages. See [ticket #16](https://github.com/mets/METS-primer/issues/16) and add comments on which you take.
 * Other updates to documentation are still needed on Github, but are not a prerequisite for the changes to the LoC site. 
 * Karin found a long out-of-date "Active Tasks" page (https://github.com/mets/METS-board/wiki/Active-Tasks) that should be removed.
 
