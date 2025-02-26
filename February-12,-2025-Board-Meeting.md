@@ -9,18 +9,12 @@
 * Robin Wendler (notes)
 
 ## Agenda
-* GitHub task list, https://github.com/mets/METS-primer/issues
 * LoC homepage updates
 * Call for new board members
+* GitHub task list, https://github.com/mets/METS-primer/issues
 * Other business
 
 ## Notes
-
-### GitHub task list, https://github.com/mets/METS-primer/issues
-* Board members should start proofreading Github Primer pages. See [ticket ](https://github.com/mets/METS-primer/issues/16) and add comments on which you take.
-* Other updates to documentation are still needed on Github, but are not a prerequisite for the changes to the LoC site. 
-* Board members should start proofreading Github Primer pages. See [ticket ](https://github.com/mets/METS-primer/issues/16) and add comments on which you take.
-* Karin found a long out-of-date "Active Tasks" page (https://github.com/mets/METS-board/wiki/Active-Tasks) that should be removed.
 
 ### Library of Congress web updates
 Aaron and Robin met with Nate Trail and Glenn Gardner to strategize updates to the METS site at LoC. The plan is to organize the requested changes into prioritized phases:
@@ -40,6 +34,11 @@ Other specifics:
 Inge will review and draft edits of the Board Membership Criteria and Board Business Procedures for Board review, for discussion at the next meeting.
 
 Plan to update those pages on Github, remove the pages from the LoC site, update LoC links to point to Github.
+
+### GitHub task list
+* Board members should start proofreading Github Primer pages. See [ticket ](https://github.com/mets/METS-primer/issues/16) and add comments on which you take.
+* Other updates to documentation are still needed on Github, but are not a prerequisite for the changes to the LoC site. 
+* Karin found a long out-of-date "Active Tasks" page (https://github.com/mets/METS-board/wiki/Active-Tasks) that should be removed.
 
 ## Next meeting
 - March 12
