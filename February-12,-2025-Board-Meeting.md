@@ -1,9 +1,22 @@
 ## Attendees
-- Karin Bredenberg, Aaron Elkiss, Glenn Gardner, Inge Hofsink, Juha Lehtonen, Andreas Nef, Tobias Steinke, Robin Wendler
+Karin Bredenberg
+Aaron Elkiss
+Glenn Gardner (guest)
+Inge Hofsink
+Juha Lehtonen
+Andreas Nef
+Tobias Steinke
+Robin Wendler (notes)
 
 ## Agenda
-- GitHub task list, [https://github.com/mets/METS-primer/issues](https://github.com/mets/METS-primer/issues)
-- Library of Congress web updates
+* GitHub task list, https://github.com/mets/METS-primer/issues
+* LoC homepage updates
+* Call for new board members
+* Other business
+
+## Notes
+
+### Library of Congress web updates
 Organize the requested changes into prioritized phases:
 * METS2
 * updates to METS1 pages to distinguish from METS2 as needed
@@ -16,7 +29,7 @@ Some specifics:
 * Host the latest [METS2] schema, without a version number, on the LoC site to provide an imprimatur that is valuable to some organizations, but link to Github for documentation 
 * Eventually link to METS2 profiles on Github and link to them rather than host them at LoC
 
-- Call for new board members
+### Call for new board members
 
 Inge will review and draft edits of the Board Membership Criteria and Board Business Procedures for Board review, for discussion at the next meeting.
 
