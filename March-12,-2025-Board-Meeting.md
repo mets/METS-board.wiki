@@ -9,28 +9,48 @@
 ## Notes
 
 ### Library of Congress web updates
-Aaron and Robin met with Nate Trail and Glenn Gardner to strategize updates to the METS site at LoC. The plan is to organize the requested changes into prioritized phases:
-* those dealing with METS2
-* updates to METS1 pages to distinguish from METS2 as needed
-* other updates 
+* First the minimal changes approach will be followed
+* mets2.xsd will be uploaded to https://www.loc.gov/standards/mets/mets2.xsd
+* A new page will be added to https://www.loc.gov/standards/mets/mets2.html 
+* New page has links to the METS 2 Github page and to the new schema
+* There will be a news item about METS 2, Andreas will propose a text for it
+* mets-schemadocs.html needs to be updated with link to METS2 schema
+* All changes are described in GoogleDocs "METS web pages - METS 2 minimal changes"
 
-Aaron will group the change requests and Board members should claim and review/comment on individual changes.
+### METS-Schema Issues and Pull requests
+* #13 Clean up examples & readme
+    * All set
+* #8 review METS2 example
+    * Inge is working on it
 
-Other specifics: 
-* Update the existing METS Schema & Documentation page to specify METS 1
-* To limit the maintenance needs, on the METS2 page at LoC only link without a version number to the latest [METS2] schema in Github, to provide an imprimatur that is valuable to some organizations. Link to Github for documentation.
-* Eventually link to METS2 profiles on Github and link to them rather than host them at LoC.
+### METS-primer Issues and Pull requests
+* #36 cookbook/premis.md: use current version of PREMIS
+    * Resolved
+* #34 cookbook/technical_metadata.md: use current version of NISO/MIX schema
+    * Resolved, new issue item #46: Consistently use MDTYPE="MIX"
+* #10 indicate this is for METS 2 & link to old METS 1 primer
+    * Resolved
+* #39 Move and update examples from mets_sections/structSec.md
+    * Open, Juha will have a look
+* #45 Style fixes and a few bug fixes
+    * Open
+* #16 Proofread all pages
+    * Still several pages to do
+    * All paths with "cookbook" need to be replaced with "howto"
+* #37 howto/source_metadata.md: use current version of AES schema
+    * Robin can send an example of some video source metadata
+* #35 howto/mets_rights.md: use premis rights for the example
+    * Closed by Pull request #47 add METS rights namespace
+* #9 update external_schema_vocabulary.md for mets 2
+    * Just a short intro and link to suggested attributes page
+* #8 Rewrite mets_profiles.md for METS 2
+    * Work is still going on
+* #7 Rename to METS-guide
+    * Can be done after everything else is finished
 
-### Call for new board members
-
-Inge will review and draft edits of the Board Membership Criteria and Board Business Procedures for Board review, for discussion at the next meeting.
-
-Plan to update those pages on Github, remove the pages from the LoC site, update LoC links to point to Github.
-
-### GitHub task list
-* Board members should start proofreading Github Primer pages. See [ticket #16](https://github.com/mets/METS-primer/issues/16) and add comments on which you take.
-* Other updates to documentation are still needed on Github, but are not a prerequisite for the changes to the LoC site. 
-* Karin found a long out-of-date "Active Tasks" page (https://github.com/mets/METS-board/wiki/Active-Tasks) that should be removed.
+### Other topics
+* Funding for Library of Congress ends on Friday, threat of shutting down the pages
+* Problems with the Gmail address that was set up by Karin for new board member submissions. In next meeting a call will set up to address that. 
 
 ## Next meeting
-- March 12
+- April 9
