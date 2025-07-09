@@ -14,4 +14,4 @@ Applications should include a resume (or curriculum vitae) and a cover letter de
 
 ## Process for review of applications
 All Board members will review all the applications, responsibility for coordinating and completeing the evaluation process is given to one or more Board members. 
-Interviews of potential Board members will be conducted online. 
+Interviews of potential Board members will be conducted online if needed. 
