@@ -1,5 +1,6 @@
 <h3>2025 Meetings</h3>
 <ul>
+<li>[https://github.com/mets/METS-board/wiki/July-9,-2025-Board-Meeting July 9, 2025 Board Meeting]</li>
 <li>[https://github.com/mets/METS-board/wiki/June-11,-2025-Board-Meeting June 11, 2025 Board Meeting]</li>
 <li>[https://github.com/mets/METS-board/wiki/May-28,-2025-Board-Meeting May 28, 2025 Board Meeting]</li>
 <li>[https://github.com/mets/METS-board/wiki/April-9,-2025-Board-Meeting April 9, 2025 Board Meeting]</li>
