@@ -9,7 +9,7 @@ The METS Editorial Board maintains editorial control of METS, its XML Schema, th
      * Archives
      * Information services utilities
      * Governmental agencies or organizations
-     * Services and vendors supporting digital library/archives/museums operations
+     * Service providers or vendors supporting digital library/archives/museums operations
 * Demonstrate experience in one or more of the following areas:
      * XML or other information encoding languages
      * Digital repository implementations using METS
