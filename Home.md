@@ -1,4 +1,8 @@
 ## METS Board Space
+
+*  METS Board [Meeting Schedule, Agendas, and Notes](https://github.com/mets/wiki/wiki/01-Meeting-Agendas-and-Notes)
+
+<!--
 ### Announcements<br>
 
 Issue Tracking
@@ -11,7 +15,7 @@ Running Task List
 
 ### Board Business
 
-*  [Meeting Schedule, Agendas, and Notes](https://github.com/mets/wiki/wiki/01-Meeting-Agendas-and-Notes)
+
 *  [2006-2015 Final Meeting Notes on METS LoC website](http://www.loc.gov/standards/mets/mets-boardnotes.html)
 *  [Mission](https://github.com/mets/wiki/wiki/Mission) and [[Board expectations - superceded](https://github.com/mets/wiki/wiki/Board-expectations-%28superceded%29)]
 *  [Board Membership Criteria](https://github.com/mets/wiki/wiki/Board-Membership-Criteria-&-Procedures)
@@ -23,7 +27,6 @@ Running Task List
 *  Agenda May
 
 ### METS 2 Schema Design and Documentation
-
 * [Overview of proposed changes in METS 2](https://github.com/mets/METS-schema/blob/mets2/METS2.md)
 * [Current draft METS 2 schema](https://github.com/mets/METS-schema/blob/mets2/v2/mets.xsd)
 * [Examples of migration from METS 1 to METS 2](https://github.com/mets/METS-schema/tree/mets2/METS2_samples)
@@ -63,4 +66,4 @@ Suggestions from past Editorial Board meetings include:
 * [Schema Change Requests](https://github.com/mets/METS-board/wiki/METS-Schema-Revision-Requests)
 * [Rights status of external schemas for use with METS](https://github.com/mets/METS-board/wiki/rights-status-of-external-schemas-for-use-with-METS)
 
-
+-->
