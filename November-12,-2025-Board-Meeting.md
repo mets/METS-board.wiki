@@ -11,7 +11,7 @@ No interest yet; we should continue to promote. We will send the call to more ge
 
 ## METS web pages
 
-Most outstanding changes were taken care of before the US government shutdown. We should plan for when responsibility on the Library of Congress side for making updates changes, and likely for an exit strategy to plan for future extended periods where we aren't able to make changes at all. The main thing to think about will the long-term location for the schema. It's worth keeping an eye on what other Library of Congress-hosted schemas are doing such as PREMIS, MODS, EAD. The Library of Congress branding/hosting still provides some value/legitimacy to the schema. In the future, there could be some potential for ISO hosting of schemas for "de facto" standards such as these without the full ISO standardization process.
+Most outstanding changes were taken care of before the US government shutdown. We should plan for when responsibility on the Library of Congress side for making updates changes, and likely for an exit strategy to plan for future extended periods where we aren't able to make changes at all. The main thing to think about will the long-term location for the schema. It's worth keeping an eye on what other Library of Congress-hosted schemas are doing such as PREMIS, MODS, EAD. The Library of Congress branding/hosting still provides some value/legitimacy to the schema. In the future, an investigation should be made into if there could be some potential for ISO hosting of schemas for "de facto" standards such as these without the full ISO standardization process.
 
 ## Infra Finder
 
@@ -19,7 +19,7 @@ An update to the [METS Infra Finder entry](https://infrafinder.investinopen.org/
 
 ## iPres
 
-The Birds of a Feather (BoF) session at iPRES for METS had about 20 people. Part of this time ended up being on METS and part on ISO standards. There was some discussion of why METS isn't an ISO standard - cost, national organization membership, overhead of 5-year maintenance cycles. There was some though that ISO could potentially do something with more "de facto" standards to provide a space for publication for schemas.
+The Birds of a Feather (BoF) session at iPRES for METS had about 20 people. The session was shared between BoF for METS and BoF on ISO standards. There was some discussion of why METS isn't an ISO standard - cost, national organization membership, overhead of 5-year maintenance cycles. There was some though that ISO could potentially do something with more "de facto" standards unclear what so far, thoughts was gathered.
 
 Juha gave an overview of METS. There were some questions, but the people who were there were generally more interested in learning rather than discussion.
 
@@ -32,7 +32,7 @@ Some other questions that came up
 * how best to order metadata in METS 2
 * concern about the size of METS documents, whether METS 2 addresses this at all
 * whether there could be a PDF version of the guide
-* using XSLT to format METS documents for display -- noting this is likely not a thing the Board could do that would be generally useful, especially givcen the impending loss of browser support for XSLT.
+* using XSLT to format METS documents for display -- noting this is likely not a thing the Board could do that would be generally useful, especially given the impending loss of browser support for XSLT.
 
 There was some potential interest in OWL for METS and some interest in developing an RDF version of METS. The interested parties might be able to spend some time on this. We did not directly hear any interest in a JSON encoding of METS, but there could be some value in exploring this in the future. Ex Libris Rosetta was not aware of METS 2 but showed some interest.
 
