@@ -37,6 +37,7 @@ Some other questions that came up
 There was some potential interest in OWL for METS and some interest in developing an RDF version of METS. The interested parties might be able to spend some time on this. We did not directly hear any interest in a JSON encoding of METS, but there could be some value in exploring this in the future. Ex Libris Rosetta was not aware of METS 2 but showed some interest.
 
 One person at iPRES mentioned the use of METS 2 in a poster.
+
 **EDIT 2026-03-30 (Inge)** : By chance, I found the poster with the use of METS 2 on https://drive.google.com/drive/folders/1PrU56pioWqV1w6dvFhOBGUFwd_Cw4_FV 
 
 Another point of interest in the session was whether METS 2 was more efficient in some way, or if there were other documented benefits of METS 2 over METS 1.
