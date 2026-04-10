@@ -27,9 +27,9 @@ We approved and merged changes for adding information on validating METS with Sc
 
 ## METS Profiles
 
-We would still like to get a complete example of a METS 2 profile using the draft schema, but no-one has had time to work on that.
+We would still like to get a complete example of a METS 2 profile using the [draft schema](https://github.com/mets/METS-profiles/pull/4), but no-one has had time to work on that.
 
-We received an enquiry about the status of METS version 2 profiles. We will respond indicating that METS version 2 is finalized, and that while we still need to work on documentation and support for the profile schema for METS version 2, the final version is unlikely to have major changes from the (draft version)[https://github.com/mets/METS-profiles/pull/4].
+We received an enquiry about the status of METS version 2 profiles. We will respond indicating that METS version 2 is finalized, and that while we still need to work on documentation and support for the profile schema for METS version 2, the final version is unlikely to have major changes from the draft version.
 
 ## Adoption of METS version 2
 
