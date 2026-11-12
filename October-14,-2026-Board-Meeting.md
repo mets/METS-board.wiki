@@ -3,7 +3,7 @@
 * Karin Bredenberg (Notes)
 * Inge Hofsink
 * Tobias Steinke
-* Robin Wendler (Notes)
+* Robin Wendler
 
 ## iPRES 2026 Tutorial
 
